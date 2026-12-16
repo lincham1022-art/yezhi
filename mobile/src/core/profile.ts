@@ -58,7 +58,9 @@ export async function saveSensitiveProfile(p: SensitiveProfile): Promise<void> {
 
 export async function saveNonSensitiveProfile(p: NonSensitiveProfile): Promise<void> {
   const cur = await getProfile();
-  await persist({ ...cur, nonSensitive: { ...p }, updated_at: new Date().toISOString() });
+  const changed = JSON.stringify(cur.nonSensitive) !== JSON.stringify(p);
+  const aiFilters = cur.aiFilters && changed ? { ...cur.aiFilters, stale: true } : cur.aiFilters;
+  await persist({ ...cur, nonSensitive: { ...p }, aiFilters, updated_at: new Date().toISOString() });
 }
 
 /** 內部用：整份覆寫（Demo 載入、AI 篩選條件） */

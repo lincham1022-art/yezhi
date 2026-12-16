@@ -12,6 +12,9 @@ export const KEYS = {
   feedCache: 'feed_cache',
   feedCheckedAt: 'feed_checked_at',
   settings: 'settings',
+  tracking: 'tracking',
+  aiSettings: 'ai_settings',
+  notificationSettings: 'notification_settings',
 } as const;
 
 export async function readJson<T>(key: string, fallback: T): Promise<T> {

@@ -4,8 +4,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { getFeedInfo, getRecommendation, getRecommendations, getSaved, getUpcomingDeadlines, type RecommendationOptions } from './announcements';
 import { subscribe } from './events';
+import { getCountdown } from './countdown';
 import { getProfile } from './profile';
-import type { FeedInfo, Profile, Recommendation } from './types';
+import { getTracking } from './tracking';
+import type { Countdown, FeedInfo, Profile, Recommendation, TrackingItem } from './types';
 
 export interface AsyncState<T> {
   data: T;
@@ -81,4 +83,26 @@ export function useProfile(): AsyncState<Profile | null> {
 
 export function useFeedInfo(): AsyncState<FeedInfo | null> {
   return useCoreQuery<FeedInfo | null>(getFeedInfo, null, []);
+}
+
+export function useTracking(id: string): AsyncState<TrackingItem | null> {
+  return useCoreQuery(() => getTracking(id), null, [id]);
+}
+
+/**
+ * 目前時間，每 intervalMs 更新一次（預設 1 分鐘）。列表畫面可共用一個 now 重算多個倒數。
+ */
+export function useNow(intervalMs = 60_000): Date {
+  const [now, setNow] = useState(() => new Date());
+  useEffect(() => {
+    const timer = setInterval(() => setNow(new Date()), intervalMs);
+    return () => clearInterval(timer);
+  }, [intervalMs]);
+  return now;
+}
+
+/** 單一公告的即時倒數（每分鐘重算） */
+export function useCountdown(deadline_at: string | null): Countdown {
+  const now = useNow();
+  return getCountdown(deadline_at, now);
 }

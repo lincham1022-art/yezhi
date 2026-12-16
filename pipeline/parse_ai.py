@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import os
 import time
 from datetime import datetime, timedelta, timezone
@@ -269,6 +270,50 @@ def validate(ai: dict) -> list[str]:
     return problems
 
 
+# ── 資格證據檢查：AI 填的經濟條件／特殊身分，原文必須出現對應字詞 ──
+# 12/16 實測：即使 Prompt 規定「只能填原文列出的項目」，AI 仍會自行加入（例：清寒優秀獎學金多了新住民子女、單親家庭）
+EVIDENCE = {
+    "economic_status": {
+        "low_income": r"(?<!中)低收",
+        "mid_low_income": r"中低收",
+        "hardship": r"清寒|特殊境遇|變故|急難|經濟(困難|不利|弱勢|負擔|不寬裕|較不寬裕)|弱勢|家庭年收入|不利處境|助學金",
+    },
+    "identities": {
+        "indigenous": r"原住民|原民",
+        "disabled": r"身心障礙|身障",
+        "disabled_parent": r"(身心障礙|身障)(人士|者)?子女",
+        "new_resident_child": r"新住民|新移民|外籍配偶|陸籍配偶",
+        "single_parent_family": r"單親",
+        "international": r"境外|外籍生|國際(學)?生|外國學生",
+        "overseas_chinese": r"僑生|港澳|陸生",
+    },
+}
+
+
+def source_text(rec: dict, ai: dict | None = None) -> str:
+    text = json.dumps(rec, ensure_ascii=False)
+    if ai and rec.get("is_manual"):
+        text += ai.get("transcript") or ""
+    return text
+
+
+def check_evidence(e: dict, text: str) -> list[str]:
+    """移除原文找不到依據的經濟條件／特殊身分（就地修改 e），回傳問題描述。"""
+    problems = []
+    for field, patterns in EVIDENCE.items():
+        values = e.get(field)
+        if not values:
+            continue
+        keep = [v for v in values if v not in patterns or re.search(patterns[v], text)]
+        dropped = [v for v in values if v not in keep]
+        if dropped:
+            problems.append(f"原文找不到依據，已移除 {field}：{'、'.join(dropped)}")
+            e[field] = keep or None
+    if e.get("economic_or_identity") and not (e.get("economic_status") and e.get("identities")):
+        e["economic_or_identity"] = False
+    return problems
+
+
 def to_announcement(rec: dict, ai: dict, attached: list[str], problems: list[str], model: str = MODEL) -> dict:
     attachments = []
     for att in rec.get("attachments", []):
@@ -307,15 +352,37 @@ def to_announcement(rec: dict, ai: dict, attached: list[str], problems: list[str
     }
 
 
+def recheck(records: list[dict]) -> None:
+    n = 0
+    for rec in records:
+        out = PARSED_DIR / f"{rec['id']}.json"
+        if not out.exists():
+            continue
+        doc = json.loads(out.read_text(encoding="utf-8"))
+        ann = doc["announcement"]
+        problems = check_evidence(ann["eligibility"], source_text(rec, doc.get("ai_raw_output")))
+        if problems:
+            ann["ai"]["issues"] += [f"[程式驗證] {p}" for p in problems]
+            out.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding="utf-8")
+            log({"id": rec["id"], "status": "recheck", "problems": problems})
+            print(f"  ⚠ {rec['id']} {rec['title'][:30]}：{'；'.join(problems)}")
+            n += 1
+    print(f"證據檢查完成：{n} 則有修正")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--manual", action="store_true")
     ap.add_argument("--force", action="store_true", help="已解析且內容未變的也重新解析")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--recheck", action="store_true", help="不呼叫 AI，只對已解析結果重跑資格證據檢查")
     args = ap.parse_args()
 
     records = load_manual_records() if args.manual else load_raw_records() + load_manual_records()
+    if args.recheck:
+        recheck(records)
+        return
     if args.only:
         records = [r for r in records if r["id"] in args.only]
 
@@ -362,11 +429,13 @@ def main() -> None:
             ai, used_model, attempts = call_gemini(client, types, parts, schema)
             if rec.get("is_manual") and ai.get("title"):
                 rec["title"] = ai["title"]
+            raw_ai = json.loads(json.dumps(ai))  # 保留 AI 原始輸出（validate 會修正 ai）
             problems = validate(ai)
+            problems += check_evidence(ai.get("eligibility", {}), source_text(rec, ai))
             ann = to_announcement(rec, ai, attached, problems, used_model)
             out = PARSED_DIR / f"{rec['id']}.json"
             out.write_text(
-                json.dumps({"is_opportunity": ai["is_opportunity"], "announcement": ann, "ai_raw_output": ai}, ensure_ascii=False, indent=2),
+                json.dumps({"is_opportunity": ai["is_opportunity"], "announcement": ann, "ai_raw_output": raw_ai}, ensure_ascii=False, indent=2),
                 encoding="utf-8",
             )
             ok += 1

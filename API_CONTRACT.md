@@ -257,23 +257,28 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 
 | 函式 | 參數 | 回傳 | 說明 | 狀態 |
 |---|---|---|---|---|
-| `getSaved()` | — | `Promise<Recommendation[]>` | 已收藏，依截止時間近到遠 | ✅ |
+| `getSaved()` | — | `Promise<Recommendation[]>` | 已收藏：未截止（近到遠）→ 無截止日 → 已截止（最近截止在前） | ✅ |
 | `toggleSaved(id)` | `id: string` | `Promise<boolean>` | 回傳切換後是否收藏 | ✅ |
 | `isSaved(id)` | `id: string` | `Promise<boolean>` | | ✅ |
-| `getTracking(id)` | `id: string` | `Promise<TrackingItem \| null>` | 申請進度（延伸功能） | ⬜ |
-| `updateTracking(id, patch)` | `id`, `Partial<Pick<TrackingItem,'status'\|'note'>>` | `Promise<void>` | 延伸功能 | ⬜ |
+| `getTracking(id)` | `id: string` | `Promise<TrackingItem \| null>` | 申請進度與備註（敏感，只存本機）；未收藏 = null | ✅ |
+| `updateTracking(id, patch)` | `id`, `Partial<Pick<TrackingItem,'status'\|'note'>>` | `Promise<void>` | 只在已收藏的公告提供；取消收藏會一併刪除進度 | ✅ |
 
 ### 5.6 自帶 AI（選用）
 
 | 函式 | 參數 | 回傳 | 說明 | 狀態 |
 |---|---|---|---|---|
-| `getAiSettings()` | — | `Promise<AiSettings>` | | ⬜ |
-| `saveAiSettings(s)` | `AiSettings` | `Promise<void>` | | ⬜ |
-| `setApiKey(key)` | `string` | `Promise<void>` | 存入 expo-secure-store | ⬜ |
-| `hasApiKey()` | — | `Promise<boolean>` | UI 不可讀回 key 原文 | ⬜ |
-| `deleteApiKey()` | — | `Promise<void>` | | ⬜ |
-| `previewAiPayload()` | — | `Promise<AiPayloadPreview>` | **送出前必須先顯示給使用者確認** | ⬜ |
-| `analyzeNeeds()` | — | `Promise<AiDerivedFilters>` | 只送 nonSensitive 欄位；結果存本機 | ⬜ |
+| `getAiSettings()` | — | `Promise<AiSettings>` | 預設 `{enabled:false, provider:'gemini', model: DEFAULT_AI_MODEL}` | ✅ |
+| `saveAiSettings(s)` | `AiSettings` | `Promise<void>` | model 空白時用預設 | ✅ |
+| `setApiKey(key)` | `string` | `Promise<void>` | 存入 expo-secure-store；格式明顯錯誤會丟出錯誤（訊息可直接顯示） | ✅ |
+| `hasApiKey()` | — | `Promise<boolean>` | UI 不可讀回 key 原文 | ✅ |
+| `deleteApiKey()` | — | `Promise<void>` | | ✅ |
+| `previewAiPayload()` | — | `Promise<AiPayloadPreview>` | **送出前必須先顯示給使用者確認**；`blocked_reasons` 非空時要顯示原因並停用送出按鈕 | ✅ |
+| `analyzeNeeds()` | — | `Promise<AiDerivedFilters>` | 只送 nonSensitive 白名單；結果存 `profile.aiFilters`；約 5–30 秒，需顯示載入中；失敗丟出繁中錯誤訊息（可直接顯示） | ✅ |
+| `clearAiFilters()` | — | `Promise<void>` | 刪除 AI 篩選條件（不刪 key） | ✅ |
+
+常數：`DEFAULT_AI_MODEL`（`gemini-3.5-flash-lite`）、`AI_PRIVACY_NOTICE`（隱私提醒全文）。
+`AiDerivedFilters.stale === true` 代表分析後使用者又改了非敏感需求，UI 可提示「建議重新分析」。
+自帶 AI 需要網路，Expo Go 可測試。
 
 ### 5.7 通知與常數
 
@@ -296,6 +301,9 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 | `useSaved()` | 同上，`data: Recommendation[]` | ✅ |
 | `useProfile()` | `{ data: Profile \| null; loading; error; reload }` | ✅ |
 | `useFeedInfo()` | `{ data: FeedInfo \| null; loading; error; reload }` | ✅ |
+| `useTracking(id)` | `{ data: TrackingItem \| null; loading; error; reload }` | ✅ |
+| `useNow(intervalMs = 60000)` | `Date`，每 intervalMs 更新；列表畫面共用一個 now 重算倒數 | ✅ |
+| `useCountdown(deadline_at)` | `Countdown`，每分鐘自動更新 | ✅ |
 
 ### 5.9 模擬資料與 Demo 人物
 
@@ -329,3 +337,4 @@ Demo 操作入口：個人中心 → 載入模擬人物 → 回首頁看推薦�
 | 2026-12-16 | 1.0 | 初版 |
 | 2026-12-16 | 1.0 | Eligibility 新增選填欄位 `economic_or_identity`（相容舊資料） |
 | 2026-12-16 | 1.0 | 唯讀函式、hooks、收藏、個人資料儲存完成；新增 `isSaved`、`loadDemoProfile`；移除手寫 `MOCK_MATCHES`；補充推薦原因規則 |
+| 2026-12-16 | 1.1 | 收藏與追蹤：`getTracking`／`updateTracking` 完成、`getSaved` 排序改為未截止 → 無截止日 → 已截止；新增 `useTracking`、`useNow`、`useCountdown`。自帶 AI §5.6 全部完成；`AiPayloadPreview` 新增 `blocked_reasons`、`AiDerivedFilters` 新增選填 `stale`；新增 `clearAiFilters`、`DEFAULT_AI_MODEL`、`AI_PRIVACY_NOTICE` |

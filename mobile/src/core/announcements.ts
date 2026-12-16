@@ -11,6 +11,7 @@ import { emitChange } from './events';
 import { matchAnnouncement } from './matching';
 import { getProfile } from './profile';
 import { KEYS, readJson, writeJson } from './storage';
+import { ensureTracking, removeTracking } from './tracking';
 import type { Announcement, AnnouncementFeed, FeedInfo, Recommendation, SearchFilters } from './types';
 
 const BUNDLED = bundledJson as unknown as AnnouncementFeed;
@@ -78,6 +79,8 @@ export async function toggleSaved(id: string): Promise<boolean> {
   if (next) set.add(id);
   else set.delete(id);
   await writeJson(KEYS.saved, [...set]);
+  if (next) await ensureTracking(id);
+  else await removeTracking(id);
   emitChange();
   return next;
 }
@@ -126,8 +129,15 @@ export async function getUpcomingDeadlines(days = 14): Promise<Recommendation[]>
     .sort(deadlineAsc);
 }
 
+/** 收藏清單：未截止（近到遠）→ 無截止日 → 已截止（最近截止的在前） */
 export async function getSaved(): Promise<Recommendation[]> {
-  return (await buildAll()).filter((r) => r.saved).sort(deadlineAsc);
+  const saved = (await buildAll()).filter((r) => r.saved);
+  const rank = (r: Recommendation) => (r.match.countdown.urgency === 'expired' ? 2 : r.match.countdown.urgency === 'none' ? 1 : 0);
+  return saved.sort((a, b) => {
+    const d = rank(a) - rank(b);
+    if (d) return d;
+    return rank(a) === 2 ? -deadlineAsc(a, b) : deadlineAsc(a, b);
+  });
 }
 
 // ── 重要異動 ──────────────────────────────────

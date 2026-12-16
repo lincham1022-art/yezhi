@@ -6,7 +6,9 @@ import * as SecureStore from 'expo-secure-store';
 import { emitChange } from './events';
 import { getAnnouncements, resetAnnouncementCaches } from './announcements';
 import { emptyProfile, replaceProfile, resetProfileCache, getProfile } from './profile';
+import { API_KEY_STORE_KEY } from './config';
 import { removeAllOwnKeys } from './storage';
+import { resetTrackingCache } from './tracking';
 import { MOCK_PROFILE } from '../mock/demo.mock';
 
 export * from './types';
@@ -29,11 +31,23 @@ export {
   type RecommendationOptions,
 } from './announcements';
 export { getProfile, saveSensitiveProfile, saveNonSensitiveProfile, emptyProfile } from './profile';
-export { useRecommendations, useRecommendation, useUpcomingDeadlines, useSaved, useProfile, useFeedInfo, type AsyncState } from './hooks';
+export {
+  useRecommendations,
+  useRecommendation,
+  useUpcomingDeadlines,
+  useSaved,
+  useProfile,
+  useFeedInfo,
+  useTracking,
+  useNow,
+  useCountdown,
+  type AsyncState,
+} from './hooks';
+export { getTracking, updateTracking } from './tracking';
+export { getAiSettings, saveAiSettings, setApiKey, hasApiKey, deleteApiKey, previewAiPayload, analyzeNeeds, clearAiFilters } from './ai';
+export { DEFAULT_AI_MODEL, AI_PRIVACY_NOTICE } from './ai-gemini';
 export { subscribe } from './events';
 
-/** SecureStore 中使用者 API key 的名稱（自帶 AI 功能使用） */
-export const API_KEY_STORE_KEY = 'yezhi_user_api_key';
 
 /** 由根 _layout.tsx 呼叫：預先載入本機資料 */
 export async function initCore(): Promise<void> {
@@ -51,6 +65,7 @@ export async function clearAllData(): Promise<void> {
   // TODO（通知功能完成後）：取消所有已排程的本機通知
   resetAnnouncementCaches();
   resetProfileCache();
+  resetTrackingCache();
   emitChange();
 }
 

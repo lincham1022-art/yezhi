@@ -226,6 +226,8 @@ export interface AiDerivedFilters {
   keywords: string[];
   /** 給使用者看的分析說明 */
   explanation: string;
+  /** true = 分析後使用者又修改了非敏感需求，建議重新分析 */
+  stale?: boolean;
 }
 
 export interface Profile {
@@ -371,6 +373,8 @@ export interface AiPayloadPreview {
   fields: { label: string; value: string }[];
   /** 隱私提醒文字（例如免費方案輸入可能被用於改進模型） */
   notice: string;
+  /** 擋下送出的原因（例如自由描述疑似含有成績、經濟狀況）。非空時 analyzeNeeds() 會拒絕送出 */
+  blocked_reasons: string[];
 }
 
 export interface NotificationSettings {
