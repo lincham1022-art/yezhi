@@ -97,6 +97,25 @@ function eligibilityChecks(a: Announcement, p: Profile): CriterionCheck[] {
     }
   }
 
+  const econReq = e.economic_status?.length ? e.economic_status : null;
+  const idReq = e.identities?.length ? e.identities : null;
+  if (e.economic_or_identity && econReq && idReq) {
+    // 擇一即可：合併成一項比對
+    const labels = [...econReq.map((x) => LABELS.economicStatus[x]), ...idReq.map((x) => LABELS.identity[x])];
+    const req = `具下列任一項：${listText(labels)}`;
+    const econOk = s.economic_status != null && econReq.some((x) => s.economic_status!.includes(x));
+    const idOk = s.identities != null && idReq.some((x) => s.identities!.includes(x));
+    let status: CriterionCheck['status'];
+    if (econOk || idOk) status = 'met';
+    else if (s.economic_status == null || s.identities == null) status = 'unknown';
+    else status = 'not_met';
+    const tail = status === 'met' ? '你符合' : status === 'unknown' ? '你尚未填寫完整' : '你未具備';
+    checks.push({ key: 'economic_status', status, label: '經濟或身分條件', detail: `${req}；${tail}`, sensitive: true });
+  } else {
+    pushEconomicAndIdentity();
+  }
+
+  function pushEconomicAndIdentity() {
   if (e.economic_status && e.economic_status.length) {
     const req = `限${listText(e.economic_status.map((x) => LABELS.economicStatus[x]))}`;
     if (s.economic_status == null) checks.push({ key: 'economic_status', status: 'unknown', label: '經濟條件', detail: `${req}；你尚未填寫`, sensitive: true });
@@ -113,6 +132,7 @@ function eligibilityChecks(a: Announcement, p: Profile): CriterionCheck[] {
       const ok = e.identities.some((x) => s.identities!.includes(x));
       checks.push({ key: 'identities', status: ok ? 'met' : 'not_met', label: '特殊身分', detail: `${req}；你${ok ? '符合' : '未具備'}`, sensitive: true });
     }
+  }
   }
 
   for (const cond of e.other_conditions) {

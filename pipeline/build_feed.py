@@ -11,6 +11,7 @@
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 from datetime import datetime, timedelta, timezone
@@ -38,16 +39,23 @@ def describe_changes(old: dict, new: dict) -> list[str]:
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--since", default="2026-08-01", help="只收錄此日期之後發布的公告（排除置頂的舊公告）")
+    args = ap.parse_args()
     previous = {}
     if FEED_FILE.exists():
         previous = {a["id"]: a for a in json.loads(FEED_FILE.read_text(encoding="utf-8"))["announcements"]}
 
-    announcements, skipped = [], []
+    announcements, skipped, out_of_range = [], [], []
     for p in sorted(PARSED_DIR.glob("*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
         a = d["announcement"]
         if not d.get("is_opportunity"):
             skipped.append(a)
+            continue
+        published = a["source"].get("published_at")
+        if published and published < args.since:
+            out_of_range.append(a)
             continue
         old = previous.get(a["id"])
         if old:
@@ -109,6 +117,9 @@ def main() -> None:
             "</details>",
             "",
         ]
+    if out_of_range:
+        lines += [f"## 發布日期早於 {args.since} 的置頂舊公告（未收錄）", ""] + [
+            f"- `{a['id']}`（{a['source'].get('published_at')}）{a['title']}" for a in out_of_range] + [""]
     if duplicates:
         lines += ["## 重複公告（未收錄）", ""] + [f"- `{a['id']}` {a['title']}" for a in duplicates] + [""]
     if skipped:

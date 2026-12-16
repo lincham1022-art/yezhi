@@ -1,0 +1,135 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-900194",
+    "is_mock": false,
+    "title": "交通部公路局「推動機車駕訓制度」補助計畫調查",
+    "category": "scholarship",
+    "summary": "交通部公路局推出機車駕訓補助計畫，凡符合機車考照資格並至駕訓班完成訓練取得駕照者，可申請新臺幣1,300元補助。校內報名截止日期為115年11月17日。",
+    "highlights": [
+      "至駕訓班完成訓練並取得駕照",
+      "補助金額新臺幣1,300元",
+      "降低違規與事故風險",
+      "符合報考駕照資格者皆可申請"
+    ],
+    "tags": [
+      "交通安全",
+      "機車駕訓",
+      "補助金",
+      "助學金"
+    ],
+    "deadline_at": "2026-11-17T23:59:00+08:00",
+    "deadline_text": "115年11月17日前寄電子信箱至學務處校安中心報名",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": 1300,
+      "text": "補助金額新臺幣1,300元"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "符合報考駕照資格者",
+        "至機車駕訓班完成訓練並取得駕照"
+      ],
+      "source_text": "符合報考駕照資格者皆可申請"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=900194&pool_ID=1&isHidden=1&img=file/F1255/163521.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/F1255/163521.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900194&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-11-05",
+      "fetched_at": "2026-12-16T19:03:31+08:00"
+    },
+    "contact": "聯絡人：邱宗德\neMail：\nsimondream@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1269",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T21:08:53+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "交通部公路局「推動機車駕訓制度」補助計畫調查\n\n查看原圖\n一、交通部公路局委託學術機構?究分析駕訓之成效，顯示經駕訓者，可降低違規、肇事風險，機車駕訓確有成效。爰115年辦理機車駕訓補助案，個人至機車駕訓班完成訓練並取得駕照者，補助金額新臺幣1,300元，名額共計59,500名，期間自114年12月16日至115年12月16日止，符合報考駕照資格者皆可申請。\r\n二、為強化學生機車安全駕駛觀念，降低交通意外事故之風險，請學校運用各項集會時機加強宣導旨揭計畫，相關訊息可至交通部公路局「機車駕訓補助專區」網頁瀏覽(https://www.thb.gov.tw/cp.aspx?n=229)，並於115年11月17日（星期二）前寄電子信箱(simondream@mail.dyu.edu.tw)至學務處校安中心報名。\r\n如有問題，請洽詢承辦人邱先生(分機1269)。",
+    "content_hash": "8572bc50e2b7d2d0",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "scholarship",
+    "summary": "交通部公路局推出機車駕訓補助計畫，凡符合機車考照資格並至駕訓班完成訓練取得駕照者，可申請新臺幣1,300元補助。校內報名截止日期為115年11月17日。",
+    "highlights": [
+      "至駕訓班完成訓練並取得駕照",
+      "補助金額新臺幣1,300元",
+      "降低違規與事故風險",
+      "符合報考駕照資格者皆可申請"
+    ],
+    "tags": [
+      "交通安全",
+      "機車駕訓",
+      "補助金",
+      "助學金"
+    ],
+    "deadline_at": "2026-11-17T23:59:00+08:00",
+    "deadline_text": "115年11月17日前寄電子信箱至學務處校安中心報名",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": 1300,
+      "text": "補助金額新臺幣1,300元"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "符合報考駕照資格者",
+        "至機車駕訓班完成訓練並取得駕照"
+      ],
+      "source_text": "符合報考駕照資格者皆可申請"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

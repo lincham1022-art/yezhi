@@ -1,0 +1,134 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84699",
+    "is_mock": false,
+    "title": "《助學金》115學年度第1學期不利處境學生助學計畫「生活助學金」申請須知",
+    "category": "scholarship",
+    "summary": "115學年度第1學期大葉大學生活助學金開放申請，提供不利處境學生經濟支持。申請對象為符合家庭所得及身分條件之在學學生。申請期間自115年10月30日起至115年11月30日17:00止。",
+    "highlights": [
+      "提供不利處境學生生活助學金",
+      "申請期間：115/10/30至115/11/30",
+      "需登錄工讀系統並參加相關講習",
+      "在職班與領取同性質補助者不適用"
+    ],
+    "tags": [
+      "助學金",
+      "生活助學金",
+      "不利處境學生",
+      "校內工讀"
+    ],
+    "deadline_at": "2026-11-30T17:00:00+08:00",
+    "deadline_text": "115年11月30日(一)17:00止",
+    "starts_at": "2026-10-30T08:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "生活助學金"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": [
+        "hardship"
+      ],
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "家庭年所得計列人口：未婚未成年與父母或法定監護人合計；未婚已成年與父母或未成年時之法定監護人合計；已婚與配偶合計；離婚或配偶死亡者為學生本人。",
+        "在職班、學分班、或僅於夜間或假日上課、遠距學習者不適用。",
+        "領有低收入戶生活扶助（就學生活補助）、原住民低收入戶工讀助學金等政府提供同屬生活費性質之補助，或進行校外實習領有津貼者不適用。"
+      ],
+      "source_text": "不利處境學生助學計畫「生活助學金」"
+    },
+    "requirements": {
+      "interview": null,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "申請表",
+        "其他相關證明文件"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84699&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-12-10",
+      "fetched_at": "2026-12-16T19:02:13+08:00"
+    },
+    "contact": "聯絡人：吳語若\neMail：\nwj@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1184",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:51:31+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "《助學金》115學年度第1學期不利處境學生助學計畫「生活助學金」申請須知\n\n(******系統開放申請日期:115/10/30~115/11/30******)\r\n一.大葉大學不利處境學生助學計畫「生活助學金」申請須知及實施要點(如附件)\r\n   申請及收件日期為115年10月30日(五)8:00至115年11月30日(一)17:00止。 \r\n二.注意事項 \r\n   申請須知(如附)第二點:\r\n   二、家庭年所得(包括分離課稅所得)，應計列人口為：\r\n      (一)學生未婚者：\r\n          1.未成年：與其父母或法定監護人合計。\r\n          2.已成年：與其父母或未成年時之法定監護人合計。\r\n      (二)學生已婚者：與配偶合計(學生本人加學生配偶)。\r\n      (三)學生離婚或配偶死亡者：學生本人。\r\n註:\r\n一.下列學生不適用之：\r\n(一)在職班、學分班、或僅於夜間或假日上課、遠距學習者。\r\n(二)領有低收入戶生活扶助（就學生活補助）、原住民低收入戶工讀助學金等政府提供同屬生活費性質之補助，或進行校外實習領有津貼者。\r\n二.經錄取學生，若經查核不符資格，則取消資格。\r\n三.申請學生需先登錄工讀系統並參加工讀職前講習及職安講習:https://www.dyu.edu.tw/news.html?msg_ID=83595&pool_ID=1&isHidden=1&goBack=1",
+    "content_hash": "42fd971c20e77919",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "scholarship",
+    "summary": "115學年度第1學期大葉大學生活助學金開放申請，提供不利處境學生經濟支持。申請對象為符合家庭所得及身分條件之在學學生。申請期間自115年10月30日起至115年11月30日17:00止。",
+    "highlights": [
+      "提供不利處境學生生活助學金",
+      "申請期間：115/10/30至115/11/30",
+      "需登錄工讀系統並參加相關講習",
+      "在職班與領取同性質補助者不適用"
+    ],
+    "tags": [
+      "助學金",
+      "生活助學金",
+      "不利處境學生",
+      "校內工讀"
+    ],
+    "deadline_at": "2026-11-30T17:00:00+08:00",
+    "deadline_text": "115年11月30日(一)17:00止",
+    "starts_at": "2026-10-30T08:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "生活助學金"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": [
+        "hardship"
+      ],
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "家庭年所得計列人口：未婚未成年與父母或法定監護人合計；未婚已成年與父母或未成年時之法定監護人合計；已婚與配偶合計；離婚或配偶死亡者為學生本人。",
+        "在職班、學分班、或僅於夜間或假日上課、遠距學習者不適用。",
+        "領有低收入戶生活扶助（就學生活補助）、原住民低收入戶工讀助學金等政府提供同屬生活費性質之補助，或進行校外實習領有津貼者不適用。"
+      ],
+      "source_text": "不利處境學生助學計畫「生活助學金」"
+    },
+    "requirements": {
+      "interview": null,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "申請表",
+        "其他相關證明文件"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-900299",
+    "is_mock": false,
+    "title": "[公告]115-1申請修讀輔系、雙主修資格一覽表(修畢後有獎勵金喔!)[Notice] Application & Incentive Grants for Minors and Double Majors",
+    "category": "other",
+    "summary": "本校公告115學年度第1學期申請修讀輔系及雙主修，受理時間自115年11月16日至11月20日下午五點止。修畢輔系或雙主修學程者可依規定領取獎勵金。請至教務處網頁下載申請表並依各學系資格與規定辦理。",
+    "highlights": [
+      "申請期間：115年11月16日至11月20日",
+      "修畢雙主修可領獎勵金5,000元",
+      "修畢輔系可領獎勵金3,000元",
+      "各系所申請資格與檢附文件各有不同"
+    ],
+    "tags": [
+      "輔系",
+      "雙主修",
+      "跨領域",
+      "教務處",
+      "獎勵金"
+    ],
+    "deadline_at": "2026-11-20T17:00:00+08:00",
+    "deadline_text": "115年11月20日下午五點止",
+    "starts_at": "2026-11-16T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "修畢雙主修者發給獎勵金五千元；修畢輔系者發給獎勵金三千元（擇優發放單項獎勵金，以一次為限）。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": 70,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "各系所詳細申請資格、年級限制與學業成績門檻請參閱各系一覽表規定（例如部分系所要求歷年無任何一科不及格、限工學院相關系所等）",
+        "碩、博士班學生僅限申請輔系且不另授予學位"
+      ],
+      "source_text": "各學系申請資格請詳見附表「申請修讀輔系、雙主修資格一覽表」"
+    },
+    "requirements": {
+      "interview": null,
+      "online": false,
+      "team_size": null,
+      "documents": [
+        "申請表",
+        "主系學程影本",
+        "中文歷年成績單正本（依各系規定大一或碩一請提供前一學段成績單）",
+        "自傳（含申請說明）",
+        "師徒導師推薦函（部分系所規定）",
+        "讀書計畫（部分系所規定）",
+        "有利審查資料（部分系所規定）"
+      ]
+    },
+    "goal_tags": [
+      "graduate_school",
+      "employment",
+      "earn_money"
+    ],
+    "attachments": [
+      {
+        "type": "pdf",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDIxNS8xNjM3NzAucGRm",
+        "name": "115-1申請修讀輔系雙主修公告及資格一覽表[Notice] Application for Minors and Double Majors (Fall Semester 2026)",
+        "parsed": true
+      },
+      {
+        "type": "pdf",
+        "url": "https://aa.dyu.edu.tw/onLineTools/files/20251219135037_6944e7ad438fa.pdf",
+        "name": "修讀輔系、雙主修申請表 (Minor and Double Major Application Form)",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900299&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "教務處",
+      "published_at": "2026-11-10",
+      "fetched_at": "2026-12-16T19:03:11+08:00"
+    },
+    "contact": "聯絡人：葉鳳英\neMail：\nsuphie@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1395",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:58:06+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "[公告]115-1申請修讀輔系、雙主修資格一覽表(修畢後有獎勵金喔!)[Notice] Application & Incentive Grants for Minors and Double Majors\n\n1.本(115-1)學期申請時間為115年11月16日（週一）至11月20日（週五）下午五點止。\r\n1.Application Window: Nov 16 (Mon) – Nov 20 (Fri), 2026 (Deadline: 5:00 PM)\r\n2.各學系申請資格請詳見附表「申請修讀輔系、雙主修資格一覽表」，請逕行至教務處網頁下載「申請修讀輔系、雙主修申請表」，並依申請流程辦理。\r\n2.How to Apply: Download the application form from the Office of Academic Affairs website, check the eligibility list, and submit accordingly.\r\n3.為鼓勵同學跨領域修習，凡修畢雙主修或輔系學程者，得依據本校「學生修畢雙主修或輔系學程獎勵金發放辦法」領取獎勵金，修畢雙主修者發給獎勵金五千元；修畢輔系者發給獎勵金三千元，獎勵以一次為限，擇優發放單項獎勵金，歡迎同學踴躍參與修習。\r\n3.Completion Reward Grants:\r\nDouble Major: NT$5,000\r\nMinor: NT$3,000\r\n(One-time grant upon program completion)\r\n4.未盡事宜，請詳閱下方公告說明。\r\n4.For any matters not specified herein, please refer to the details in the announcement below.\r\n5.若有申請或修讀輔系雙主修的問題，請洽行政大樓一樓A108辦公室葉小姐\r\n5.If you have any questions regarding applying for or pursuing a minor or double major, please contact Ms. Yeh at Office A108 on the 1st floor of the Administration Building.\n\n【附件：115-1申請修讀輔系雙主修公告及資格一覽表[Notice] Application for Minors and Double Majors (Fall Semester 2026)】\n第 1 頁，共 1 頁 \n \n| \n| \n| \n| \n| \n| \n| \n| \n| \n| \n| \n| \n裝 \n| \n| \n| \n| \n| \n| \n| \n| \n訂 \n| \n| \n| \n| \n| \n| \n| \n| \n線 \n| \n| \n| \n| \n| \n| \n| \n| \n| \n| \n| \n| \n大葉大學 公告 \n發文日期：中華民國 115 年 11 月 11 日 \n發文字號：大葉教告字第 11500006 號 \n主旨：茲公告本校 115 學年度第 1 學期申請修讀雙主修或輔系資格暨相關說\n明。  \n依據：依「大葉大學學則」第 46 條及第 47 條規定辦理。 \n說明： \n一、 本(115-1)學期申請時間為 115 年 11 月 16 日（週一）至 11 月 20 日\n（週五）下午五點止。 \n二、 各學系申請資格請詳見附表「申請修讀輔系、雙主修資格一覽表」，\n請逕行至教務處網頁下載「申請修讀輔系、雙主修申請表」，並依\n申請流程辦理。 \n三、 研究所碩士(含碩專)班、博士班學生得申請本校同級(碩士修讀碩\n士，博士修讀博士)或向下一級(碩士下修學士，博士下修碩士)之輔\n系，但不另授予學位。 \n四、 為鼓勵同學跨領域修習，凡修畢雙主修或輔系學程者，得依據本校\n「學生修畢雙主修或輔系學程獎勵金發放辦法」領取獎勵金，修畢\n雙主修者發給獎勵金五千元；修畢輔系者發給獎勵金三千元，獎勵\n以一次為限，擇優發放單項獎勵金，歡迎同學踴躍參與修習。 \n五、 另，依據學則第十七條第一項第一款規定(略以) 「修習雙主修學\n生或修習教育學程學生，經核准得加修一至二科目，且合計最高修\n習學分數不得超過三十學分。」，故本(115-1)學期申請修讀雙主修\n經核准者，得於次(115-2)學期開學後，依註冊課務組之規定日期內\n申請超修，以利修習雙主修學程之科目。 \n六、 核准名單將於 115 年 12 月 16 日（週三）公告，屆時請同學至教務\n處網頁【教務資訊公告】內查詢。 \n \n \n1 \n附件一\n115-1 申請修讀輔系、雙主修資格一覽表(適用 115 學年度學程)\n學系名\n稱\n設定\n學制\n開放申\n請學制 各年級學生申請資格 需檢附文件\n機械與\n自動化\n工程學\n系\n大學部\n大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上\n1. 主系學程影本\n2. 中文歷年成績單正本\n2-1 大一請提供高中歷年成績單正本\n2-2 二年級 以上請提供中文歷年成績單正本\n3. 自傳(含申請說明)\n碩士班\n(限輔系)\n1 年級 \n前一學期學業總\n平均成績 70 分\n(含)以上 \n1. 主系學程影本\n2. 中文歷年成績單正本\n2-1 碩一請提供大學歷年成績單正本\n2-2 二年級以上請提供中文歷年成績單正本\n3. 自傳(含申請說明)\n4. 師徒導師推薦函\n5. 讀書計畫2 年級 \n歷年學業總平均\n成績 70 分(含)以\n上\n碩士班\n碩士班\n(限輔系)\n博士班\n(限輔系)\n1 年級 \n前一學期學業總\n平均成績 70 分\n(含)以上 \n1. 主系學程影本\n2. 中文歷年成績單正本\n2-1 碩一請提供大學歷年成績單正本\n2-2 博一請提供碩士歷年成績單正本\n2-2 二年級以上請提供中文歷年成績單正本\n3. 自傳(含申請說明)\n4. 師徒導師推薦函\n5. 讀書計畫\n2 年級 \n歷年學業總平均\n成績 70 分(含)以\n上\n博士班 評估各系所博士班專業領域差異較大，故不開放申請\n電機工\n程學系\n大學部\n大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上\n1. 主系學程影本\n2. 中文歷年成績單正本\n2-1 大一請提供高中歷年成績單正本\n2-2 二年級 以上請提供中文歷年成績單正本\n碩士班\n(限輔系) 1-2 年級 限工學院相關系 所。 1. 主系學程影本\n碩士班\n碩士班\n(限輔系) \n博士班\n(限輔系)\n1-2 年級 限工學院相關系 所。 1. 主系學程影本\n博士班 評估各系所博士班專業領域差異較大，故不開放申請\n半導體\n學士學\n位學程\n大學部 大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上\n1. 主系學程影本\n2. 中文歷年成績單正本\n2-1 大一請提供高中歷年成績單正本\n2-2 二年級 以上請提供中文歷年成績單正本\n資訊工\n程學系 大學部 大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上\n1. 主系學程影本\n2. 中文歷年成績單正本\n2-1 大一請提供高中歷年成績單正本\n2-2 二年級 以上請提供中文歷年成績單正本\n2 \n \n115-1 申請修讀輔系、雙主修資格一覽表(適用 115 學年度學程) \n學系名\n稱 \n設定 \n學制 \n開放申\n請學制 各年級學生申請資格 需檢附文件 \n碩士班 評估碩士班修業年限較短，學生恐無法於畢業前完成修課，故不開放申請。 \n環境與\n安全工\n程學系 \n大學部 大學部 1~4 年級 申請資格不拘 1. 主系學程影本 2. 自傳(含申請說明) \n碩士班 1. 評估碩士班修業年限較短，學生恐無法於畢業前完成修課，故不開放申請。 \n2. 評估各系所博士班專業領域差異較大，故不開放申請。 博士班 \n商業經\n營國際\n學士學\n位學程 \n大學部 \n(全英授課) \n大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n會計與\n資訊學\n系 \n大學部 大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n碩士班 \n碩專班 碩士屬專業學習，應依學程完整修習畢業學分數，故不開放申請。 \n財務金\n融學系 \n大學部 大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n進學班 考量修課人數限制，故不開放申請。 \n商業經\n營國際\n碩士學\n位學程 \n碩士班 碩士屬專業學習，應依學程完整修習畢業學分數，故不開放申請。 \n管理學\n院碩士\n在職專\n班 \n碩專班 考量空間設備限制，故不開放申請。 \n管理學\n院博士\n班 \n博士班 以博士班的專業知識培養作法，不適合開放。 \n設計學\n系 \n大學部 大學部 1~4 年級 歷年無任何一科 不及格 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n3. 自傳(含申請說明)  \n碩士班 考量修課人數限制，故不開放學生申請。 \n空間設\n計學系\n建築組 \n大學部 \n(輔系 3 名、 \n雙主修 3 名) \n大學部 1~4 年級 \n1. 歷年無任何一\n科不及格 \n2. 歷年學業總平\n均成績 70 分\n(含)以上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n3. 自傳(含申請說明) \n3 \n \n115-1 申請修讀輔系、雙主修資格一覽表(適用 115 學年度學程) \n學系名\n稱 \n設定 \n學制 \n開放申\n請學制 各年級學生申請資格 需檢附文件 \n空間設\n計學系\n室內設\n計組 \n大學部 \n(輔系 3 名、 \n雙主修 3 名) \n大學部 1~4 年級 \n1. 歷年無任何一\n科不及格 \n2. 歷年學業總平\n均成績 70 分\n(含)以上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n3. 自傳(含申請說明) \n多媒體\n數位內\n容學士\n學位學\n程 \n大學部 \n(輔系 5 名、 \n雙主修 5 名) \n大學部 1~4 年級 申請資格不拘 \n1. 主系學程影本 \n2. 師徒導師推薦函(大一學生必繳) \n3. 主任面試擇優錄取 \nAI 創新\n設計學\n士學位\n學程 \n大學部 \n(輔系 2 名、 \n雙主修 2 名) \n大學部 1~4 年級 申請資格不拘 \n1. 主系學程影本 \n2. 師徒導師推薦函(大一學生必繳) \n3. 主任面試擇優錄取 \n建築研\n究所 碩士班 考量修課人數限制，故不開放申請。 \n設計暨\n藝術學\n院碩士\n班 \n碩士班 \n(輔系 5 名) \n碩士班 \n(限輔系) \n1~2 年級 \n前一學期學業總\n平均成績 70 分\n(含)以上 \n1. 主系學程影本 \n2. 前一學期成績證明單正本 \n2-1 碩一請提供大學歷年成績單正本 \n2-2 二年級請提供前一學期成績證明單正本 \n3. 讀書計畫 \n碩專班 \n(輔系 5 名) \n碩專班 \n(限輔系) \n應用日\n語學系 大學部 \n大學部 \n進學班\n二年制 \n1~4 年級 \n申請資格不拘 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 碩一請提供大學歷年成績單正本 \n2-3 二年級以上請提供中文歷年成績單正本 \n碩士班 \n(限輔系) 1~2 年級 \n藥用植\n物與食\n品保健\n學系 \n大學部 \n大學部 \n進學班 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n碩士班 考量修課人數限制，故不開放申請。 \n博士班 \n生物醫\n學系 \n大學部 大學部 進學班 1~4 年級 歷年學業總平均 成績 70 分(含)以 上 1. 主系學程影本 2. 中文歷年成績單正本 2-1 大一請提供高中歷年成績單正本 2-2 二年級以上請提供中文歷年成績單正本 \n碩士班 考量修課人數限制，故不開放申請。 \n4 \n \n115-1 申請修讀輔系、雙主修資格一覽表(適用 115 學年度學程) \n學系名\n稱 \n設定 \n學制 \n開放申\n請學制 各年級學生申請資格 需檢附文件 \n觀光休\n閒學系 \n大學部 大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n碩士班 \n(輔系 3 名) \n碩士班 \n(限輔系) \n1~2 年級 \n前一學期學業總\n平均成績 70 分\n(含)以上 \n1. 主系學程影本 \n2. 前一學期成績證明單正本 \n2-1 碩一請提供大學歷年成績單正本 \n2-2 二年級請提供前一學期成績證明單正本 \n3. 有利審查資料 \n碩專班 \n(輔系 3 名) \n碩專班 \n(限輔系) \n餐旅管\n理學系 \n大學部 大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n進學班 考量修課時間有限，故不開放申請。 \n烘焙暨飲\n料調製學\n士學位學\n程 \n大學部 大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n進學班 考量修課時間有限，故不開放申請。 \n運動健\n康管理\n學系 \n大學部 大學部 1~4 年級 \n歷年學業總平均\n成績 70 分(含)以\n上 \n1. 主系學程影本 \n2. 中文歷年成績單正本 \n2-1 大一請提供高中歷年成績單正本 \n2-2 二年級以上請提供中文歷年成績單正本 \n3. 自傳(含申請說明) \n碩士班 考量修課人數限制，故不開放申請。 \n碩專班 考量修課人數限制，故不開放申請。 \n護理學\n系 \n大學部 為未來國家考試學系，為考量教學品質，故不開放申請。 \n二年制 報考資格需有護理師執照，故不開放申請。 \n碩士班 報考資格需有護理師執照，故不開放申請。 \n視光學\n系 \n大學部 本系為未來國家考試學系，為考量教學品質，本學期不開放申請。 \n碩士班 考量修課人數限制，故不開放申請。 \n職能治\n療學系 \n本系為具國家證照考試之學系，考量課程學分數及實習等因素，且顧及教學品質，故不開放\n申請。\n\n【附件：修讀輔系、雙主修申請表 (Minor and Double Major Application Form)】\n表單編號：2401-018 \n表單修改日期：114.12.15      \n修習學年度： \n登錄日期： \n大葉大學學生修讀 □輔 系 □雙主修 申請表   \nDa-Yeh University Application Form for □Minor Program □Double Majors \n○1  申請人填寫(To be Completed by the Applicant) \n申請日期 \nApplication Date \n(yyyy/mm/dd) 學  號 \nStudent ID No.  \n姓  名  \nName  聯絡電話 Contact Number  \n是否先修 \nPreparation Program \n☐ 否，本學期未選輔/雙課程。 No, I have not enrolled in any minor/double major courses this semester. \n☐ 是，本學期已選輔/雙課程（檢附選課清單） \nYes, I have enrolled in minor/double major courses this semester (Please attach the the Course Selection List). \n應繳資料 \nRequired Documents \n□主系學程 Main Department Curriculum         □選課清單 Course Selection List \n□加修學系審查資料(請詳見申請資格公告)   \nAdditional Dept. Review Documents (please refer to the eligibility announcement) \n主修學制別 \nMajor Program Type \n□日間學士班 Undergraduate Day \nProgram \n□進修學士班 Continuing Education \nBachelor Degree Program \n□碩士班 Master’s Program \n□碩士在職專班 In-service Master's \nProgram \n□博士班 Doctoral Program \n□二年制在職專班 Two-Year In-\nService Program \n申請加修 \n學制別 \nIntended Additional \nProgram Type \n□ 日間學士班 Undergraduate Day \nProgram \n□進修學士班 Continuing Education \nBachelor Degree Program \n□碩士班 Master’s Program \n□碩士在職專班 In-service Master's \nProgram \n□博士班 Doctoral Program \n主修學系 \nMajor \nDepartment \n \n申請加修學系 \nApplication for Minor/ \nMajors Department  \n審核及簽核 (Review and Approval ) \n○2  主修學系簽核 Major Dept. Approval ○3 加修學系審核 Application Dept. Review \n導師/指導教授 \nAcademic Advisor or \nThesis Advisor \n認可學生具有選讀□ 輔系\n/□ 雙主修能力 \nApproved: The student is deemed qualified \nto pursue a minor or double major. \n \n \n \n \n(簽章 signature) \n加修學系 \n資格審核 \nEligibility  Review for \nAdditional Program \nApplication \n□符合申請資格，同意修習。 \nEligible for application; approved to \nenroll. \n□因名額限制，不予同意修習。 \nNot approved due to quota limitations. \n□不符合申請資格，不同意修習。 \nNot eligible for application; enrollment \ndenied. \n資格審核者 \nEligibility Reviewer (簽章 signature) \n主系系主任 \nChair of Major \nDepartment (簽章 signature) \n加修學系主任 \nChair of the Minor/ \nMajors (簽章 signature) \n注意事項 Important Notes \n一、碩、博士班學生僅限申請輔系。Graduate students (Master’s and Doctoral) are only eligible to apply for a minor. \n二、申請日期依本校行事曆公告之日期，逾期不予受理。 \nThe application date shall follow the schedule announced in the university calendar. Late submissions will not be accepted. \n三、修課學分上限 Maximum Allowed Credits： \n◆輔 系：當學期所修之輔系科目與主系之學分合併計算，不得超過該學期規定上限學分數。  \nMinor Program: The combined credits of minor courses and major courses in the same semester must not exceed the maximum credit \nlimit set for that semester. \n◆雙主修：雙主修學生每學期得超修一至二門課(最多六學分)，超修之學分以雙主修課程為限。 \nDouble Major: Students pursuing a double major may take one to two additional courses per semester (up to six credits), and the extra \ncredits must be from courses related to the second major. \n四、請於申請資格時一併辦理學分抵免，並依各系所訂之輔系或雙主修學程修習。  \nPlease complete the credit transfer process during the qualification review and follow the curriculum requirements for minors or double \nmajors as stipulated by each department.. \n五、有關修讀輔系、雙主修之規定請詳閱本校修讀輔系辦法及本校修讀雙主修辦法。 \nFor detailed regulations regarding minors and double majors, please refer to the university’s Guidelines for Minors and Guidelines for \nDouble Majors.. \n(Steps:○1 ○2 ○3 )",
+    "content_hash": "795258e3404c82c2",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "other",
+    "summary": "本校公告115學年度第1學期申請修讀輔系及雙主修，受理時間自115年11月16日至11月20日下午五點止。修畢輔系或雙主修學程者可依規定領取獎勵金。請至教務處網頁下載申請表並依各學系資格與規定辦理。",
+    "highlights": [
+      "申請期間：115年11月16日至11月20日",
+      "修畢雙主修可領獎勵金5,000元",
+      "修畢輔系可領獎勵金3,000元",
+      "各系所申請資格與檢附文件各有不同"
+    ],
+    "tags": [
+      "輔系",
+      "雙主修",
+      "跨領域",
+      "教務處",
+      "獎勵金"
+    ],
+    "deadline_at": "2026-11-20T17:00:00+08:00",
+    "deadline_text": "115年11月20日下午五點止",
+    "starts_at": "2026-11-16T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "修畢雙主修者發給獎勵金五千元；修畢輔系者發給獎勵金三千元（擇優發放單項獎勵金，以一次為限）。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": 70,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "各系所詳細申請資格、年級限制與學業成績門檻請參閱各系一覽表規定（例如部分系所要求歷年無任何一科不及格、限工學院相關系所等）",
+        "碩、博士班學生僅限申請輔系且不另授予學位"
+      ],
+      "source_text": "各學系申請資格請詳見附表「申請修讀輔系、雙主修資格一覽表」"
+    },
+    "requirements": {
+      "interview": null,
+      "online": false,
+      "team_size": null,
+      "documents": [
+        "申請表",
+        "主系學程影本",
+        "中文歷年成績單正本（依各系規定大一或碩一請提供前一學段成績單）",
+        "自傳（含申請說明）",
+        "師徒導師推薦函（部分系所規定）",
+        "讀書計畫（部分系所規定）",
+        "有利審查資料（部分系所規定）"
+      ]
+    },
+    "goal_tags": [
+      "graduate_school",
+      "employment",
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

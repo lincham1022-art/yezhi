@@ -1,0 +1,157 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-83971",
+    "is_mock": false,
+    "title": "《轉知》104人力銀行舉辦2026第二屆「實習打工故事競賽」",
+    "category": "competition",
+    "summary": "104人力銀行舉辦第二屆「實習打工故事競賽」，邀請大專院校在學學生及2026年應屆畢業生投稿實習或打工經驗。活動設有文字組及短影音組，總獎金超過16萬元，徵件至2026年9月28日止。",
+    "highlights": [
+      "總獎金超過新臺幣16萬元",
+      "分為文字組及短影音組",
+      "前100名投稿享早鳥獎勵",
+      "徵件至2026年9月28日"
+    ],
+    "tags": [
+      "實習",
+      "打工",
+      "競賽",
+      "職涯",
+      "獎金"
+    ],
+    "deadline_at": "2026-09-28T23:59:00+08:00",
+    "deadline_text": "2026年9月28日",
+    "starts_at": "2026-08-10T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": 160000,
+      "text": "活動總獎金超過新臺幣16萬元，另提供前100名完成投稿者LINE POINTS 100點早鳥獎勵。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "大專院校在學學生及2026年應屆畢業生",
+        "具同一機構或產業累積120小時以上之實習或打工經驗"
+      ],
+      "source_text": "大專院校在學學生及2026年應屆畢業生，於同一機構或產業實習或打工累積時數達120小時者。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "文字組：800字內故事、工作照片1-3張",
+        "短影音組：45-90秒的直式影片"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "earn_money"
+    ],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=83971&pool_ID=1&isHidden=1&img=file/F0632/160844.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/F0632/160844.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83971&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-08-19",
+      "fetched_at": "2026-12-16T19:06:11+08:00"
+    },
+    "contact": "聯絡人：陳美伶\neMail：\nlynnchen@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1241",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:45:05+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫截止時刻"
+      ]
+    },
+    "raw_text": "《轉知》104人力銀行舉辦2026第二屆「實習打工故事競賽」\n\n查看原圖\n一、104人力銀行辦理2026第二屆「實習打工故事競賽」，邀請大專院校學生投稿實習或打工中的學習、挑戰與成長故事，讓真實經驗成為其他學生探索職涯的重要參考。\r\n二、本屆設有文字組及短影音組，學生可擇一投稿，亦可跨組參加；活動總獎金超過新臺幣16萬元，另提供前100名完成投稿者LINE POINTS 100點早鳥獎勵。\r\n三、活動資訊如下：\r\n(一)徵件期間：2026年8月10日至9月28日。\r\n(二)參賽對象：大專院校在學學生及2026年應屆畢業生。\r\n(三)參賽資格：具同一機構或產業累積120小時以上之實習或打工經驗。\r\n(四)活動詳情及投稿網址：https://students104.pse.is/9gjesu\r\n四、邀請貴校職輔單位可協助透過校內網站、職涯輔導相關平台、電子郵件及其他合適管道轉知活動資訊，並鼓勵具實習或打工經驗之學生踴躍投稿。\r\n五、為協助校園推廣，本公司將於開學前另寄送活動實體宣傳海報至貴校，敬請協助張貼於職涯輔導單位公布欄或其他學生經常接觸之校園空間。",
+    "content_hash": "22c865c92d904393",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "competition",
+    "summary": "104人力銀行舉辦第二屆「實習打工故事競賽」，邀請大專院校在學學生及2026年應屆畢業生投稿實習或打工經驗。活動設有文字組及短影音組，總獎金超過16萬元，徵件至2026年9月28日止。",
+    "highlights": [
+      "總獎金超過新臺幣16萬元",
+      "分為文字組及短影音組",
+      "前100名投稿享早鳥獎勵",
+      "徵件至2026年9月28日"
+    ],
+    "tags": [
+      "實習",
+      "打工",
+      "競賽",
+      "職涯",
+      "獎金"
+    ],
+    "deadline_at": "2026-09-28T23:59:00+08:00",
+    "deadline_text": "2026年9月28日",
+    "starts_at": "2026-08-10T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": 160000,
+      "text": "活動總獎金超過新臺幣16萬元，另提供前100名完成投稿者LINE POINTS 100點早鳥獎勵。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "大專院校在學學生及2026年應屆畢業生",
+        "具同一機構或產業累積120小時以上之實習或打工經驗"
+      ],
+      "source_text": "大專院校在學學生及2026年應屆畢業生，於同一機構或產業實習或打工累積時數達120小時者。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "文字組：800字內故事、工作照片1-3張",
+        "短影音組：45-90秒的直式影片"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫截止時刻"
+    ]
+  }
+}

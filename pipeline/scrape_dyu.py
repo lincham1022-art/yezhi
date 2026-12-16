@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import base64
 import hashlib
+import html
 import io
 import json
 import re
@@ -28,7 +29,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 BASE = "https://bulletin.dyu.edu.tw/"
-SITE_NAME = "大葉大學校園公告（一般行政）"
+SITE_NAMES = {1: "大葉大學校園公告（一般行政）", 5100: "大葉大學資訊工程學系 最新消息"}
 SOURCE_CODE = "dyu-bulletin"
 REQUEST_INTERVAL = 3.0  # 秒
 MAX_ATTACHMENT_BYTES = 10 * 1024 * 1024
@@ -44,8 +45,9 @@ INCLUDE = {
     "competition": ["競賽", "比賽", "大賽", "徵件", "徵選", "創作獎勵"],
     "internship": ["實習"],
     "research": ["專題研究", "研究計畫"],
+    "activity": ["年會", "營隊", "人才培訓", "開放申請"],
 }
-EXCLUDE = ["名單", "獲獎", "得獎", "成績公布", "成績公告", "核發", "查調結果", "手冊", "修正", "人氣投票", "勘誤", "寄宿家庭", "教師"]
+EXCLUDE = ["週會", "幹部研習", "口試", "面試通知", "課程進度", "開課", "問卷", "畢業證書", "名單", "獲獎", "得獎", "成績公布", "成績公告", "核發", "查調結果", "手冊", "修正", "人氣投票", "勘誤", "寄宿家庭", "教師"]
 
 _last_request = 0.0
 
@@ -75,8 +77,8 @@ def guess_category(title: str) -> str | None:
     return None
 
 
-def fetch_list(since: date, until: date) -> list[dict]:
-    url = f"{BASE}index.php?pool_ID=1&target=0&sdate={since}&edate={until}&isHidden=1&goBack=1"
+def fetch_list(since: date, until: date, pool: int = 1) -> list[dict]:
+    url = f"{BASE}index.php?pool_ID={pool}&target=0&sdate={since}&edate={until}&isHidden=1&goBack=1"
     r = polite_get(url)
     r.encoding = "utf-8"
     m = re.search(r"var data = '(.*?)';\s*\n", r.text)
@@ -85,6 +87,8 @@ def fetch_list(since: date, until: date) -> list[dict]:
     items = json.loads(m.group(1).replace("\\'", "'"))
     for it in items:
         it["update"] = it.get("update", "").strip()
+        it["title"] = html.unescape(it["title"]).strip()
+        it["org"] = html.unescape(it.get("org") or "")
     return items
 
 
@@ -248,6 +252,7 @@ def main() -> None:
     ap.add_argument("--since", default=str(date.today() - timedelta(days=120)))
     ap.add_argument("--until", default=str(date.today()))
     ap.add_argument("--limit", type=int, default=25)
+    ap.add_argument("--pool", type=int, default=1, help="公告分類：1=一般行政，5100=資訊工程學系")
     ap.add_argument("--refresh", action="store_true", help="已存在的公告也重新擷取（用於偵測更新）")
     ap.add_argument("--repair", action="store_true", help="修正舊版擷取的標題／單位／版型圖片（只重抓列表 1 次）")
     args = ap.parse_args()
@@ -256,11 +261,14 @@ def main() -> None:
         return
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
-    items = fetch_list(date.fromisoformat(args.since), date.fromisoformat(args.until))
+    items = fetch_list(date.fromisoformat(args.since), date.fromisoformat(args.until), args.pool)
     print(f"列表共 {len(items)} 則（{args.since} ~ {args.until}）")
 
+    lo, hi = args.since.replace("-", "/"), args.until.replace("-", "/")
+    in_range = [it for it in items if lo <= it["update"][:10] <= hi]
+    print(f"其中發布日期在範圍內 {len(in_range)} 則（其餘為置頂的舊公告，不處理）")
     picked = []
-    for it in items:
+    for it in in_range:
         cat = guess_category(it["title"])
         if cat:
             picked.append((it, cat))
@@ -274,7 +282,7 @@ def main() -> None:
         if out.exists() and not args.refresh:
             print(f"  略過（已擷取）：{it['ID']}")
             continue
-        page_url = f"{BASE}index.php?msg_ID={it['ID']}&pool_ID=1&isHidden=1&goBack=1"
+        page_url = f"{BASE}index.php?msg_ID={it['ID']}&pool_ID={args.pool}&isHidden=1&goBack=1"
         try:
             r = polite_get(page_url)
             r.encoding = "utf-8"
@@ -288,7 +296,7 @@ def main() -> None:
             "id": f"{SOURCE_CODE}-{it['ID']}",
             "source": {
                 "url": page_url,
-                "site": SITE_NAME,
+                "site": SITE_NAMES.get(args.pool, f"大葉大學校園公告（pool {args.pool}）"),
                 "publisher": d["publisher"] or it.get("org"),
                 "published_at": it["update"].replace("/", "-") or None,
                 "fetched_at": now_iso(),

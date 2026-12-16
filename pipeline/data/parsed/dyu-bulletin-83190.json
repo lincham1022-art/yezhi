@@ -1,0 +1,114 @@
+{
+  "is_opportunity": false,
+  "announcement": {
+    "id": "dyu-bulletin-83190",
+    "is_mock": false,
+    "title": "[[交通安全宣導]]有關「機車駕訓考照」補助注意事項",
+    "category": "other",
+    "summary": "這是一則關於交通部公路局推動「機車駕訓考照」補助的注意事項宣導公告。說明補助係由駕駛訓練機構於學員完成訓練取得駕照後申請，無預先保留名額，額滿即止，提醒同學若有意參訓可逕向鄰近駕訓班報名。",
+    "highlights": [
+      "機車駕訓考照補助注意事項",
+      "補助由駕訓班於取得駕照後申請",
+      "暑期為高峰期請逕向鄰近駕訓班報名"
+    ],
+    "tags": [
+      "交通安全",
+      "機車駕訓",
+      "補助",
+      "宣導"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "依交通部公路局機車駕駛訓練制度補助作業要點辦理"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83190&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-06-25",
+      "fetched_at": "2026-12-16T20:27:46+08:00"
+    },
+    "contact": "聯絡人：張哲維\neMail：\nchewe564@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1261",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:42:22+08:00",
+      "confidence": "high",
+      "issues": [
+        "本公告為純交通安全與補助制度宣導，非學生可直接申請之機會"
+      ]
+    },
+    "raw_text": "[[交通安全宣導]]有關「機車駕訓考照」補助注意事項\n\n一、依「交通部公路局推動機車駕駛訓練制度補助作業要點」規定，\r\n    補助係由「駕駛訓練機構」於學員完成訓練，取得駕駛執照，且\r\n    符合補助資格後始提出申請，尚無法預先保留特定學校或團體參\r\n    訓補助名額，若公告補助名額用罄，將終止不受理申請補助。\r\n二、暑假期間為機車駕訓參訓高峰期，若同學有意早完成訓練取得駕\r\n    照申領補助，請利用課餘時間逕向鄰近駕訓班報名參訓，以維個\r\n    人權益。",
+    "content_hash": "0f5d587dbc165fdb",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": false,
+    "category": "other",
+    "summary": "這是一則關於交通部公路局推動「機車駕訓考照」補助的注意事項宣導公告。說明補助係由駕駛訓練機構於學員完成訓練取得駕照後申請，無預先保留名額，額滿即止，提醒同學若有意參訓可逕向鄰近駕訓班報名。",
+    "highlights": [
+      "機車駕訓考照補助注意事項",
+      "補助由駕訓班於取得駕照後申請",
+      "暑期為高峰期請逕向鄰近駕訓班報名"
+    ],
+    "tags": [
+      "交通安全",
+      "機車駕訓",
+      "補助",
+      "宣導"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "依交通部公路局機車駕駛訓練制度補助作業要點辦理"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [],
+    "confidence": "high",
+    "issues": [
+      "本公告為純交通安全與補助制度宣導，非學生可直接申請之機會"
+    ]
+  }
+}

@@ -19,12 +19,15 @@ function useCoreQuery<T>(fn: () => Promise<T>, initial: T, deps: unknown[]): Asy
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const fnRef = useRef(fn);
-  fnRef.current = fn;
   const callId = useRef(0);
 
-  const reload = useCallback(() => {
+  useEffect(() => {
+    fnRef.current = fn;
+  });
+
+  /** 執行查詢；setState 只在非同步回呼中呼叫 */
+  const load = useCallback(() => {
     const id = ++callId.current;
-    setLoading(true);
     fnRef
       .current()
       .then((v) => {
@@ -41,8 +44,14 @@ function useCoreQuery<T>(fn: () => Promise<T>, initial: T, deps: unknown[]): Asy
       });
   }, []);
 
+  /** 手動或資料變動時重新整理（顯示 loading） */
+  const reload = useCallback(() => {
+    setLoading(true);
+    load();
+  }, [load]);
+
   useEffect(() => {
-    reload();
+    load();
     return subscribe(reload);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, deps);

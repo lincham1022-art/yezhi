@@ -1,0 +1,126 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84747",
+    "is_mock": false,
+    "title": "◇◆訊息轉知◇◆ Sowal語你爭霸！115年原住民族語線上遊戲電競賽",
+    "category": "competition",
+    "summary": "原住民族語言研究發展基金會舉辦「Sowal語你爭霸！115年原住民族語線上遊戲電競賽」，全台大專院校在學學生均可組隊參賽，總獎金高達29萬1,000元，冠軍最高可獲8萬元。報名截止時間為115年10月12日中午12時。",
+    "highlights": [
+      "總獎金高達新臺幣29萬1,000元",
+      "決賽冠軍最高可獲8萬元獎金",
+      "融合16族42語別族語題庫",
+      "大專院校在學學生均可組隊"
+    ],
+    "tags": [
+      "原住民族文化",
+      "電競",
+      "語言",
+      "競賽",
+      "獎金"
+    ],
+    "deadline_at": "2026-10-12T12:00:00+08:00",
+    "deadline_text": "即日起至115年10月12日（星期一）中午12時止",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": 291000,
+      "text": "總獎金高達新臺幣29萬1,000元，學生決賽冠軍最高可獲8萬元，另設有指導老師獎金及獲獎證明。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": "大專院校（含）以下全台在學學生均可組隊參賽"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84747&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-10-12",
+      "fetched_at": "2026-12-16T19:04:31+08:00"
+    },
+    "contact": "聯絡人：張念慈\neMail：\nlisi@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 5051",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:52:25+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "◇◆訊息轉知◇◆ Sowal語你爭霸！115年原住民族語線上遊戲電競賽\n\n財團法人原住民族語言研究發展基金會-來函\r\nSowal語你爭霸！115年原住民族語線上遊戲電競賽\r\n一、為突破傳統語言學習限制，本基金會攜手原住民族委員會及PaGamO線上遊戲化學習平台，將16族42語別之族語題庫融入遊戲機制，辦理旨揭跨校電競賽事，期透過寓教於樂方式激發學生族語學習興趣與文化認同。\r\n二、本賽事大專院校（含）以下全台在學學生均可組隊參賽；競賽內容兼具趣味性與教育性，極適合做為校園本土語言、母語推廣及多元文化教育之輔助學習活動。\r\n三、活動重點資訊如下：\r\n(一)報名時間：即日起至115年10月12日（星期一）中午12時止。\r\n(二)賽事獎勵：總獎金高達新臺幣29萬1,000元，學生決賽冠軍最高可獲8萬元；賽事特設立指導老師獎金（初賽及決賽前15名指導老師皆可獲獎金獎勵），並頒發獲獎證明。\r\n(三)報名方式：採線上報名，詳情請至活動官網（https://esports.pagamo.org/register/2026ilrdf/information）查詢。\r\n四、檢附旨揭賽事電子海報，敬請貴校協助發布於校園網站，並請本土語文領域教師、族語老師、社團指導老師或相關處室，優先鼓勵或協助學生組隊報名。",
+    "content_hash": "f125d178a67d5508",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "competition",
+    "summary": "原住民族語言研究發展基金會舉辦「Sowal語你爭霸！115年原住民族語線上遊戲電競賽」，全台大專院校在學學生均可組隊參賽，總獎金高達29萬1,000元，冠軍最高可獲8萬元。報名截止時間為115年10月12日中午12時。",
+    "highlights": [
+      "總獎金高達新臺幣29萬1,000元",
+      "決賽冠軍最高可獲8萬元獎金",
+      "融合16族42語別族語題庫",
+      "大專院校在學學生均可組隊"
+    ],
+    "tags": [
+      "原住民族文化",
+      "電競",
+      "語言",
+      "競賽",
+      "獎金"
+    ],
+    "deadline_at": "2026-10-12T12:00:00+08:00",
+    "deadline_text": "即日起至115年10月12日（星期一）中午12時止",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": 291000,
+      "text": "總獎金高達新臺幣29萬1,000元，學生決賽冠軍最高可獲8萬元，另設有指導老師獎金及獲獎證明。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": "大專院校（含）以下全台在學學生均可組隊參賽"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

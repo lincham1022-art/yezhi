@@ -102,6 +102,7 @@ mobile/src/screens、components、theme、app/(路由)（Codex）  畫面
 | `min_avg_score` | number \| null | `sensitive.avg_score`（百分制） |
 | `economic_status` | EconomicStatus[] \| null | `sensitive.economic_status`（具備其一即符合） |
 | `identities` | Identity[] \| null | `sensitive.identities`（具備其一即符合） |
+| `economic_or_identity` | boolean（選填，預設 false） | true = 經濟狀況與特殊身分**擇一**符合即可，合併為一項「經濟或身分條件」比對 |
 | `other_conditions` | string[] | 無法結構化的條件 → 一律「需自行確認」 |
 | `source_text` | string \| null | 資格段落原文 |
 
@@ -305,7 +306,7 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 |---|---|---|
 | `loadDemoProfile()` | 【開發／Demo 用】把模擬 Demo 人物（資訊學院資工系大三、平均 85、想讀研究所、對 AI 與程式設計有興趣、不想面試）寫入本機個人資料 | ✅ |
 
-在 Demo 人物下，模擬公告的實際引擎輸出（以 2026-12-16 20:00 計算）可在 `src/app/index.tsx` 驗證畫面看到。
+Demo 操作入口：個人中心 → 載入模擬人物 → 回首頁看推薦（原 `src/app/index.tsx` 驗證頁已由 Codex 的分頁路由取代）。
 
 ---
 
@@ -326,4 +327,5 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 | 日期 | 版本 | 內容 |
 |---|---|---|
 | 2026-12-16 | 1.0 | 初版 |
+| 2026-12-16 | 1.0 | Eligibility 新增選填欄位 `economic_or_identity`（相容舊資料） |
 | 2026-12-16 | 1.0 | 唯讀函式、hooks、收藏、個人資料儲存完成；新增 `isSaved`、`loadDemoProfile`；移除手寫 `MOCK_MATCHES`；補充推薦原因規則 |

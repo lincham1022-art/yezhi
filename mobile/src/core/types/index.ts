@@ -52,6 +52,11 @@ export interface Eligibility {
   economic_status: EconomicStatus[] | null;
   /** 須具備其中之一的特殊身分。null = 無身分條件 */
   identities: Identity[] | null;
+  /**
+   * true = 經濟狀況與特殊身分「擇一」即可（例如「具學雜費減免資格者：低收入戶、身心障礙、原住民…」）。
+   * 未提供或 false = 兩者都要符合。
+   */
+  economic_or_identity?: boolean;
   /** 無法結構化的條件（例如「操行成績 80 分以上」），App 一律顯示為「需自行確認」 */
   other_conditions: string[];
   /** 公告原文中的資格段落（原文對照用） */

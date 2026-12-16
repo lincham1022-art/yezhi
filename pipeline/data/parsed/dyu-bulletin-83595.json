@@ -1,0 +1,157 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-83595",
+    "is_mock": false,
+    "title": "《工讀職前講習及職安講習》115-1申請校內一般工讀及生活助學金學生",
+    "category": "activity",
+    "summary": "本公告為115學年度第1學期申請校內一般工讀及生活助學金學生的必要講習。參與學生需完成工讀職前講習並繳交心得單、完成職安講習與測驗，並至學生資訊系統登錄。公告有效期限至2027年1月31日止。",
+    "highlights": [
+      "需觀看工讀職前講習影片並繳交心得單",
+      "需完成4門職安課程並通過線上測驗",
+      "須至學生資訊系統登錄一般工讀及生活助學金申請",
+      "須繳交個人帳戶影本至總務處財物管理組"
+    ],
+    "tags": [
+      "工讀",
+      "助學金",
+      "職安講習",
+      "職前講習",
+      "校內活動"
+    ],
+    "deadline_at": "2027-01-31T23:59:00+08:00",
+    "deadline_text": "2027-01-31",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "具備校內一般工讀及生活助學金之申請資格"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "需參加工讀職前講習課程並通過心得審核",
+        "每學年需參加職安講習課程並進行測驗",
+        "需於學生資訊系統登錄工讀申請並繳交個人帳戶影本至總務處財物管理組"
+      ],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "工讀職前講習心得單",
+        "個人帳戶影本"
+      ]
+    },
+    "goal_tags": [
+      "earn_money",
+      "employment"
+    ],
+    "attachments": [
+      {
+        "type": "doc",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDAyOC8xNTk5NTIuZG9jeA%3D%3D",
+        "name": "工讀職前講習心得單-word",
+        "parsed": false
+      },
+      {
+        "type": "pdf",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDAyOC8xNTk5NTMucGRm",
+        "name": "工讀職前講習心得單-pdf",
+        "parsed": true
+      },
+      {
+        "type": "pdf",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDAyOC8xNTk5NTQucGRm",
+        "name": "職業安全衛生教育訓練課程",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83595&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-07-23",
+      "fetched_at": "2026-12-16T20:27:42+08:00"
+    },
+    "contact": "聯絡人：吳語若\neMail：\nwj@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1184",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:44:24+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫明明確的報名截止時刻，採用網頁有效日期結束日之23:59"
+      ]
+    },
+    "raw_text": "《工讀職前講習及職安講習》115-1申請校內一般工讀及生活助學金學生\n\n一.校內一般工讀及生活助學金學生需完成下列才能完成申請:\r\n1.參加《工讀職前講習》課程並寫心得：在學期間參加１次。\r\n2.參加《職安講習》課程並進行測驗：每學年參加1次。\r\n3.登錄《工讀申請》：每學年，網址：http://sis.dyu.edu.tw/\r\n(首頁：學生資訊系統/活動與生活/工讀/工讀申請:勾選「一般工讀生」&「生活助學金」並輸入專長後存檔)。\r\n註：學生必須繳交個人帳戶影本至總務處財物管理組A106。\r\n二.《工讀職前講習》：以「影片研習」方式進行，注意事項如下：\r\n1.觀看影片：台新銀行人力資源處經理 廖純綺：進入職場前，一定要知道的6件事！https://www.youtube.com/watch?v=4wvBogG7hHQ\r\n2.請同學觀看影片後，將「工讀職前講習心得單」(依附件格式填寫)以電子檔方式寄至wj@mail.dyu.edu.tw，或繳交紙本至生輔組(A113)吳小姐。\r\n3.心得單內容請務必與演講主題相符，若心得與主題無關，將請同學修正重繳(僅重繳一次機會)，通過審核，即完成參與工讀職前講習。\r\n４.因應個資保護法將不公告通過名單於網頁上，通過講習名單請於繳交後3日(不包含例假日、星期六/日），自行上《學生資訊系統》查詢評核結果，並至活動與生活/工讀系統/申請工讀/填寫相關資料，才具有工讀資格。\r\n三.《職安講習》：以「影片研習」方式進行，請參附件。\r\n四.其它宣導事項：\r\n1.依據勞工退休金條例，如有受僱於適用勞動基準法之事業單位工作，除應留意雇主是否依法提繳勞工退休金，並可主動向雇主表明參加個人自願提繳，以維護其退休金權益，相關資訊可至勞動部勞工保險局全球資訊網之「交流園地／宣導專區／懶人包」專區查閱。\r\nhttps://www.bli.gov.tw\r\n2.雇主是否依法提繳勞工退休金相關訊息，請查閱勞動部勞工保險局全球資訊網「勞退自願提繳好處多，勞工朋友及早來參加」。\r\nhttps://events.bli.gov.tw/Activities/202205_02/\r\n3.勞動部「工讀生勞動權益e化資料」。\r\nhttps://job.\r\ntaiwanjobs.gov.tw/internet/special2/student_new\r\n/docDetail.aspx?uk=372&docid=91\n\n【附件：工讀職前講習心得單-pdf】\n____學年度第__學期大葉大學工讀職前講習心得單 \n演講主題： 姓名： \n系級： 學號： \n心得（約 250 字）：(標楷體，字體 13) \n \n \n \n \n \n \n \n \n \n \n \n \n \n請觀看演講影片後填寫此份心得單，以電子檔寄至 wj@mail.dyu.edu.tw， \n或繳交至 A113 辦公室吳小姐，需繳交此份心得單，才完成工讀職前講習。\n\n【附件：職業安全衛生教育訓練課程】\n大葉大學學生職業安全衛生教育訓練課程 \n請以Chrome 開啟網頁或利用手機掃描課程之 QR-Code 上網觀看，進入課程網\n頁按「直接觀看」開啟課程。 \n課程 1：危害性化學品標示及通識規則 60 分鐘 \n網址https://isafeel.osha.gov.tw/info/10000044 \n \n課程 2：製造業常見危害–墜落滾落危害 60 分鐘\n網址https://isafeel.osha.gov.tw/info/10000008 \n \n \n \n \n課程 3：製造業常見危害–感電危害預防 60 分鐘\n網址 https://isafeel.osha.gov.tw/info/10000033 \n \n \n \n \n課程 4：大葉大學職業安全衛生工作守則 \n網址http://cesh.dyu.edu.tw/safety/s04.pdf \n課程測驗(網址https://reurl.cc/Qa1Mz2)，填答完成者視同出席。",
+    "content_hash": "e5577f7388adecc1",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "activity",
+    "summary": "本公告為115學年度第1學期申請校內一般工讀及生活助學金學生的必要講習。參與學生需完成工讀職前講習並繳交心得單、完成職安講習與測驗，並至學生資訊系統登錄。公告有效期限至2027年1月31日止。",
+    "highlights": [
+      "需觀看工讀職前講習影片並繳交心得單",
+      "需完成4門職安課程並通過線上測驗",
+      "須至學生資訊系統登錄一般工讀及生活助學金申請",
+      "須繳交個人帳戶影本至總務處財物管理組"
+    ],
+    "tags": [
+      "工讀",
+      "助學金",
+      "職安講習",
+      "職前講習",
+      "校內活動"
+    ],
+    "deadline_at": "2027-01-31T23:59:00+08:00",
+    "deadline_text": "2027-01-31",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "具備校內一般工讀及生活助學金之申請資格"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "需參加工讀職前講習課程並通過心得審核",
+        "每學年需參加職安講習課程並進行測驗",
+        "需於學生資訊系統登錄工讀申請並繳交個人帳戶影本至總務處財物管理組"
+      ],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "工讀職前講習心得單",
+        "個人帳戶影本"
+      ]
+    },
+    "goal_tags": [
+      "earn_money",
+      "employment"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫明明確的報名截止時刻，採用網頁有效日期結束日之23:59"
+    ]
+  }
+}

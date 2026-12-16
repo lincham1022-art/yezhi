@@ -38,7 +38,12 @@ PROMPT_FILE = ROOT / "prompts" / "parse_announcement.md"
 TZ = timezone(timedelta(hours=8))
 
 load_dotenv(ROOT.parent / ".env")
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+# 12/16 實測：gemini-3.8-flash 多次 503／504 逾時，flash-lite 約 9 秒完成，因此預設用 flash-lite
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+# 主模型忙碌（503／429）或逾時時依序改用的備援模型
+FALLBACK_MODELS = [m.strip() for m in os.getenv("GEMINI_FALLBACK_MODELS", "gemini-3.6-flash").split(",") if m.strip()]
+REQUEST_TIMEOUT_MS = int(os.getenv("GEMINI_TIMEOUT_MS", "120000"))
+MAX_RETRIES = 3
 API_INTERVAL = float(os.getenv("GEMINI_INTERVAL_SECONDS", "6"))  # 免費額度保守間隔
 
 CATEGORIES = ["scholarship", "competition", "internship", "research", "activity", "other"]
@@ -84,10 +89,11 @@ AI_SCHEMA = {
                 "min_avg_score": nullable({"type": "number"}),
                 "economic_status": nullable(str_list(ECONOMIC)),
                 "identities": nullable(str_list(IDENTITIES)),
+                "economic_or_identity": {"type": "boolean"},
                 "other_conditions": str_list(),
                 "source_text": nullable({"type": "string"}),
             },
-            "required": ["departments", "colleges", "grades", "degrees", "min_avg_score", "economic_status", "identities", "other_conditions", "source_text"],
+            "required": ["departments", "colleges", "grades", "degrees", "min_avg_score", "economic_status", "identities", "economic_or_identity", "other_conditions", "source_text"],
         },
         "requirements": {
             "type": "object",
@@ -144,6 +150,9 @@ def load_manual_records() -> list[dict]:
         data = f.read_bytes()
         digest = hashlib.sha256(data).hexdigest()[:16]
         m = meta.get(f.name, {})
+        if m.get("duplicate_of"):
+            print(f"  略過 {f.name}：與 {m['duplicate_of']} 相同")
+            continue
         issues = [] if m.get("source_url") else ["來源網址待補（使用者提供的檔案，sources.json 未填 source_url）"]
         records.append(
             {
@@ -192,17 +201,36 @@ def build_parts(rec: dict, types):
     return parts, attached
 
 
-def call_gemini(client, types, parts, schema: dict) -> dict:
-    resp = client.models.generate_content(
-        model=MODEL,
-        contents=parts,
-        config=types.GenerateContentConfig(
-            temperature=0.1,
-            response_mime_type="application/json",
-            response_json_schema=schema,
-        ),
-    )
-    return json.loads(resp.text)
+def is_transient(e: Exception) -> bool:
+    code = getattr(e, "code", None)
+    name = type(e).__name__.lower()
+    return code in (429, 500, 502, 503, 504) or "timeout" in name or "timeout" in str(e).lower()
+
+
+def call_gemini(client, types, parts, schema: dict) -> tuple[dict, str, list[str]]:
+    """回傳 (結果, 實際使用的模型, 重試紀錄)。暫時性錯誤會退避重試，仍失敗則換備援模型。"""
+    attempts: list[str] = []
+    for model in [MODEL, *FALLBACK_MODELS]:
+        for n in range(MAX_RETRIES):
+            try:
+                resp = client.models.generate_content(
+                    model=model,
+                    contents=parts,
+                    config=types.GenerateContentConfig(
+                        temperature=0.1,
+                        response_mime_type="application/json",
+                        response_json_schema=schema,
+                    ),
+                )
+                return json.loads(resp.text), model, attempts
+            except Exception as e:  # noqa: BLE001
+                attempts.append(f"{model} 第 {n + 1} 次：{type(e).__name__} {getattr(e, 'code', '')}".strip())
+                if not is_transient(e):
+                    raise
+                wait = 10 * (2**n)
+                print(f"    … {model} 暫時無法使用（{getattr(e, 'code', type(e).__name__)}），{wait} 秒後重試")
+                time.sleep(wait)
+    raise RuntimeError("所有模型皆暫時無法使用：" + "；".join(attempts))
 
 
 # ── 驗證（AI 輸出不可直接信任） ────────────────────
@@ -241,7 +269,7 @@ def validate(ai: dict) -> list[str]:
     return problems
 
 
-def to_announcement(rec: dict, ai: dict, attached: list[str], problems: list[str]) -> dict:
+def to_announcement(rec: dict, ai: dict, attached: list[str], problems: list[str], model: str = MODEL) -> dict:
     attachments = []
     for att in rec.get("attachments", []):
         a = {k: att[k] for k in ("type", "url", "name") if k in att}
@@ -267,7 +295,7 @@ def to_announcement(rec: dict, ai: dict, attached: list[str], problems: list[str
         "source": rec["source"],
         "contact": rec.get("contact"),
         "ai": {
-            "model": MODEL,
+            "model": model,
             "parsed_at": now_iso(),
             "confidence": ai["confidence"],
             "issues": [*rec.get("scrape_issues", []), *ai["issues"], *[f"[程式驗證] {p}" for p in problems]],
@@ -312,7 +340,7 @@ def main() -> None:
     from google import genai
     from google.genai import types
 
-    client = genai.Client(api_key=key)
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=REQUEST_TIMEOUT_MS))
     PARSED_DIR.mkdir(parents=True, exist_ok=True)
     ok = fail = 0
     for i, rec in enumerate(todo):
@@ -331,19 +359,19 @@ def main() -> None:
                 parts[0] = types.Part.from_text(
                     text=parts[0].text + "\n\n另外請輸出 `title`（公告或活動的正式名稱）與 `transcript`（檔案中與申請相關文字的忠實轉錄，最多 3000 字）。"
                 )
-            ai = call_gemini(client, types, parts, schema)
+            ai, used_model, attempts = call_gemini(client, types, parts, schema)
             if rec.get("is_manual") and ai.get("title"):
                 rec["title"] = ai["title"]
             problems = validate(ai)
-            ann = to_announcement(rec, ai, attached, problems)
+            ann = to_announcement(rec, ai, attached, problems, used_model)
             out = PARSED_DIR / f"{rec['id']}.json"
             out.write_text(
                 json.dumps({"is_opportunity": ai["is_opportunity"], "announcement": ann, "ai_raw_output": ai}, ensure_ascii=False, indent=2),
                 encoding="utf-8",
             )
             ok += 1
-            log({"id": rec["id"], "status": "ok", "model": MODEL, "is_opportunity": ai["is_opportunity"], "confidence": ai["confidence"], "problems": problems})
-            print(f"  ✓ {rec['id']} {'機會' if ai['is_opportunity'] else '非機會'} [{ai['category']}] 信心 {ai['confidence']} {('⚠ ' + '；'.join(problems)) if problems else ''}")
+            log({"id": rec["id"], "status": "ok", "model": used_model, "retries": attempts, "is_opportunity": ai["is_opportunity"], "confidence": ai["confidence"], "problems": problems})
+            print(f"  ✓ {rec['id']} ({used_model}) {'機會' if ai['is_opportunity'] else '非機會'} [{ai['category']}] 信心 {ai['confidence']} {('⚠ ' + '；'.join(problems)) if problems else ''}")
         except Exception as e:  # noqa: BLE001
             fail += 1
             log({"id": rec["id"], "status": "error", "model": MODEL, "error": f"{type(e).__name__}: {e}"})

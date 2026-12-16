@@ -1,0 +1,124 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84744",
+    "is_mock": false,
+    "title": "◇◆訊息轉知◇◆ 財團法人原住民族文化事業基金會「116年度補助申請暨徵件說明會」",
+    "category": "activity",
+    "summary": "財團法人原住民族文化事業基金會舉辦「116年度補助申請暨徵件說明會」，介紹文化藝術補助、影視文創補助及Pulima藝術獎等內容。舉辦日期為115年10月17日14:00至16:00，採Google Meet線上舉行，歡迎關注相關領域者報名參加。",
+    "highlights": [
+      "介紹四大補助與徵件面向",
+      "包含藝術獎及表演創作徵件",
+      "採Google Meet線上舉辦"
+    ],
+    "tags": [
+      "原住民族文化",
+      "藝術獎",
+      "影視文創",
+      "補助申請",
+      "說明會"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": "2026-10-17T14:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "了解各項補助申請及徵件內容"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "喜愛藝術文化，或對影視拍攝及文化創意產業有興趣的族人朋友"
+      ],
+      "source_text": "為協助關注本會補助及PULIMA 藝術獎的族人朋友，更了解相關補助申請辦法與徵件資訊...喜愛藝術文化，或對影視拍攝及文化創意產業有興趣的族人朋友，千萬不要錯過！"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "startup"
+    ],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84744&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-10-12",
+      "fetched_at": "2026-12-16T19:04:38+08:00"
+    },
+    "contact": "聯絡人：張念慈\neMail：\nlisi@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 5051",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:52:07+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未提供報名截止時間"
+      ]
+    },
+    "raw_text": "◇◆訊息轉知◇◆ 財團法人原住民族文化事業基金會「116年度補助申請暨徵件說明會」\n\n財團法人原住民族文化事業基金會-來函\r\n「116年度補助申請暨徵件說明會」\r\n一、一年一度的徵件說明會即將開跑！為協助關注本會補助及PULIMA 藝術獎的族人朋友，更了解相關補助申請辦法與徵件資訊，規劃本會【116 年度補助申請暨徵件說明會】，一次掌握各項補助申請及徵件內容。喜愛藝術文化，或對影視拍攝及文化創意產業有興趣的族人朋友，千萬不要錯過！本次說明將涵蓋四個面向，包含：\r\n    (一)原住民族文化藝術補助\r\n    (二)原住民族影視文化創意產業補助\r\n    (三)2027 第八屆 Pulima 藝術獎\r\n    (四)2027 Pulima 藝術獎表演創作徵件\r\n二、舉辦日期：115年10月17日(星期六)\r\n三、會議時間：14:00-16:00\r\n四、參與方式：google meet 線上會議（https://meet.google.com/ezk-oynt-edi）\r\n五、報名連結：https://forms.gle/1E51D6UQkpUTmLNV8\r\n六、報名洽詢：(02)2788-1600 #213 Piling先生",
+    "content_hash": "6670a73ea183472a",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "activity",
+    "summary": "財團法人原住民族文化事業基金會舉辦「116年度補助申請暨徵件說明會」，介紹文化藝術補助、影視文創補助及Pulima藝術獎等內容。舉辦日期為115年10月17日14:00至16:00，採Google Meet線上舉行，歡迎關注相關領域者報名參加。",
+    "highlights": [
+      "介紹四大補助與徵件面向",
+      "包含藝術獎及表演創作徵件",
+      "採Google Meet線上舉辦"
+    ],
+    "tags": [
+      "原住民族文化",
+      "藝術獎",
+      "影視文創",
+      "補助申請",
+      "說明會"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": "2026-10-17T14:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "了解各項補助申請及徵件內容"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "喜愛藝術文化，或對影視拍攝及文化創意產業有興趣的族人朋友"
+      ],
+      "source_text": "為協助關注本會補助及PULIMA 藝術獎的族人朋友，更了解相關補助申請辦法與徵件資訊...喜愛藝術文化，或對影視拍攝及文化創意產業有興趣的族人朋友，千萬不要錯過！"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "startup"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未提供報名截止時間"
+    ]
+  }
+}

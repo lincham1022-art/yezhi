@@ -1,0 +1,132 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-83847",
+    "is_mock": false,
+    "title": "◇◆訊息轉知◇◆ 臺南市政府原住民族學生獎助學金受理申請",
+    "category": "scholarship",
+    "summary": "臺南市政府受理114學年度第2學期原住民族學生獎助學金申請。凡符合資格的原住民族學生可獲得獎助學金。請於115年9月30日前向戶籍所在地之區公所提出申請。",
+    "highlights": [
+      "臺南市政府原住民族學生獎助學金",
+      "限原住民族學生申請",
+      "申請期限至115年9月30日",
+      "需向戶籍所在地區公所提出申請"
+    ],
+    "tags": [
+      "獎學金",
+      "助學金",
+      "原住民族文化"
+    ],
+    "deadline_at": "2026-09-30T23:59:00+08:00",
+    "deadline_text": "115年9月30日(星期三)",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "獎助學金"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "indigenous"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [
+        "需設籍並符合臺南市政府原住民族學生獎助學金申請作業須知規定",
+        "於受理期限內向戶籍所在地之區公所提出申請"
+      ],
+      "source_text": "臺南市政府原住民族學生獎助學金申請作業須知"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": [
+        "相關申請表件"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83847&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-08-11",
+      "fetched_at": "2026-12-16T20:26:58+08:00"
+    },
+    "contact": "聯絡人：張念慈\neMail：\nlisi@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 5051",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:44:31+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫截止時刻"
+      ]
+    },
+    "raw_text": "◇◆訊息轉知◇◆ 臺南市政府原住民族學生獎助學金受理申請\n\n臺南市政府-來函\r\n114學年度第2學期「臺南市政府原住民族學生獎助學金」受理申請\r\n即日起受理申請至本（115）年9月30日(星期三)\r\n一、依據「臺南市政府原住民族學生獎助學金申請作業須知」辦理。\r\n二、符合旨揭獎助學金申請資格者，於受理期限內向「戶籍所在地之區公所」提出申請。\r\n三、檢附前開申請作業須知相關申請表件各1份供參，電子檔亦可自行至「臺南市政府原住民族事務委員會網站」-「申辦業務」-「原住民」下載使用（網址：https://web.tainan.gov.tw/Nation/）。",
+    "content_hash": "65df74039f6d1019",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "scholarship",
+    "summary": "臺南市政府受理114學年度第2學期原住民族學生獎助學金申請。凡符合資格的原住民族學生可獲得獎助學金。請於115年9月30日前向戶籍所在地之區公所提出申請。",
+    "highlights": [
+      "臺南市政府原住民族學生獎助學金",
+      "限原住民族學生申請",
+      "申請期限至115年9月30日",
+      "需向戶籍所在地區公所提出申請"
+    ],
+    "tags": [
+      "獎學金",
+      "助學金",
+      "原住民族文化"
+    ],
+    "deadline_at": "2026-09-30T23:59:00+08:00",
+    "deadline_text": "115年9月30日(星期三)",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "獎助學金"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "indigenous"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [
+        "需設籍並符合臺南市政府原住民族學生獎助學金申請作業須知規定",
+        "於受理期限內向戶籍所在地之區公所提出申請"
+      ],
+      "source_text": "臺南市政府原住民族學生獎助學金申請作業須知"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": [
+        "相關申請表件"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫截止時刻"
+    ]
+  }
+}

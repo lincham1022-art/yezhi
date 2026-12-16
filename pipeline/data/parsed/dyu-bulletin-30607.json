@@ -1,0 +1,141 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-30607",
+    "is_mock": false,
+    "title": "〈年會〉SITCON 2027 學生計算機年會，即日起開放申請至2027年2月5日，歡迎有興趣師長及學生踴躍申請！",
+    "category": "competition",
+    "summary": "SITCON 2027 學生計算機年會開放申請至2027年2月5日。本年會為東亞最大學生資訊研討會，提供遠道而來票（供偏鄉、離島或海外地區學生免費索票）及開源築夢計畫（供經濟負擔較重學生交通及住宿補助），歡迎踴躍申請參加。",
+    "highlights": [
+      "東亞最大學生自主籌辦資訊研討會",
+      "提供遠道而來票保障偏遠地區學生門票",
+      "提供開源築夢計畫補助交通與住宿",
+      "年會於 2027 年 3 月 13 日在中研院舉行"
+    ],
+    "tags": [
+      "資訊",
+      "研討會",
+      "助學金",
+      "活動"
+    ],
+    "deadline_at": "2027-02-05T23:59:00+08:00",
+    "deadline_text": "2027年2月5日（先到先審，請盡早申請）",
+    "starts_at": "2027-03-13T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "免費年會門票乙張，開源築夢計畫另提供交通及住宿補助（採實報實銷）。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "管道一（遠道而來票）：限偏鄉、離島或海外地區的學生",
+        "管道二（開源築夢計畫）：限經濟負擔較重的學生"
+      ],
+      "source_text": "管道一｜遠道而來票：偏鄉、離島或海外地區的學生。管道二｜開源築夢計畫：經濟負擔較重的學生。"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money",
+      "employment"
+    ],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=30607&pool_ID=5100&isHidden=1&img=file/A0101/163611.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/A0101/163611.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=30607&pool_ID=5100&isHidden=1&goBack=1",
+      "site": "大葉大學資訊工程學系 最新消息",
+      "publisher": "資訊工程學系",
+      "published_at": "2026-11-06",
+      "fetched_at": "2026-12-16T20:32:57+08:00"
+    },
+    "contact": "聯絡人：顏甄姿\neMail：\nif5100@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 2401",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:59:19+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫截止時刻"
+      ]
+    },
+    "raw_text": "〈年會〉SITCON 2027 學生計算機年會，即日起開放申請至2027年2月5日，歡迎有興趣師長及學生踴躍申請！\n\n查看原圖\n【SITCON 2027 遠道而來票?開源築夢計畫 開放申請】\r\n老師、同學們好！SITCON 是學生自主籌辦、全東亞最大的資訊研討會，免費索票參加。\r\n為了讓住得遠、經濟較不寬裕的同學也能參與，今年推出兩項申請管道 ?\r\n? 遠道而來票｜偏鄉、離島或海外地區的學生\r\n? https://i.sitcon.org/afar\r\n? 開源築夢計畫｜經濟負擔較重的學生，另補助交通及住宿\r\n? https://i.sitcon.org/dream\r\n? 先到先審，請盡早申請！\r\n? 年會時間｜2027/3/13（六）\r\n? 年會地點｜中央研究院人文社會科學館",
+    "content_hash": "62770d3ed4381277",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "competition",
+    "summary": "SITCON 2027 學生計算機年會開放申請至2027年2月5日。本年會為東亞最大學生資訊研討會，提供遠道而來票（供偏鄉、離島或海外地區學生免費索票）及開源築夢計畫（供經濟負擔較重學生交通及住宿補助），歡迎踴躍申請參加。",
+    "highlights": [
+      "東亞最大學生自主籌辦資訊研討會",
+      "提供遠道而來票保障偏遠地區學生門票",
+      "提供開源築夢計畫補助交通與住宿",
+      "年會於 2027 年 3 月 13 日在中研院舉行"
+    ],
+    "tags": [
+      "資訊",
+      "研討會",
+      "助學金",
+      "活動"
+    ],
+    "deadline_at": "2027-02-05T23:59:00+08:00",
+    "deadline_text": "2027年2月5日（先到先審，請盡早申請）",
+    "starts_at": "2027-03-13T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "免費年會門票乙張，開源築夢計畫另提供交通及住宿補助（採實報實銷）。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "管道一（遠道而來票）：限偏鄉、離島或海外地區的學生",
+        "管道二（開源築夢計畫）：限經濟負擔較重的學生"
+      ],
+      "source_text": "管道一｜遠道而來票：偏鄉、離島或海外地區的學生。管道二｜開源築夢計畫：經濟負擔較重的學生。"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money",
+      "employment"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫截止時刻"
+    ]
+  }
+}

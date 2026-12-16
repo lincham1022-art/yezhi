@@ -1,0 +1,48 @@
+{
+  "since": "2026-08-01",
+  "until": "2026-12-16",
+  "as_of": "2026-12-16T21:00+08:00",
+  "pools": {
+    "校園公告（一般行政）": {
+      "list_total_including_pinned": 446,
+      "published_in_range": 229,
+      "keyword_matched": 27,
+      "scraped": 27,
+      "ai_parsed": 27,
+      "ai_confirmed_opportunity": 27,
+      "open_as_of": 1
+    },
+    "資訊工程學系 最新消息": {
+      "list_total_including_pinned": 30,
+      "published_in_range": 17,
+      "keyword_matched": 3,
+      "scraped": 3,
+      "ai_parsed": 3,
+      "ai_confirmed_opportunity": 3,
+      "open_as_of": 2
+    }
+  },
+  "open_items": [
+    {
+      "id": "dyu-bulletin-900650",
+      "pool": "校園公告（一般行政）",
+      "title": "(第二階段)-《助學金》115學年度第2學期不利處境學生助學計畫「生活助學金」申請須知",
+      "deadline": "2026-12-24T17:00:00+08:00",
+      "basis": "AI 截止時間"
+    },
+    {
+      "id": "dyu-bulletin-900703",
+      "pool": "資訊工程學系 最新消息",
+      "title": "<高教深耕>競賽公告 我的AI智慧校園－創新應用競賽，即日起開放報名！",
+      "deadline": "2026-12-18T23:00:00+08:00",
+      "basis": "AI 截止時間"
+    },
+    {
+      "id": "dyu-bulletin-30607",
+      "pool": "資訊工程學系 最新消息",
+      "title": "〈年會〉SITCON 2027 學生計算機年會，即日起開放申請至2027年2月5日，歡迎有興趣師長及學生踴躍申請！",
+      "deadline": "2027-02-05T23:59:00+08:00",
+      "basis": "AI 截止時間"
+    }
+  ]
+}

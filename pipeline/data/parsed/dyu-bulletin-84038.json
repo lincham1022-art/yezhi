@@ -1,0 +1,126 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84038",
+    "is_mock": false,
+    "title": "◇◆訊息轉知◇◆ 2026年原住民族國際事務人才培訓計畫",
+    "category": "activity",
+    "summary": "這是一項由原住民族委員會舉辦的2026年原住民族國際事務人才培訓計畫，旨在培育具國際視野的原住民族青年人才。參與資格為在臺就學之國際青年（20至40歲）。活動可增進跨文化溝通與國際交流，於115年9月19日至9月24日舉行。報名自即日起至115年8月26日下午5時止。",
+    "highlights": [
+      "培育國際視野與跨文化溝通能力",
+      "限20至40歲在臺就學之國際青年",
+      "活動為期6日，於東華大學與花蓮部落舉行",
+      "報名至115年8月26日下午5時止"
+    ],
+    "tags": [
+      "原住民族文化",
+      "國際交流",
+      "培訓計畫",
+      "青年活動"
+    ],
+    "deadline_at": "2026-08-26T17:00:00+08:00",
+    "deadline_text": "115年8月26日（星期三）下午5時止",
+    "starts_at": "2026-09-19T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "參與原住民族國際事務人才培訓計畫與國內外青年交流機會。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "international"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [
+        "年齡限20歲至40歲",
+        "限在臺就學之國際青年"
+      ],
+      "source_text": "在臺就學之國際青年（20歲至40歲）。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": [
+        "學員報名簡章相關規定文件"
+      ]
+    },
+    "goal_tags": [],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84038&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-08-25",
+      "fetched_at": "2026-12-16T21:09:35+08:00"
+    },
+    "contact": "聯絡人：張念慈\neMail：\nlisi@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 5051",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T21:09:53+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "◇◆訊息轉知◇◆ 2026年原住民族國際事務人才培訓計畫\n\n原住民族委員會-來函\r\n2026年原住民族國際事務人才培訓計畫\r\n一、為培育具國際視野及國際事務參與能力之原住民族青年人才，提升跨文化溝通與議題表達能力，並透過國內外青年交流，促進國際學生對臺灣原住民族文化及相關議題之認識與理解，本會辦理旨揭活動。\r\n二、旨揭活動日期及地點說明如下：\r\n(一)參與資格：在臺就學之國際青年（20歲至40歲）。\r\n(二)活動日期：115年9月19日（星期六）至9月24日（星期四），計6日。\r\n(三)活動地點：東華大學與花蓮地區部落。\r\n(四)報名時間：自即日起至115年8月26日（星期三）下午5時止。\r\n三、檢附學員報名簡章1份，請貴校協助轉知所屬國際事務處、國際合作處、國際學生中心或其他相關單位，鼓勵符合資格之國際學生踴躍報名參加。",
+    "content_hash": "ce19eb577c84f738",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "activity",
+    "summary": "這是一項由原住民族委員會舉辦的2026年原住民族國際事務人才培訓計畫，旨在培育具國際視野的原住民族青年人才。參與資格為在臺就學之國際青年（20至40歲）。活動可增進跨文化溝通與國際交流，於115年9月19日至9月24日舉行。報名自即日起至115年8月26日下午5時止。",
+    "highlights": [
+      "培育國際視野與跨文化溝通能力",
+      "限20至40歲在臺就學之國際青年",
+      "活動為期6日，於東華大學與花蓮部落舉行",
+      "報名至115年8月26日下午5時止"
+    ],
+    "tags": [
+      "原住民族文化",
+      "國際交流",
+      "培訓計畫",
+      "青年活動"
+    ],
+    "deadline_at": "2026-08-26T17:00:00+08:00",
+    "deadline_text": "115年8月26日（星期三）下午5時止",
+    "starts_at": "2026-09-19T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "參與原住民族國際事務人才培訓計畫與國內外青年交流機會。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "international"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [
+        "年齡限20歲至40歲",
+        "限在臺就學之國際青年"
+      ],
+      "source_text": "在臺就學之國際青年（20歲至40歲）。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": [
+        "學員報名簡章相關規定文件"
+      ]
+    },
+    "goal_tags": [],
+    "confidence": "high",
+    "issues": []
+  }
+}

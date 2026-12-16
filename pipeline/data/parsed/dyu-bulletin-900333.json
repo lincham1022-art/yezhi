@@ -1,0 +1,124 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-900333",
+    "is_mock": false,
+    "title": "◇◆訊息轉知◇◆ 115年度第2次原住民族語言能力認證測驗補助交通、住宿及工作費實施計畫",
+    "category": "scholarship",
+    "summary": "原住民族語言研究發展基金會辦理115年度第2次原住民族語言能力認證測驗補助交通、住宿及工作費實施計畫，鼓勵及便利原住民學生應考，補助相關費用。原文未寫明確截止日與金額。",
+    "highlights": [
+      "鼓勵原住民學生報考族語認證",
+      "補助交通、住宿及工作費",
+      "適用115年度第2次族語認證"
+    ],
+    "tags": [
+      "原住民族文化",
+      "語言",
+      "助學金"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "補助交通、住宿及工作費"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "indigenous"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": "為鼓勵及便利原住民學生應考"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money",
+      "certificate"
+    ],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900333&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-11-12",
+      "fetched_at": "2026-12-16T19:02:56+08:00"
+    },
+    "contact": "聯絡人：張念慈\neMail：\nlisi@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 5051",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:58:15+08:00",
+      "confidence": "low",
+      "issues": [
+        "原文未提供申請期限與詳細補助金額",
+        "公告內容僅為轉知函件摘要，缺少具體辦法"
+      ]
+    },
+    "raw_text": "◇◆訊息轉知◇◆ 115年度第2次原住民族語言能力認證測驗補助交通、住宿及工作費實施計畫\n\n財團法人原住民族語言研究發展基金會-來函\r\n115年度第2次原住民族語言能力認證測驗補助交通、住宿及工作費實施計畫\r\n一、原住民族委員會與本基金會訂於115年12月5日（星期六）辦理「原住民族語言能力認證測驗」，為鼓勵及便利原住民學生應考，特訂定旨揭補助計畫。\r\n二、請惠予轉知所屬學校，並請學校依旨揭計畫所定補助對象、申請期限及相關規定提出申請。",
+    "content_hash": "71dd58bea74c5f8a",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "scholarship",
+    "summary": "原住民族語言研究發展基金會辦理115年度第2次原住民族語言能力認證測驗補助交通、住宿及工作費實施計畫，鼓勵及便利原住民學生應考，補助相關費用。原文未寫明確截止日與金額。",
+    "highlights": [
+      "鼓勵原住民學生報考族語認證",
+      "補助交通、住宿及工作費",
+      "適用115年度第2次族語認證"
+    ],
+    "tags": [
+      "原住民族文化",
+      "語言",
+      "助學金"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "補助交通、住宿及工作費"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "indigenous"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": "為鼓勵及便利原住民學生應考"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money",
+      "certificate"
+    ],
+    "confidence": "low",
+    "issues": [
+      "原文未提供申請期限與詳細補助金額",
+      "公告內容僅為轉知函件摘要，缺少具體辦法"
+    ]
+  }
+}

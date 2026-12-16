@@ -1,0 +1,128 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-900210",
+    "is_mock": false,
+    "title": "◇◆訊息轉知◇◆ Ma’araw 原住民族語言短影音創作獎勵計畫",
+    "category": "competition",
+    "summary": "Ma’araw 原住民族語言短影音創作獎勵計畫徵選具系列規劃之短影音企劃，支持將族語融入日常。參與對象為年滿18歲之本國國民、公司團體或創作團隊。每案可獲製作費30至50萬元與最高15萬元流量獎勵金。報名至2026年12月10日止。",
+    "highlights": [
+      "徵選族語短影音企劃",
+      "每案製作費30至50萬元",
+      "流量獎勵金最高15萬元",
+      "報名至115年12月10日"
+    ],
+    "tags": [
+      "原住民族語言",
+      "短影音",
+      "創作獎勵",
+      "助學金"
+    ],
+    "deadline_at": "2026-12-10T23:59:00+08:00",
+    "deadline_text": "115年12月10日止（以本會實際收件日為準）",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "每案製作費新臺幣30萬至50萬元整；企劃流量獎勵金每案最高15萬元整。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "年滿 18 歲之本國國民；依法設立登記之公司、商號或民間團體；部落青年會、非立案組織或其他創作團隊。"
+      ],
+      "source_text": "參與對像：年滿 18 歲之本國國民；依法設立登記之公司、商號或民間團體；部落青年會、非立案組織或其他創作團隊。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": false,
+      "team_size": null,
+      "documents": [
+        "短影音企劃"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900210&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "學生事務處",
+      "published_at": "2026-11-06",
+      "fetched_at": "2026-12-16T19:03:18+08:00"
+    },
+    "contact": "聯絡人：張念慈\neMail：\nlisi@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 5051",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:57:41+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫截止時刻"
+      ]
+    },
+    "raw_text": "◇◆訊息轉知◇◆ Ma’araw 原住民族語言短影音創作獎勵計畫\n\n財團法人原住民族語言研究發展基金會-來函\r\nMa’araw 原住民族語言短影音創作獎勵計畫\r\n一、本計畫以原住民族語言學習、族語意識提升及語言復振為核心，徵選具系列規劃與執行能力之短影音企劃，支持創作者將族語融入日常生活，讓族語透過短影音的呈現被看見、被傳遞、被傳講。\r\n二、活動重點資訊如下：\r\n(一)參與對像：年滿 18 歲之本國國民；依法設立登記之公司、商號或民間團體；部落青年會、非立案組織或其他創作團隊。\r\n(二)入選企劃每案製作費新臺幣（以下同）30萬至50萬元整。\r\n(三)企劃流量獎勵金每案最高15萬元整。\r\n(四)報名時間：即日起至115年12月10日止。\r\n(五)報名方式：實體郵寄或親送本會（100029 臺北市中正區羅斯福路一段63號7樓），以本會實際收件日為準，非以郵戳為憑。",
+    "content_hash": "9d3a05221b3f38df",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "competition",
+    "summary": "Ma’araw 原住民族語言短影音創作獎勵計畫徵選具系列規劃之短影音企劃，支持將族語融入日常。參與對象為年滿18歲之本國國民、公司團體或創作團隊。每案可獲製作費30至50萬元與最高15萬元流量獎勵金。報名至2026年12月10日止。",
+    "highlights": [
+      "徵選族語短影音企劃",
+      "每案製作費30至50萬元",
+      "流量獎勵金最高15萬元",
+      "報名至115年12月10日"
+    ],
+    "tags": [
+      "原住民族語言",
+      "短影音",
+      "創作獎勵",
+      "助學金"
+    ],
+    "deadline_at": "2026-12-10T23:59:00+08:00",
+    "deadline_text": "115年12月10日止（以本會實際收件日為準）",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "每案製作費新臺幣30萬至50萬元整；企劃流量獎勵金每案最高15萬元整。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "年滿 18 歲之本國國民；依法設立登記之公司、商號或民間團體；部落青年會、非立案組織或其他創作團隊。"
+      ],
+      "source_text": "參與對像：年滿 18 歲之本國國民；依法設立登記之公司、商號或民間團體；部落青年會、非立案組織或其他創作團隊。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": false,
+      "team_size": null,
+      "documents": [
+        "短影音企劃"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫截止時刻"
+    ]
+  }
+}

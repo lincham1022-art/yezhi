@@ -1,0 +1,155 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-32666",
+    "is_mock": false,
+    "title": "〈高階人才培訓〉中央大學辦理「115年度智慧機器人產業高階人才培訓計畫」報名至2026年12月4日止，歡迎有興趣碩、博士生踴躍報名！",
+    "category": "activity",
+    "summary": "中央大學辦理115年度智慧機器人產業高階人才培訓計畫，提供120小時密集課程與企業媒合會。對象為機械、電機、資訊、自動化等相關領域碩、博士生或應屆畢業生。國科會全額補助無須繳交學費，報名至2026年12月4日止。",
+    "highlights": [
+      "國科會全額補助，免收學費",
+      "120小時密集特訓含實作",
+      "結業後提供專屬企業媒合會",
+      "限機械電機資訊自動化相關碩博士生"
+    ],
+    "tags": [
+      "AI",
+      "機器人",
+      "自動化",
+      "產學合作",
+      "就業銜接"
+    ],
+    "deadline_at": "2026-12-04T23:59:00+08:00",
+    "deadline_text": "2026年12月4日",
+    "starts_at": "2027-01-04T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "由國科會全額補助，學員無須繳交學費，並享有結業後企業媒合會機會。"
+    },
+    "eligibility": {
+      "departments": [
+        "機械",
+        "電機",
+        "資訊",
+        "自動化"
+      ],
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "機械、電機、資訊、自動化等相關領域",
+        "具碩士以上學歷或於116年6月30日前取得碩士學位者（含應屆畢業生）"
+      ],
+      "source_text": "機械、電機、資訊、自動化等相關領域，具碩士以上學歷或於116年6月30日前取得碩士學位者（含應屆畢業生）。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "employment",
+      "study_abroad"
+    ],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=32666&pool_ID=5100&isHidden=1&img=file/A0101/163846.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/A0101/163846.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=32666&pool_ID=5100&isHidden=1&goBack=1",
+      "site": "大葉大學資訊工程學系 最新消息",
+      "publisher": "資訊工程學系",
+      "published_at": "2026-11-12",
+      "fetched_at": "2026-12-16T20:32:47+08:00"
+    },
+    "contact": "聯絡人：顏甄姿\neMail：\nif5100@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 2401",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:37:55+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "〈高階人才培訓〉中央大學辦理「115年度智慧機器人產業高階人才培訓計畫」報名至2026年12月4日止，歡迎有興趣碩、博士生踴躍報名！\n\n查看原圖\n國立中央大學邀集國立高雄科技大學、國立中興大學師資及合作企業，共同開設智慧機器人產業導向密集課程；學員結業後將辦理企業媒合會，促進人才培育與銜接產業職缺，歡迎有興趣碩博士生踴躍報名！\r\n【培訓期間】：116年1月4日至1月29日，週一至週五全日授課。\r\n【課程內容】：涵蓋微控制器、人工智慧與機器學習、機器人自主技術、機器視覺與影像處理、機器人設計及智能機械手臂綜合應用，總計120小時，含36小時以上實作。\r\n【甄選對象】：機械、電機、資訊、自動化等相關領域，具碩士以上學歷或於116年6月30日前取得碩士學位者（含應屆畢業生）。\r\n【甄選名額】：至少15名（以實際核定員額為準，並經資格審查）。\r\n【甄選費用】：由國科會全額補助，學員無須繳交學費。\r\n【上課地點】：中央大學產學營運中心1樓新創交流空間及機械工程學系教室、實驗室。\r\n【報名截止】：2026年12月4日（星期五）。\r\n【報名方式】：請至線上報名表單https://forms.gle/tE7QYqyeYgpEnHXn8，或掃描QR Code進行報名；計畫網站：https://www.rise-t.org.tw/。\r\n【聯絡窗口】：請洽中央大學產學營運中心張美玲小姐，(03)422-7151分機27078；malynn@g.ncu.edu.tw。",
+    "content_hash": "afb986b59ca00803",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "activity",
+    "summary": "中央大學辦理115年度智慧機器人產業高階人才培訓計畫，提供120小時密集課程與企業媒合會。對象為機械、電機、資訊、自動化等相關領域碩、博士生或應屆畢業生。國科會全額補助無須繳交學費，報名至2026年12月4日止。",
+    "highlights": [
+      "國科會全額補助，免收學費",
+      "120小時密集特訓含實作",
+      "結業後提供專屬企業媒合會",
+      "限機械電機資訊自動化相關碩博士生"
+    ],
+    "tags": [
+      "AI",
+      "機器人",
+      "自動化",
+      "產學合作",
+      "就業銜接"
+    ],
+    "deadline_at": "2026-12-04T23:59:00+08:00",
+    "deadline_text": "2026年12月4日",
+    "starts_at": "2027-01-04T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "由國科會全額補助，學員無須繳交學費，並享有結業後企業媒合會機會。"
+    },
+    "eligibility": {
+      "departments": [
+        "機械",
+        "電機",
+        "資訊",
+        "自動化"
+      ],
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "機械、電機、資訊、自動化等相關領域",
+        "具碩士以上學歷或於116年6月30日前取得碩士學位者（含應屆畢業生）"
+      ],
+      "source_text": "機械、電機、資訊、自動化等相關領域，具碩士以上學歷或於116年6月30日前取得碩士學位者（含應屆畢業生）。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": true,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "employment",
+      "study_abroad"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

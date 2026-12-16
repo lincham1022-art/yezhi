@@ -1,0 +1,124 @@
+{
+  "is_opportunity": false,
+  "announcement": {
+    "id": "dyu-bulletin-48298",
+    "is_mock": false,
+    "title": "[公告]學生修畢雙主修或輔系學程獎勵金發放辦法，自109學年度起施行。",
+    "category": "other",
+    "summary": "本公告為學生修畢雙主修或輔系學程獎勵金發放辦法之制度說明。自109學年度起，修畢雙主修者發給獎勵金五千元，修畢輔系者發給獎勵金三千元，獎勵以一次為限且擇優發放。",
+    "highlights": [
+      "自109學年度起施行",
+      "修畢雙主修發給5,000元",
+      "修畢輔系發給3,000元",
+      "獎勵以一次為限且擇優發放"
+    ],
+    "tags": [
+      "雙主修",
+      "輔系",
+      "獎勵金",
+      "教務處"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "修畢雙主修發給五千元，修畢輔系發給三千元（獎勵以一次為限，擇優發放）"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "修畢雙主修或輔系學程同學"
+      ],
+      "source_text": "為鼓勵修畢雙主修或輔系學程同學，得依據本校「學生修畢雙主修或輔系學程獎勵金發放辦法」領取獎勵金"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=48298&pool_ID=1&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（一般行政）",
+      "publisher": "教務處",
+      "published_at": "2020-11-12",
+      "fetched_at": "2026-12-16T20:29:55+08:00"
+    },
+    "contact": "聯絡人：葉鳳英\neMail：\nsuphie@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1395",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-16T20:38:09+08:00",
+      "confidence": "high",
+      "issues": [
+        "此公告為法規與制度說明，非學生可主動報名或申請的機會 (is_opportunity 為 false)"
+      ]
+    },
+    "raw_text": "[公告]學生修畢雙主修或輔系學程獎勵金發放辦法，自109學年度起施行。\n\n一、自109學年度起，為鼓勵修畢雙主修或輔系學程同學，得依據本校「學生修畢雙主修或輔系學程獎勵金發放辦法」領取獎勵金，修畢雙主修者發給獎勵金五千元；修畢輔系者發給獎勵金三千元(獎勵以一次為限，擇優發放)，歡迎同學踴躍參與修習。\r\n二、本辦法業經109年10月29日第135次行政會議通過，自109學年度起施行。",
+    "content_hash": "8e7da4b04a04aaf0",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": false,
+    "category": "other",
+    "summary": "本公告為學生修畢雙主修或輔系學程獎勵金發放辦法之制度說明。自109學年度起，修畢雙主修者發給獎勵金五千元，修畢輔系者發給獎勵金三千元，獎勵以一次為限且擇優發放。",
+    "highlights": [
+      "自109學年度起施行",
+      "修畢雙主修發給5,000元",
+      "修畢輔系發給3,000元",
+      "獎勵以一次為限且擇優發放"
+    ],
+    "tags": [
+      "雙主修",
+      "輔系",
+      "獎勵金",
+      "教務處"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "修畢雙主修發給五千元，修畢輔系發給三千元（獎勵以一次為限，擇優發放）"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "修畢雙主修或輔系學程同學"
+      ],
+      "source_text": "為鼓勵修畢雙主修或輔系學程同學，得依據本校「學生修畢雙主修或輔系學程獎勵金發放辦法」領取獎勵金"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": [
+      "此公告為法規與制度說明，非學生可主動報名或申請的機會 (is_opportunity 為 false)"
+    ]
+  }
+}
