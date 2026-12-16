@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T00:00:00+08:00",
+  "generated_at": "2026-12-16T19:06:50+08:00",
   "is_mock": false,
-  "note": "App 內建的真實公告資料（由 pipeline/ 產生後複製到此）。目前尚未放入真實公告。",
+  "note": "真實公告：擷取自大葉大學公開公告頁面與使用者提供的公告檔案，由 AI（Gemini）解析成結構化資料。AI 解析可能有誤，請以原始公告為準。",
   "announcements": []
 }

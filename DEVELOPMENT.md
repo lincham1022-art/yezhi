@@ -46,7 +46,7 @@ D:\Programer\APP_Games
 | # | 項目 | 負責 | 狀態 | 備註 |
 |---|---|---|---|---|
 | 0 | 環境、Expo 專案、API_CONTRACT、mock、DEVELOPMENT | Claude | ✅ | 12/16 |
-| 1 | AI 公告解析：JSON 格式 + Prompt + Python 腳本，跑 10–20 則**真實公告** | Claude | 🟡 | Gemini；key 由使用者放 `.env` |
+| 1 | AI 公告解析：JSON 格式 + Prompt + Python 腳本，跑 10–20 則**真實公告** | Claude | 🟡 | 擷取 25 則真實公告完成；**AI 解析等使用者放 Gemini key** |
 | 2 | 本機個人資料（敏感／非敏感）儲存 | Claude | ✅ | 讀寫、Demo 人物、一鍵清除 |
 | 3 | 媒合引擎 + 推薦原因 + 倒數 | Claude | ✅ | 規則見 API_CONTRACT §4；已用模擬資料驗證 |
 | 4 | 首頁、公告詳情、個人中心畫面串接 | Codex | ⬜ | `@/core` 唯讀函式與 hooks 已可用 |
@@ -82,12 +82,21 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
   資料不足、不符合、已截止、無截止日）皆有案例覆蓋。tsc、Android JS 打包通過。**尚未在手機上實測。**
 - 移除 `demo.mock.ts` 中手寫的 `MOCK_MATCHES`（改由引擎即時計算，避免兩邊不一致）。
 - 建立 `pipeline/inputs/manual/`：使用者提供的海報、PDF 放這裡（說明見該資料夾 README）。
+- 公告擷取 `pipeline/scrape_dyu.py`：大葉校園公告（一般行政）列表資料內嵌在頁面 JSON 中，用 requests 即可，
+  不需要 Selenium。請求間隔 3 秒。2026-08-01～12-16 列表 445 則，標題篩出機會類 39 則，已擷取 25 則
+  （含 PDF／圖片附件，PDF 先用 pypdf 擷取文字）→ `pipeline/data/raw/`。
+- AI 解析 `pipeline/parse_ai.py` + Prompt `pipeline/prompts/parse_announcement.md`：Gemini 結構化輸出
+  （JSON schema）、附件 PDF／圖片直接送 AI 讀取、程式驗證日期／年級／成績、錯誤寫入 `data/parse_log.jsonl`。
+  **尚未實際呼叫 Gemini（沒有 key），因此還沒有任何真實解析結果。**
+- 發布組合 `pipeline/build_feed.py`：去除重複標題、偵測內容變動（revision、changes）、產生人工檢查表 `data/review.md`，
+  同時寫入 `feed/announcements.json` 與 App 內建資料。
+- 驗證：用「手寫的假 AI 輸出」跑一次轉換（只在暫存資料夾，不進正式資料），輸出可通過 App 的 TypeScript 型別檢查。
 
 ---
 
 ## 4. 下一步（Claude Code）
 
-1. 收集 10–20 則真實公告（獎學金、競賽優先，包含海報或 PDF），撰寫 Prompt 與解析腳本。
+1. 使用者放好 `.env` 的 GEMINI_API_KEY 後：`parse_ai.py` → `build_feed.py` → 人工檢查 `review.md`。
    參考舊專案：大葉公告網址格式 `https://bulletin.dyu.edu.tw/index.php?msg_ID=<ID>`；
    舊專案的 `announcements.json` 內文是人工／程式產生的摘要，**不當作真實資料使用**。
 2. 自帶 AI → 通知 → EAS 打包 → 發布（主線完成後）。
@@ -99,6 +108,12 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
 - `app.json` 的 Android 套件名稱暫定 `com.yezhi.campus`，App 名稱暫定「葉知」；正式命名後再改（打包後不宜再改套件名稱）。
 - App icon、啟動畫面目前是 Expo 預設圖。
 - 表單的學院／科系選項目前由公告資料整理而來，尚未有大葉完整系所清單。
+- **真實公告多數已截止**：擷取的 25 則中，依網頁「有效日期」只有 2 則在 12/16 之後仍有效
+  （第二階段生活助學金至 12/24、輔系雙主修獎勵金）。Demo 主線需要「尚未截止」的真實機會，
+  需靠使用者提供的本競賽辦法 PDF 等素材，或擷取其他單位頁面（系所、D∞學院）。
+- 擷取範圍目前只有校園公告「一般行政」（pool_ID=1），系所網站尚未擷取。
+- Word 附件（.doc/.docx）目前不解析，只保留連結。
+- 列表有同名重複公告（例：84246 與 84747 族語電競賽），build_feed 會只保留較新的一則。
 - git：Claude Code 只 commit 自己負責的路徑；Codex 的檔案請 Codex 自行 commit（或告知使用者）。
 
 ---
