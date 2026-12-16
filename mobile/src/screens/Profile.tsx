@@ -48,7 +48,7 @@ function General({ initial, save }: { initial: NonSensitiveProfile; save: (p: No
     <Field label="年級" numeric value={grade} change={setGrade} />
     {invalid && <Note warning>請輸入一至兩位正整數或留空。</Note>}
     <T bold>興趣（可複選）</T>
-    <View style={s.wrap}>{[...new Set([...p.interests, ...opts.interests])].map(tag =>
+    <View style={s.wrap}>{[...new Set([...opts.interests, ...p.interests])].map(tag =>
       <Button key={tag} label={tag} active={p.interests.includes(tag)}
         onPress={() => set({ ...p, interests: toggle(p.interests, tag) })} />)}</View>
     <T bold>目標（可複選）</T>

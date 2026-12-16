@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View, type TextProps } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { useFeedInfo } from '@/core';
 import { useColors } from '@/theme';
 
 export const s = StyleSheet.create({
@@ -31,11 +32,17 @@ export function Page({ children, detail = false }: { children: ReactNode; detail
   );
 }
 
+export function FeedLabel({ color }: { color?: string }) {
+  const { data } = useFeedInfo();
+  if (!data?.mock_count) return null;
+  return <T size={13} bold color={color}>{data.mock_count === data.total ? '模擬公告' : '含模擬公告'}</T>;
+}
+
 export function Heading({ children }: { children: ReactNode }) {
   const c = useColors();
   return <View style={s.row}>
     <T bold size={26} style={s.fill}>{children}</T>
-    <T size={13} bold color={c.green}>模擬資料</T>
+    <FeedLabel color={c.green} />
   </View>;
 }
 

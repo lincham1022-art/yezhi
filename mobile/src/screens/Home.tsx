@@ -3,7 +3,7 @@ import { useCallback, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { getImportantChanges, useProfile, useRecommendations, useUpcomingDeadlines } from '@/core';
 import type { Recommendation } from '@/core/types';
-import { Button, Note, Page, T, s } from '@/components/Kit';
+import { Button, FeedLabel, Note, Page, T, s } from '@/components/Kit';
 import { Failure, Opportunity, openDetail, useDeadlineRefresh } from '@/components/Opportunity';
 import { useColors } from '@/theme';
 
@@ -49,7 +49,10 @@ export default function Home() {
           width: 54, height: 94, borderTopLeftRadius: 54, borderBottomRightRadius: 54, right: [4,57,14][i],
           bottom: [48,-2,-22][i], transform: [{ rotate: ['5deg','-63deg','27deg'][i] }] }} />)}
       </View>
-      <T bold size={14} color="#CBF1D8">校園機會  /  模擬公告</T>
+      <View style={s.wrap}>
+        <T bold size={14} color="#CBF1D8">校園機會</T>
+        <FeedLabel color="#CBF1D8" />
+      </View>
       <T bold size={24} color="white" style={{ marginRight: 68 }}>{recommended.error ? '個人化推薦' : '為你推薦 ' + (recommended.loading && !recommended.data.length ? '…' : recommended.data.length) + ' 則'}</T>
       <T size={14} color="#E2F4E9" style={{ marginRight: 77 }}>{summary || '設定個人條件，查看資格比對結果'}</T>
     </View>
