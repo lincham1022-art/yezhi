@@ -125,34 +125,34 @@ export default function ProfileScreen() {
     finally { setBusy(false); }
   }
   if (editor) return <Page key={editor}>
-    <T bold size={24}>{editor === 'general' ? '一般條件' : '敏感條件'}</T>
+    <T bold size={20}>{editor === 'general' ? '一般條件' : '敏感條件'}</T>
     {editor === 'general'
       ? <General initial={p} save={v => apply(() => saveNonSensitiveProfile(v), '已儲存一般條件。')} />
       : <Sensitive initial={data.sensitive} save={v => apply(() => saveSensitiveProfile(v), '敏感條件已儲存在本機。')} />}
     <Button disabled={busy} label="取消編輯" onPress={() => edit(null)} />
   </Page>;
   return <Page key="overview">
-    <T bold size={26}>個人中心</T>
+    <T bold size={20}>個人中心</T>
     {!!notice && <Note>{notice}</Note>}
     <Panel>
-      <T bold size={19}>一般條件</T>
+      <T bold size={17}>一般條件</T>
       <T>{[p.college, p.department, p.degree && LABELS.degree[p.degree], p.grade && p.grade + ' 年級'].filter(Boolean).join(' · ') || '尚未填寫學籍'}</T>
       <T color={c.muted}>{[...p.interests, ...p.goals.map(g => LABELS.goal[g])].join('、') || '選擇興趣與目標，讓推薦更貼近你的需求。'}</T>
       <Button primary label="編輯一般條件" onPress={() => edit('general')} />
       <Button label="回首頁看推薦" onPress={() => router.navigate('/')} />
     </Panel>
     <Panel>
-      <T bold size={19}>敏感條件</T>
-      <T color={c.green}>只存在本機、不會送出</T>
+      <T bold size={17}>敏感條件</T>
+      <T color={c.muted}>只存在本機、不會送出</T>
       <T color={c.muted}>成績、經濟狀況、特殊身分、姓名與學號</T>
       <Button label="編輯敏感條件" onPress={() => edit('sensitive')} />
     </Panel>
     <Panel>
-      <T bold size={19}>自帶 AI · 尚未開放</T>
+      <T bold size={17}>自帶 AI · 尚未開放</T>
       <T color={c.muted}>目前使用本機規則比對。未來需先確認送出的非敏感欄位。免費 AI 服務可能將輸入用於模型改進或人工審查。</T>
     </Panel>
     <Panel>
-      <T bold size={19}>示範與隱私管理</T>
+      <T bold size={17}>示範與隱私管理</T>
       <T>模擬人物為資工系大三，對 AI 有興趣，目標是升學。</T>
       <Button disabled={busy} label="載入模擬人物" onPress={() => Alert.alert('載入模擬人物？',
         '將覆寫本機的一般與敏感條件，包含模擬成績 85 分。', [

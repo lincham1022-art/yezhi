@@ -3,7 +3,7 @@ import { useCallback, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { getImportantChanges, useProfile, useRecommendations, useUpcomingDeadlines } from '@/core';
 import type { Recommendation } from '@/core/types';
-import { Button, FeedLabel, Note, Page, T, s } from '@/components/Kit';
+import { Heading, Note, Page, T, s } from '@/components/Kit';
 import { Failure, Opportunity, openDetail, useDeadlineRefresh } from '@/components/Opportunity';
 import { useColors } from '@/theme';
 
@@ -32,42 +32,45 @@ export default function Home() {
   }, []);
   useFocusEffect(refreshChanges);
 
-  const p = profile.data?.nonSensitive;
-  const summary = [p?.department || p?.college, p?.grade && p.grade + ' 年級', p?.interests.slice(0, 2).join('、')].filter(Boolean).join(' · ');
-  return <Page>
-    <View style={s.row}>
-      <View style={{ width: 24, height: 27, borderTopLeftRadius: 22, borderBottomRightRadius: 22, backgroundColor: c.green }} />
-      <T bold size={26} style={s.fill}>葉知</T>
-      <Pressable accessibilityRole="button" onPress={() => router.navigate('/profile')} style={{ paddingVertical: 12 }}>
-        <T color={c.green} bold>{profile.data?.updated_at ? '調整條件' : '設定條件'}  ›</T>
+  const eligible = recommended.data.filter(item => item.match.verdict === 'eligible').length;
+  const count = profile.data?.updated_at ? eligible + ' 則符合你的條件' : recommended.data.length + ' 則推薦';
+  return <Page compact>
+    <View style={[s.row, { justifyContent: 'space-between', flexWrap: 'wrap' }]}>
+      <Heading>葉知</Heading>
+      <Pressable accessibilityRole="button" onPress={() => router.navigate('/profile')}
+        style={{ minHeight: 44, justifyContent: 'center' }}>
+        <T size={13} color={c.muted}>{profile.data?.updated_at ? '調整條件' : '設定條件'}  ›</T>
       </Pressable>
     </View>
-    <View style={{ backgroundColor: c.hero, overflow: 'hidden', borderRadius: 24, padding: 21, gap: 7 }}>
-      <View pointerEvents="none" style={{ position: 'absolute', right: -12, bottom: -15, width: 118, height: 150 }}>
-        <View style={{ position: 'absolute', width: 34, height: 34, borderRadius: 20, backgroundColor: '#FFDA85', top: 16, left: 18 }} />
-        {[0, 1, 2].map(i => <View key={i} style={{ position: 'absolute', backgroundColor: ['#328962','#79C98E','#C4E999'][i],
-          width: 54, height: 94, borderTopLeftRadius: 54, borderBottomRightRadius: 54, right: [4,57,14][i],
-          bottom: [48,-2,-22][i], transform: [{ rotate: ['5deg','-63deg','27deg'][i] }] }} />)}
-      </View>
-      <View style={s.wrap}>
-        <T bold size={14} color="#CBF1D8">校園機會</T>
-        <FeedLabel color="#CBF1D8" />
-      </View>
-      <T bold size={24} color="white" style={{ marginRight: 68 }}>{recommended.error ? '個人化推薦' : '為你推薦 ' + (recommended.loading && !recommended.data.length ? '…' : recommended.data.length) + ' 則'}</T>
-      <T size={14} color="#E2F4E9" style={{ marginRight: 77 }}>{summary || '設定個人條件，查看資格比對結果'}</T>
-    </View>
+    <T size={13} color={c.muted} style={{ marginBottom: 4 }}>
+      {recommended.error || upcoming.error ? '部分公告讀取失敗' :
+        recommended.loading && !recommended.data.length ? '讀取中…' :
+          count + ' · ' + upcoming.data.length + ' 則於 14 天內截止'}
+    </T>
     {failed && <Failure message="重要異動讀取失敗" retry={refreshChanges} />}
-    {changes.map(({ announcement: a }) => <Pressable key={a.id} accessibilityRole="button" onPress={() => openDetail(a.id)}>
-      <Note warning><T size={14} bold color={c.warm}>重要異動  ›  {a.title}{'\n'}</T>{a.changes.join('、')}</Note>
+    {changes.map(({ announcement: a }) => <Pressable key={a.id} accessibilityRole="button"
+      onPress={() => openDetail(a.id)} style={{ minHeight: 44, justifyContent: 'center' }}>
+      <T size={13} color={c.muted} numberOfLines={2}>
+        <T size={13} bold>重要異動　</T>{a.title.replace(/^\[模擬\]\s*/, '')}{a.is_mock && ' · 模擬'} ›
+      </T>
     </Pressable>)}
-    <View style={s.wrap}>
-      <Button label="為你推薦" active={!soon} onPress={() => setSoon(false)} />
-      <Button label={'近期截止 · ' + upcoming.data.length} active={soon} onPress={() => setSoon(true)} />
+    <View style={{ flexDirection: 'row', borderBottomColor: c.line, borderBottomWidth: 1 }}>
+      {[false, true].map(deadlines => {
+        const selected = deadlines === soon;
+        const label = deadlines ? '近期截止' : '為你推薦';
+        return <Pressable key={label} accessibilityRole="tab" accessibilityState={{ selected }}
+          onPress={() => setSoon(deadlines)} style={{ flex: 1, minHeight: 44, paddingVertical: 8,
+            justifyContent: 'center', alignItems: 'center', borderBottomWidth: 2,
+            borderBottomColor: selected ? c.green : 'transparent' }}>
+          <T size={14} bold={selected} color={selected ? c.green : c.muted}>{label}</T>
+        </Pressable>;
+      })}
     </View>
-    {soon && <T color={c.muted} size={14}>未來 14 天內，依截止時間排序</T>}
     {list.error ? <Failure message={list.error} retry={list.reload} /> :
       list.data.length ? list.data.map(item => <Opportunity key={item.announcement.id} item={item} />) :
       <Note>{list.loading ? '讀取中…' : soon ? '近期沒有即將截止的公告。' : '目前沒有推薦，試試調整條件或到探索查看所有公告。'}</Note>}
-    <Button label="探索全部公告" onPress={() => router.navigate('/explore')} />
+    <Pressable accessibilityRole="button" onPress={() => router.navigate('/explore')} style={{ paddingVertical: 14 }}>
+      <T color={c.muted} style={{ textAlign: 'center' }}>探索全部公告  ›</T>
+    </Pressable>
   </Page>;
 }

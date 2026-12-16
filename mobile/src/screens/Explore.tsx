@@ -1,9 +1,9 @@
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
-import { TextInput, View } from 'react-native';
+import { Pressable, ScrollView, Switch, TextInput, View } from 'react-native';
 import { LABELS, searchAnnouncements, useSaved } from '@/core';
 import type { Category, Recommendation } from '@/core/types';
-import { Button, Heading, Page, T, s } from '@/components/Kit';
+import { Heading, Page, T, s } from '@/components/Kit';
 import { Failure, Opportunity } from '@/components/Opportunity';
 import { useColors } from '@/theme';
 
@@ -42,22 +42,40 @@ export default function Explore() {
     retry(0);
   }
   const ids = new Set(saved.data.map(r => r.announcement.id));
-  return <Page>
-    <Heading>探索公告</Heading>
+  return <Page compact>
+    <View style={[s.row, { flexWrap: 'wrap', justifyContent: 'space-between' }]}>
+      <Heading>探索公告</Heading>
+      {!!(query || category || hideExpired) && <Pressable accessibilityRole="button" onPress={reset}
+        style={{ minHeight: 44, justifyContent: 'center' }}>
+        <T size={13} color={c.muted}>清除篩選</T>
+      </Pressable>}
+    </View>
     <TextInput value={query} onChangeText={text => { setQuery(text); retry(0); }}
       accessibilityLabel="搜尋公告" placeholder="搜尋標題、摘要或標籤" returnKeyType="search"
-      placeholderTextColor={c.muted} style={{ fontSize: 16, minHeight: 52, paddingHorizontal: 16,
-        backgroundColor: c.paper, color: c.ink, borderWidth: 1, borderColor: c.line, borderRadius: 16 }} />
-    <View style={s.wrap}>
-      <Button label="全部" active={!category} onPress={() => setCategory(null)} />
-      {(Object.keys(LABELS.category) as Category[]).map(key =>
-        <Button key={key} label={LABELS.category[key]} active={category === key} onPress={() => setCategory(key)} />)}
+      placeholderTextColor={c.muted} style={{ fontSize: 14, minHeight: 44, paddingHorizontal: 12, paddingVertical: 8,
+        backgroundColor: c.subtle, color: c.ink, borderRadius: 10 }} />
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} keyboardShouldPersistTaps="handled"
+      style={{ flexGrow: 0, marginTop: 4 }} contentContainerStyle={{ gap: 6 }}>
+      {[null, ...Object.keys(LABELS.category) as Category[]].map(key => {
+        const selected = category === key;
+        return <Pressable key={key ?? 'all'} accessibilityRole="button" accessibilityState={{ selected }}
+          onPress={() => setCategory(key)} style={{ minHeight: 44, justifyContent: 'center' }}>
+          <View style={{ backgroundColor: selected ? c.mint : c.subtle, borderRadius: 24,
+            paddingHorizontal: 12, paddingVertical: 5 }}>
+            <T size={13} bold={selected} color={selected ? c.green : c.muted}>{key ? LABELS.category[key] : '全部'}</T>
+          </View>
+        </Pressable>;
+      })}
+    </ScrollView>
+    <View style={[s.row, { flexWrap: 'wrap', justifyContent: 'space-between', minHeight: 44,
+      borderBottomWidth: 1, borderColor: c.line }]}>
+      <T size={13} color={c.muted}>{loading ? '搜尋中…' : error ? '搜尋失敗' : items.length + ' 則公告'}</T>
+      <View style={[s.row, { maxWidth: '100%' }]}>
+        <T size={13} color={c.muted} style={{ flexShrink: 1 }}>隱藏已截止</T>
+        <Switch accessibilityLabel="隱藏已截止" value={hideExpired} onValueChange={hide}
+          trackColor={{ true: c.green }} />
+      </View>
     </View>
-    <View style={s.row}>
-      <T bold style={s.fill}>{loading ? '搜尋中…' : error ? '搜尋失敗' : items.length + ' 則公告'}</T>
-      <Button label="隱藏已截止" active={hideExpired} onPress={() => hide(!hideExpired)} />
-    </View>
-    {!!(query || category || hideExpired) && <Button label="清除搜尋與篩選" onPress={reset} />}
     {saved.error && <Failure message={saved.error} retry={saved.reload} />}
     {!loading && (error ? <Failure message={error} retry={() => retry(n => n + 1)} /> :
       items.length ? items.map(item => <Opportunity key={item.announcement.id}

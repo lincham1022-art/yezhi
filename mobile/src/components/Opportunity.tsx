@@ -1,6 +1,6 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
-import { Alert, Pressable, View } from 'react-native';
+import { Alert, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { LABELS, toggleSaved } from '@/core';
 import type { Recommendation } from '@/core/types';
 import { useColors } from '@/theme';
@@ -23,7 +23,7 @@ export function openDetail(id: string) {
   router.push({ pathname: '/announcement/[id]', params: { id } });
 }
 
-export function Save({ item, showText }: { item: Recommendation; showText?: boolean }) {
+export function Save({ item }: { item: Recommendation }) {
   const c = useColors();
   const [busy, setBusy] = useState(false);
   const label = item.saved ? '取消收藏' : '收藏';
@@ -33,10 +33,9 @@ export function Save({ item, showText }: { item: Recommendation; showText?: bool
       try { await toggleSaved(item.announcement.id); }
       catch { Alert.alert('無法更新收藏', '請稍後再試。'); }
       finally { setBusy(false); }
-    }} style={({ pressed }) => [s.row, { justifyContent: 'center', minWidth: 44, height: 44, paddingHorizontal: 8,
-      backgroundColor: item.saved ? c.mint : c.bg, borderRadius: 14, opacity: pressed || busy ? 0.5 : 1 }]}>
+    }} style={({ pressed }) => ({ alignItems: 'center', justifyContent: 'center', width: 44, height: 44,
+      opacity: pressed || busy ? 0.5 : 1 })}>
     <Glyph name="saved" color={item.saved ? c.green : c.muted} filled={item.saved} />
-    {showText && <T bold color={c.green}>{item.saved ? '已收藏' : label}</T>}
   </Pressable>;
 }
 
@@ -44,30 +43,44 @@ export function Meta({ item }: { item: Recommendation }) {
   const c = useColors();
   const { announcement: a, match: { countdown } } = item;
   return <View style={s.wrap}>
-    <T bold size={13} color={c.green}>{LABELS.category[a.category]}{a.is_mock && ' · 模擬'}</T>
-    <T bold size={13} color={countdown.urgency === 'urgent' ? c.warm : c.muted}>{countdown.label}</T>
+    <T size={13} color={c.muted}>{LABELS.category[a.category]}{a.is_mock && ' · 模擬'}</T>
+    <T bold size={13} color={countdown.urgency === 'urgent' || countdown.urgency === 'soon' ? c.warm : c.muted}>{countdown.label}</T>
   </View>;
 }
 
 export function Opportunity({ item }: { item: Recommendation }) {
   const c = useColors();
   const { announcement: a, match: m } = item;
-  return <View style={[s.panel, { backgroundColor: c.paper, borderColor: c.line, padding: 0 }]}>
+  const { fontScale } = useWindowDimensions();
+  const { verdict, countdown } = m;
+  const status = verdict === 'eligible' ? c.green : verdict === 'ineligible' ? c.dim : c.muted;
+  const expiring = countdown.urgency === 'urgent' || countdown.urgency === 'soon';
+  const amount = a.benefit.amount_twd;
+  const monthly = a.benefit.text?.includes('每月');
+  const title = a.title.replace(/^\[模擬\]\s*/, '');
+
+  return <View style={{ borderBottomWidth: StyleSheet.hairlineWidth, borderColor: c.line }}>
     <Pressable accessibilityRole="button" onPress={() => openDetail(a.id)}
-      style={({ pressed }) => ({ padding: 17, gap: 9, opacity: pressed ? 0.65 : 1 })}>
-      <View style={{ paddingRight: 50, gap: 8 }}>
-        <Meta item={item} />
-        <T bold size={18}>{a.title.replace(/^\[模擬\]\s*/, '')}</T>
-      </View>
-      {!!a.benefit.text && <T bold color={c.green}>{a.benefit.text}</T>}
-      <View style={{ borderTopWidth: 1, borderColor: c.line, paddingTop: 10, gap: 5 }}>
-        <View style={s.row}>
-          <T bold size={13} color={m.verdict === 'ineligible' ? c.warm : c.green}>{LABELS.verdict[m.verdict]}</T>
-          <T size={13} color={c.muted} style={s.fill}>{a.deadline_at ? a.deadline_at.slice(0,10).replaceAll('-', '/') + ' 截止' : '截止日未定'}</T>
+      style={({ pressed }) => ({ paddingVertical: 10, gap: 2, opacity: pressed ? 0.55 : 1 })}>
+      <View style={{ paddingRight: 44, gap: 2 }}>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 12 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5 }}>
+            <View style={{ backgroundColor: status, width: 6, height: 6, borderRadius: 3 }} />
+            <T size={12} color={status}>{verdict === 'eligible' ? LABELS.checkStatus.met : LABELS.verdict[verdict]}</T>
+          </View>
+          <T size={12} bold={expiring} color={expiring ? c.warm : c.muted}>{countdown.label}</T>
         </View>
-        <T size={14} color={c.muted}>{m.reason_summary}</T>
+        <T size={16} bold numberOfLines={fontScale > 1.2 ? 2 : 1}>{title}</T>
       </View>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'baseline', columnGap: 10 }}>
+        {amount != null && amount > 0 && <T size={13} bold>
+          {monthly ? '每月最高' : '最高'} {amount.toLocaleString('zh-TW')} 元
+        </T>}
+        <T size={12} color={c.muted}>{LABELS.category[a.category]}{a.is_mock && ' · 模擬'}</T>
+      </View>
+      {!!m.reason_summary && m.reason_summary !== countdown.label &&
+        <T size={12} color={c.muted} numberOfLines={2} ellipsizeMode="tail">{m.reason_summary}</T>}
     </Pressable>
-    <View style={{ position: 'absolute', top: 10, right: 10 }}><Save item={item} /></View>
+    <View style={{ position: 'absolute', top: 4, right: 0 }}><Save item={item} /></View>
   </View>;
 }
