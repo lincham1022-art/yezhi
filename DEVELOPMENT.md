@@ -3,7 +3,7 @@
 > 負責人：Claude Code。Codex 可以在「變更請求」「Codex 進度」兩區**新增**內容，其他區請勿修改。
 > 需求以 CLAUDE.md 為準，介面以 API_CONTRACT.md 為準。三份文件衝突時，寫在「待使用者決定」。
 
-最後更新：2026-12-16（Claude Code）
+最後更新：2026-12-16 晚（Claude Code）
 
 ---
 
@@ -46,13 +46,13 @@ D:\Programer\APP_Games
 | # | 項目 | 負責 | 狀態 | 備註 |
 |---|---|---|---|---|
 | 0 | 環境、Expo 專案、API_CONTRACT、mock、DEVELOPMENT | Claude | ✅ | 12/16 |
-| 1 | AI 公告解析：JSON 格式 + Prompt + Python 腳本，跑 10–20 則**真實公告** | Claude | ⏸ | 需決定 AI 供應商與 key |
-| 2 | 本機個人資料（敏感／非敏感）儲存 | Claude | ⬜ | |
-| 3 | 媒合引擎 + 推薦原因 + 倒數 | Claude | ⬜ | 規則見 API_CONTRACT §4 |
-| 4 | 首頁、公告詳情、個人中心畫面串接 | Codex | ⬜ | 可先用 mock |
-| 5 | 收藏與截止倒數 | Claude + Codex | ⬜ | |
+| 1 | AI 公告解析：JSON 格式 + Prompt + Python 腳本，跑 10–20 則**真實公告** | Claude | 🟡 | Gemini；key 由使用者放 `.env` |
+| 2 | 本機個人資料（敏感／非敏感）儲存 | Claude | ✅ | 讀寫、Demo 人物、一鍵清除 |
+| 3 | 媒合引擎 + 推薦原因 + 倒數 | Claude | ✅ | 規則見 API_CONTRACT §4；已用模擬資料驗證 |
+| 4 | 首頁、公告詳情、個人中心畫面串接 | Codex | ⬜ | `@/core` 唯讀函式與 hooks 已可用 |
+| 5 | 收藏與截止倒數 | Claude + Codex | 🟡 | 核心已完成（toggleSaved、getSaved、getCountdown），待畫面 |
 | 6 | 自帶 AI：需求分析 → 篩選條件 | Claude | ⬜ | Gemini，key 存 SecureStore |
-| 7 | 靜態 JSON 發布與 App 下載更新 | Claude | ⬜ | 需 GitHub 帳號／repo |
+| 7 | 靜態 JSON 發布與 App 下載更新 | Claude | ⏸ | 使用者決定：主線完成後再做；目前用 App 內建資料 |
 | 8 | 背景更新與本機通知 | Claude | ⬜ | Expo Go 可測本機通知（不支援遠端推播） |
 | 9 | EAS Build 打包 APK | Claude + 使用者 | ⬜ | **12/18 中午前**；需使用者登入 Expo 帳號 |
 | 10 | 自動化爬蟲、多家 AI、本機 LLM | — | 規劃中 | 簡報標示「規劃中」 |
@@ -72,18 +72,25 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
   （以上只驗證能編譯，**尚未在手機上實際開啟**。）
 - 共用型別 `mobile/src/core/types/index.ts`、`API_CONTRACT.md`。
 - 模擬資料：`mobile/src/mock/announcements.mock.json`（8 則，全部 `is_mock: true`、標題 `[模擬]`）、
-  `mobile/src/mock/demo.mock.ts`（Demo 人物、人工推算的媒合結果）。
-- 暫時測試畫面 `mobile/src/app/index.tsx`（列出模擬資料，Codex 可直接取代）。
+  `mobile/src/mock/demo.mock.ts`（Demo 人物）。
+- 暫時測試畫面 `mobile/src/app/index.tsx`（Codex 可直接取代）。
+
+### 2026-12-16 晚
+- `@/core` 唯讀層：公告讀取、推薦、近期截止、重要異動、搜尋、收藏、個人資料讀寫、一鍵清除、hooks。
+- 媒合引擎 `core/matching.ts`、倒數 `core/countdown.ts`、中文名稱 `core/labels.ts`。
+- 驗證：以 Demo 人物跑 8 則模擬公告，倒數天數／小時與手算一致；資格判定（符合、可能符合、
+  資料不足、不符合、已截止、無截止日）皆有案例覆蓋。tsc、Android JS 打包通過。**尚未在手機上實測。**
+- 移除 `demo.mock.ts` 中手寫的 `MOCK_MATCHES`（改由引擎即時計算，避免兩邊不一致）。
+- 建立 `pipeline/inputs/manual/`：使用者提供的海報、PDF 放這裡（說明見該資料夾 README）。
 
 ---
 
 ## 4. 下一步（Claude Code）
 
-1. 實作 `@/core` 讀取層（getAnnouncements、getRecommendation 等先接 mock），讓 Codex 盡早換成正式介面。
-2. 收集 10–20 則真實公告（獎學金、競賽優先，包含海報或 PDF），撰寫 Prompt 與解析腳本。
+1. 收集 10–20 則真實公告（獎學金、競賽優先，包含海報或 PDF），撰寫 Prompt 與解析腳本。
    參考舊專案：大葉公告網址格式 `https://bulletin.dyu.edu.tw/index.php?msg_ID=<ID>`；
    舊專案的 `announcements.json` 內文是人工／程式產生的摘要，**不當作真實資料使用**。
-3. 個人資料儲存 → 媒合引擎 → 收藏倒數 → 自帶 AI → 發布 → 通知。
+2. 自帶 AI → 通知 → EAS 打包 → 發布（主線完成後）。
 
 ---
 
@@ -91,16 +98,21 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
 
 - `app.json` 的 Android 套件名稱暫定 `com.yezhi.campus`，App 名稱暫定「葉知」；正式命名後再改（打包後不宜再改套件名稱）。
 - App icon、啟動畫面目前是 Expo 預設圖。
-- 尚未決定 feed 發布位置（GitHub Pages 需要使用者的 GitHub 帳號）。
+- 表單的學院／科系選項目前由公告資料整理而來，尚未有大葉完整系所清單。
+- git：Claude Code 只 commit 自己負責的路徑；Codex 的檔案請 Codex 自行 commit（或告知使用者）。
 
 ---
 
 ## 6. 待使用者決定
 
-- [ ] AI 解析公告用哪個供應商？（建議 Gemini 免費額度：支援圖片與 PDF；需要使用者自行申請 key 放進 `.env`）
-- [ ] 是否建立 GitHub repo 並用 GitHub Pages 發布 feed？（可以先只用 App 內建資料 Demo）
 - [ ] Expo 帳號（EAS Build 打包 APK 需要，免費）。
-- [ ] 真實公告：由我擷取學校公開頁面，或由使用者提供指定的公告網址／海報／PDF？
+
+已決定（12/16）：
+- AI 解析用 Gemini 免費版；使用者自行申請 key 放進 `.env`。
+- 真實公告兩種來源都做：Claude Code 擷取學校公開頁面的獎學金、競賽公告；使用者另外提供海報／PDF
+  （含本競賽辦法 PDF）放在 `pipeline/inputs/manual/`。
+- GitHub Pages 先不做，App 先用內建資料，主線完成後再發布。
+- Android 套件名稱 `com.yezhi.campus` 確定。
 
 ---
 

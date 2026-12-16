@@ -190,6 +190,10 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 興趣標籤相符每項 +10（上限 30）、目標相符 +15、偏好相符（免面試、線上）各 +5、
 與偏好衝突各 −10、`aiFilters` 加分類別 +5。結果限制在 0–100。**已截止一律 0。**
 （實作時如調整權重，會更新本節。）
+- 興趣：`nonSensitive.interests` 與 `aiFilters.interest_tags` 比對公告 `tags`（不分大小寫）；
+  `aiFilters.keywords` 比對標題與摘要。
+- 偏好衝突以 `warnings` 呈現；需組隊（min ≥ 2）一律加 warning。
+- `ai.confidence = 'low'` 或 `ai.issues` 非空時加 warning「AI 解析可能有誤，請以原始公告為準」。
 
 ### 4.3 倒數（Countdown）
 
@@ -200,7 +204,10 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 ### 4.4 推薦原因文字
 
 `reason_summary` 格式固定為「你符合：A、B、C」，最多 4 項，順序為 資格 → 目標 → 興趣 → 偏好；
-有需自行確認項目時附加「（另有 N 項需自行確認）」；ineligible 時為「不符合：<條件名稱>」。
+有需自行確認或未填資料時附加「（另有 N 項需自行確認，M 項資料未填）」；ineligible 時為「不符合：<條件名稱>」；
+已截止為「已截止」；沒有任何原因時為「符合申請資格」。
+- 資格原因只用**非敏感**條件（學院、科系、年級；沒有更具體原因時才列學制）。
+  **成績、經濟、身分不放進推薦原因**，只出現在 `checks`（`sensitive: true`），避免在首頁或錄影中曝光。
 
 ---
 
@@ -213,44 +220,45 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 
 | 函式 | 參數 | 回傳 | 說明 | 狀態 |
 |---|---|---|---|---|
-| `initCore()` | — | `Promise<void>` | 由根 `_layout.tsx` 呼叫，載入本機資料；畫面不需呼叫 | ⬜ |
+| `initCore()` | — | `Promise<void>` | 由根 `_layout.tsx` 呼叫，載入本機資料；畫面不需呼叫 | ✅ |
 
 ### 5.2 公告
 
 | 函式 | 參數 | 回傳 | 說明 | 狀態 |
 |---|---|---|---|---|
-| `getAnnouncements()` | — | `Promise<Announcement[]>` | 全部公告（含模擬，依 `published_at` 新到舊） | ⬜ |
-| `getAnnouncement(id)` | `id: string` | `Promise<Announcement \| null>` | 單則 | ⬜ |
-| `searchAnnouncements(query, filters?)` | `query: string`, `filters?: SearchFilters` | `Promise<Recommendation[]>` | 標題、摘要、標籤全文搜尋 | ⬜ |
-| `getFeedInfo()` | — | `Promise<FeedInfo>` | 資料來源、更新時間、筆數、模擬筆數 | ⬜ |
-| `refreshFeed()` | — | `Promise<RefreshResult>` | 下載最新靜態 JSON；失敗時沿用本機資料，`ok=false` | ⬜ |
+| `getAnnouncements()` | — | `Promise<Announcement[]>` | 全部公告（含模擬，依 `published_at` 新到舊） | ✅ |
+| `getAnnouncement(id)` | `id: string` | `Promise<Announcement \| null>` | 單則 | ✅ |
+| `searchAnnouncements(query, filters?)` | `query: string`, `filters?: SearchFilters` | `Promise<Recommendation[]>` | 標題、摘要、標籤全文搜尋 | ✅ |
+| `getFeedInfo()` | — | `Promise<FeedInfo>` | 資料來源、更新時間、筆數、模擬筆數 | ✅ |
+| `refreshFeed()` | — | `Promise<RefreshResult>` | 下載最新靜態 JSON；失敗時沿用本機資料，`ok=false`（GitHub Pages 暫不做，先只用內建資料） | ⬜ |
 
 ### 5.3 推薦與媒合
 
 | 函式 | 參數 | 回傳 | 說明 | 狀態 |
 |---|---|---|---|---|
-| `getRecommendations(options?)` | `{ includeIneligible?: boolean; includeExpired?: boolean; limit?: number }` | `Promise<Recommendation[]>` | 首頁推薦，依 score 高到低；預設排除 ineligible 與已截止 | ⬜ |
-| `getRecommendation(id)` | `id: string` | `Promise<Recommendation \| null>` | 公告詳情用（含資格比對與推薦原因） | ⬜ |
-| `getUpcomingDeadlines(days?)` | `days = 14` | `Promise<Recommendation[]>` | 近期截止（未截止、非 ineligible），依截止時間近到遠 | ⬜ |
-| `getImportantChanges()` | — | `Promise<Recommendation[]>` | `changes` 非空且使用者尚未看過的公告 | ⬜ |
-| `markChangesSeen(id)` | `id: string` | `Promise<void>` | 標記異動已讀 | ⬜ |
-| `getCountdown(deadline_at, now?)` | `string \| null`, `Date` | `Countdown` | **同步**純函式，畫面每分鐘可重算 | ⬜ |
+| `getRecommendations(options?)` | `{ includeIneligible?: boolean; includeExpired?: boolean; limit?: number }` | `Promise<Recommendation[]>` | 首頁推薦，依 score 高到低；預設排除 ineligible 與已截止 | ✅ |
+| `getRecommendation(id)` | `id: string` | `Promise<Recommendation \| null>` | 公告詳情用（含資格比對與推薦原因） | ✅ |
+| `getUpcomingDeadlines(days?)` | `days = 14` | `Promise<Recommendation[]>` | 近期截止（未截止、非 ineligible），依截止時間近到遠 | ✅ |
+| `getImportantChanges()` | — | `Promise<Recommendation[]>` | `changes` 非空且使用者尚未看過的公告 | ✅ |
+| `markChangesSeen(id)` | `id: string` | `Promise<void>` | 標記異動已讀 | ✅ |
+| `getCountdown(deadline_at, now?)` | `string \| null`, `Date` | `Countdown` | **同步**純函式，畫面每分鐘可重算 | ✅ |
 
 ### 5.4 個人資料
 
 | 函式 | 參數 | 回傳 | 說明 | 狀態 |
 |---|---|---|---|---|
-| `getProfile()` | — | `Promise<Profile>` | 未設定時回傳預設空白檔（`updated_at = null`） | ⬜ |
-| `saveSensitiveProfile(p)` | `SensitiveProfile` | `Promise<void>` | 🔒 只存本機 | ⬜ |
-| `saveNonSensitiveProfile(p)` | `NonSensitiveProfile` | `Promise<void>` | 存本機；若已有 aiFilters 會標記為需重新分析 | ⬜ |
-| `clearAllData()` | — | `Promise<void>` | 一鍵清除：個人資料、收藏、API key、通知排程、快取 | ⬜ |
+| `getProfile()` | — | `Promise<Profile>` | 未設定時回傳預設空白檔（`updated_at = null`） | ✅ |
+| `saveSensitiveProfile(p)` | `SensitiveProfile` | `Promise<void>` | 🔒 只存本機 | ✅ |
+| `saveNonSensitiveProfile(p)` | `NonSensitiveProfile` | `Promise<void>` | 存本機；若已有 aiFilters 會標記為需重新分析 | ✅ |
+| `clearAllData()` | — | `Promise<void>` | 一鍵清除：個人資料、收藏、API key、快取（通知排程待通知功能完成後加入） | 🟡 |
 
 ### 5.5 收藏與追蹤
 
 | 函式 | 參數 | 回傳 | 說明 | 狀態 |
 |---|---|---|---|---|
-| `getSaved()` | — | `Promise<Recommendation[]>` | 已收藏，依截止時間近到遠 | ⬜ |
-| `toggleSaved(id)` | `id: string` | `Promise<boolean>` | 回傳切換後是否收藏 | ⬜ |
+| `getSaved()` | — | `Promise<Recommendation[]>` | 已收藏，依截止時間近到遠 | ✅ |
+| `toggleSaved(id)` | `id: string` | `Promise<boolean>` | 回傳切換後是否收藏 | ✅ |
+| `isSaved(id)` | `id: string` | `Promise<boolean>` | | ✅ |
 | `getTracking(id)` | `id: string` | `Promise<TrackingItem \| null>` | 申請進度（延伸功能） | ⬜ |
 | `updateTracking(id, patch)` | `id`, `Partial<Pick<TrackingItem,'status'\|'note'>>` | `Promise<void>` | 延伸功能 | ⬜ |
 
@@ -272,8 +280,8 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 |---|---|---|---|---|
 | `getNotificationSettings()` | — | `Promise<NotificationSettings>` | 預設 `{ enabled:false, remind_days_before:[3,1], saved_only:true }` | ⬜ |
 | `saveNotificationSettings(s)` | `NotificationSettings` | `Promise<{ permissionGranted: boolean }>` | 啟用時會請求通知權限並重新排程 | ⬜ |
-| `getOptions()` | — | `{ colleges: string[]; departments: {college, name}[]; interests: string[] }` | 表單選項（同步） | ⬜ |
-| `LABELS` | — | 物件常數 | 類別、Goal、EconomicStatus、Identity、Urgency、Verdict 的中文名稱 | ⬜ |
+| `getOptions()` | — | `{ colleges: string[]; departments: {college, name}[]; interests: string[] }` | 表單選項（同步）。目前由公告資料整理而來；大葉完整系所清單整理後補上 | 🟡 |
+| `LABELS` | — | 物件常數 | 類別、Goal、EconomicStatus、Identity、Urgency、Verdict 的中文名稱 | ✅ |
 
 ### 5.8 React hooks（建議畫面使用）
 
@@ -281,25 +289,23 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 
 | Hook | 回傳 | 狀態 |
 |---|---|---|
-| `useRecommendations(options?)` | `{ data: Recommendation[]; loading: boolean; error: string \| null; reload(): void }` | ⬜ |
-| `useRecommendation(id)` | `{ data: Recommendation \| null; loading; error; reload }` | ⬜ |
-| `useUpcomingDeadlines(days?)` | 同上，`data: Recommendation[]` | ⬜ |
-| `useSaved()` | 同上，`data: Recommendation[]` | ⬜ |
-| `useProfile()` | `{ data: Profile \| null; loading; error; reload }` | ⬜ |
-| `useFeedInfo()` | `{ data: FeedInfo \| null; loading; error; reload }` | ⬜ |
+| `useRecommendations(options?)` | `{ data: Recommendation[]; loading: boolean; error: string \| null; reload(): void }` | ✅ |
+| `useRecommendation(id)` | `{ data: Recommendation \| null; loading; error; reload }` | ✅ |
+| `useUpcomingDeadlines(days?)` | 同上，`data: Recommendation[]` | ✅ |
+| `useSaved()` | 同上，`data: Recommendation[]` | ✅ |
+| `useProfile()` | `{ data: Profile \| null; loading; error; reload }` | ✅ |
+| `useFeedInfo()` | `{ data: FeedInfo \| null; loading; error; reload }` | ✅ |
 
-### 5.9 在核心完成前
+### 5.9 模擬資料與 Demo 人物
 
-Codex 可以先使用模擬資料開發畫面：
+唯讀函式與 hooks 已可使用（12/16）。目前資料 = 內建真實公告（尚未放入）＋ 8 則模擬公告
+（`src/mock/announcements.mock.json`，涵蓋各類別、已截止、無截止日、有異動、各種資格）。
 
-```ts
-import { MOCK_FEED, MOCK_PROFILE, MOCK_MATCHES } from '@/mock/demo.mock';
-```
+| 函式 | 說明 | 狀態 |
+|---|---|---|
+| `loadDemoProfile()` | 【開發／Demo 用】把模擬 Demo 人物（資訊學院資工系大三、平均 85、想讀研究所、對 AI 與程式設計有興趣、不想面試）寫入本機個人資料 | ✅ |
 
-- `MOCK_FEED`：8 則模擬公告（`src/mock/announcements.mock.json`），涵蓋各類別、已截止、無截止日、有異動、各種資格。
-- `MOCK_PROFILE`：Demo 人物（資工系大三、想讀研究所、對 AI 有興趣、不想面試）。
-- `MOCK_MATCHES`：依第 4 節規則**人工推算**的媒合結果（不是引擎輸出）。
-- 核心函式完成後改用 `@/core`，型別相同，畫面只需換資料來源。
+在 Demo 人物下，模擬公告的實際引擎輸出（以 2026-12-16 20:00 計算）可在 `src/app/index.tsx` 驗證畫面看到。
 
 ---
 
@@ -320,3 +326,4 @@ import { MOCK_FEED, MOCK_PROFILE, MOCK_MATCHES } from '@/mock/demo.mock';
 | 日期 | 版本 | 內容 |
 |---|---|---|
 | 2026-12-16 | 1.0 | 初版 |
+| 2026-12-16 | 1.0 | 唯讀函式、hooks、收藏、個人資料儲存完成；新增 `isSaved`、`loadDemoProfile`；移除手寫 `MOCK_MATCHES`；補充推薦原因規則 |

@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-16T00:00:00+08:00",
+  "is_mock": false,
+  "note": "App 內建的真實公告資料（由 pipeline/ 產生後複製到此）。目前尚未放入真實公告。",
+  "announcements": []
+}
