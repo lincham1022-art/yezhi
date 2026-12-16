@@ -1,0 +1,21 @@
+# 機密：API key 等（絕對不可 commit）
+.env
+.env.*
+!.env.example
+
+# Node / Expo（mobile/.gitignore 另有細項）
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+pipeline/cache/
+
+# 系統
+.DS_Store
+Thumbs.db
+
+# Codex 舊版畫面參考（不屬正式專案）
+design/

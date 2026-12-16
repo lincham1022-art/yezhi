@@ -1,0 +1,322 @@
+# API_CONTRACT.md — 葉知 資料格式與函式介面
+
+> 負責人：Claude Code。Codex 只讀；需要新增或修改欄位、函式，請寫在 DEVELOPMENT.md「變更請求」。
+> 版本：schema 1.0（2026-12-16）
+> TypeScript 定義：`mobile/src/core/types/index.ts`（本文件與型別檔不一致時以本文件為準，並回報）。
+
+---
+
+## 0. 總覽
+
+```
+pipeline/（Python，Claude Code）  ──產生──▶  feed/announcements.json（靜態 JSON，公開資料）
+                                                     │ App 下載或內建
+                                                     ▼
+mobile/src/core/（Claude Code）  公告資料庫、個人資料、媒合引擎、收藏、AI、通知
+        ▲  只透過 `@/core` 匯出的函式與 hooks
+mobile/src/screens、components、theme、app/(路由)（Codex）  畫面
+```
+
+**唯一規則：UI 只能從 `@/core`（`mobile/src/core/index.ts`）匯入函式，從 `@/core/types` 匯入型別。**
+不要直接 import `@/core/storage/...` 等內部模組，也不要自行讀寫 AsyncStorage / SecureStore。
+
+---
+
+## 1. 檔案與資料夾負責人
+
+| 路徑 | 負責人 | 說明 |
+|---|---|---|
+| `CLAUDE.md` | 使用者 | 需求來源，AI 不修改 |
+| `API_CONTRACT.md`、`DEVELOPMENT.md` | Claude Code | Codex 可以在 DEVELOPMENT.md 的「變更請求」「Codex 進度」兩區**新增**內容 |
+| `AGENTS.md`（根目錄） | Claude Code | 給 Codex 的入口說明 |
+| `design/` | Codex（舊版參考 v0.1） | 只供參考，不屬於正式專案，不修改 |
+| `pipeline/` | Claude Code | Python 擷取、AI 解析、發布腳本 |
+| `feed/` | Claude Code | 發布用靜態 JSON（GitHub Pages 來源） |
+| `mobile/package.json`、`app.json`、`tsconfig.json`、`eas.json`、`babel.config.js` | Claude Code | 共用設定；Codex 需要新套件請提變更請求 |
+| `mobile/AGENTS.md` | Expo 產生 | Expo 開發守則，兩邊都要遵守 |
+| `mobile/src/app/_layout.tsx` | Claude Code | App 進入點（初始化、Provider） |
+| `mobile/src/app/**`（`_layout.tsx` 以外） | Codex | 路由檔，建議只做薄包裝、import `src/screens` |
+| `mobile/src/screens/**` | Codex | 各頁面 |
+| `mobile/src/components/**` | Codex | 共用元件 |
+| `mobile/src/theme/**` | Codex | 顏色、字級、深色模式 |
+| `mobile/assets/ui/**` | Codex | UI 用圖片、圖示 |
+| `mobile/assets/`（其他，含 App icon） | Claude Code | Codex 可提供新 icon 檔並提變更請求 |
+| `mobile/src/core/**` | Claude Code | 核心邏輯、型別、本機儲存、媒合、AI、通知 |
+| `mobile/src/mock/**` | Claude Code | 模擬資料（檔名含 `mock`） |
+| `mobile/src/dev/**` | Claude Code | 功能驗證用的最低限度測試畫面（正式版不顯示） |
+| `submission/` | 使用者＋Claude Code | 繳件用簡報、影片、ZIP |
+
+---
+
+## 2. 公告資料格式（Announcement）
+
+### 2.1 Feed 最外層
+
+```jsonc
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-16T20:00:00+08:00",
+  "is_mock": false,               // 整份檔案是否為模擬
+  "note": "資料說明",
+  "announcements": [ /* Announcement[] */ ]
+}
+```
+
+### 2.2 Announcement 欄位
+
+| 欄位 | 型別 | 說明 |
+|---|---|---|
+| `id` | string | 真實：`<來源代碼>-<原站ID>`（如 `dyu-bulletin-79708`）；模擬一律 `mock-` 開頭 |
+| `is_mock` | boolean | **true 時 UI 必須顯示「模擬」標示** |
+| `title` | string | 公告標題（模擬資料標題以 `[模擬]` 開頭） |
+| `category` | `scholarship` / `competition` / `internship` / `research` / `activity` / `other` | 類別 |
+| `summary` | string | AI 摘要，60–120 字 |
+| `highlights` | string[] | 重點 3–5 點 |
+| `tags` | string[] | 興趣標籤（如 `AI`、`程式設計`），用於媒合 |
+| `deadline_at` | ISO 8601 \| null | 截止時間（+08:00）；無或不確定為 null |
+| `deadline_text` | string \| null | 截止時間原文 |
+| `starts_at` | ISO 8601 \| null | 開始申請時間 |
+| `benefit` | `{ amount_twd: number\|null, text: string\|null }` | 金額／獎項 |
+| `eligibility` | Eligibility | 見 2.3 |
+| `requirements` | `{ interview: boolean\|null, online: boolean\|null, team_size: {min,max}\|null, documents: string[] }` | 申請方式 |
+| `goal_tags` | Goal[] | 適合的目標（見 3.2） |
+| `attachments` | `{ type: 'pdf'\|'image'\|'doc'\|'other', url, name, parsed }[]` | 附件 |
+| `source` | `{ url, site, publisher, published_at, fetched_at }` | **原始來源網址與擷取時間（必填）** |
+| `contact` | string \| null | 聯絡方式原文 |
+| `ai` | `{ model, parsed_at, confidence: 'high'\|'medium'\|'low', issues: string[] }` | 解析資訊；`issues` 如實記錄解析問題 |
+| `raw_text` | string | 公告原文（含附件擷取文字），原文對照用 |
+| `content_hash` | string | 內容雜湊，偵測更新 |
+| `revision` | number | 版本，內容變動時 +1 |
+| `changes` | string[] | 與上一版的重要異動（如「截止日延長至 12/25」），首頁「重要異動」使用 |
+
+### 2.3 Eligibility（申請資格）
+
+**所有欄位 null = 不限或公告未提及。** 只有結構化欄位會自動比對。
+
+| 欄位 | 型別 | 比對對象 |
+|---|---|---|
+| `departments` | string[] \| null | `nonSensitive.department` |
+| `colleges` | string[] \| null | `nonSensitive.college` |
+| `grades` | number[] \| null | `nonSensitive.grade` |
+| `degrees` | `('bachelor'\|'master'\|'phd')[]` \| null | `nonSensitive.degree` |
+| `min_avg_score` | number \| null | `sensitive.avg_score`（百分制） |
+| `economic_status` | EconomicStatus[] \| null | `sensitive.economic_status`（具備其一即符合） |
+| `identities` | Identity[] \| null | `sensitive.identities`（具備其一即符合） |
+| `other_conditions` | string[] | 無法結構化的條件 → 一律「需自行確認」 |
+| `source_text` | string \| null | 資格段落原文 |
+
+EconomicStatus：`low_income` 低收入戶、`mid_low_income` 中低收入戶、`hardship` 其他經濟困難
+Identity：`indigenous` 原住民、`disabled` 身心障礙、`disabled_parent` 身障人士子女、`new_resident_child` 新住民子女、`single_parent_family` 單親、`international` 境外生、`overseas_chinese` 僑生／港澳生
+
+中文顯示名稱由 `@/core` 的 `LABELS` 提供（見 5.7），UI 不要自己寫對照表。
+
+---
+
+## 3. 個人資料格式（Profile，只存在手機本機）
+
+```ts
+interface Profile {
+  sensitive: SensitiveProfile;       // 🔒 永遠不送出
+  nonSensitive: NonSensitiveProfile; // 只有啟用自帶 AI 且使用者確認後才可送出
+  aiFilters: AiDerivedFilters | null;
+  updated_at: string | null;         // null = 尚未設定過（首頁可引導設定）
+}
+```
+
+### 3.1 SensitiveProfile 🔒
+
+| 欄位 | 型別 | 說明 |
+|---|---|---|
+| `name` | string \| null | 姓名（選填，只用於本機顯示） |
+| `student_id` | string \| null | 學號（選填） |
+| `economic_status` | EconomicStatus[] \| null | **null = 未填寫**；`[]` = 皆不具備 |
+| `identities` | Identity[] \| null | **null = 未填寫**；`[]` = 皆不具備 |
+| `avg_score` | number \| null | 上學期平均（百分制），null = 未填寫 |
+
+申請紀錄（TrackingItem 的 status、note）也屬敏感，同樣不送出。
+
+### 3.2 NonSensitiveProfile
+
+| 欄位 | 型別 | 說明 |
+|---|---|---|
+| `college` | string \| null | 學院 |
+| `department` | string \| null | 科系（全名，如「資訊工程學系」） |
+| `degree` | `'bachelor'\|'master'\|'phd'` \| null | 學制 |
+| `grade` | number \| null | 年級 |
+| `interests` | string[] | 興趣標籤 |
+| `goals` | Goal[] | `graduate_school` 升學、`employment` 就業、`startup` 創業、`study_abroad` 出國、`certificate` 證照、`earn_money` 獎助金 |
+| `preferences` | `{ avoid_interview: boolean, prefer_online: boolean, team: 'solo'\|'team'\|'any' }` | 偏好 |
+| `free_text` | string | 自由描述（只在自帶 AI 分析時使用） |
+
+學院／科系清單、興趣標籤建議清單由 `getOptions()` 提供（見 5.7），會依真實公告整理，不在此寫死。
+
+### 3.3 AiDerivedFilters（自帶 AI 產生，存本機）
+
+`{ generated_at, provider: 'gemini', model, interest_tags: string[], boost_categories: Category[], keywords: string[], explanation: string }`
+
+---
+
+## 4. 媒合結果格式（MatchResult，本機規則比對）
+
+```ts
+interface MatchResult {
+  announcement_id: string;
+  verdict: 'eligible' | 'likely' | 'unknown' | 'ineligible';
+  score: number;              // 0–100
+  checks: CriterionCheck[];   // 每項資格的比對
+  reasons: MatchReason[];     // 推薦原因（單點）
+  reason_summary: string;     // 一句話：「你符合：資工系、三年級、有升學意願」
+  warnings: string[];         // 「需要面試（你設定了不想面試）」
+  countdown: Countdown;
+}
+interface CriterionCheck { key; status: 'met'|'not_met'|'unknown'|'manual'; label; detail; sensitive: boolean }
+interface MatchReason   { type: 'eligibility'|'interest'|'goal'|'preference'|'benefit'|'deadline'; text }
+interface Countdown     { urgency: 'expired'|'urgent'|'soon'|'normal'|'none'; days_left; hours_left; label }
+interface Recommendation { announcement: Announcement; match: MatchResult; saved: boolean }
+```
+
+### 4.1 判定規則
+
+- `checks` 只列出公告**有限制**的條件（null 的條件不列）。
+- 任一 `not_met` → `ineligible`（score = 0）。
+- 否則有任一 `unknown`（使用者沒填該欄）→ `unknown`。
+- 否則有 `manual`（`other_conditions`）→ `likely`。
+- 否則 → `eligible`。
+- `CriterionCheck.sensitive = true` 的項目（成績、經濟、身分），UI 可標示「🔒 僅在本機比對」。
+
+### 4.2 分數（score）
+
+非 ineligible 時：基本分 40（eligible）／35（likely）／20（unknown），加上
+興趣標籤相符每項 +10（上限 30）、目標相符 +15、偏好相符（免面試、線上）各 +5、
+與偏好衝突各 −10、`aiFilters` 加分類別 +5。結果限制在 0–100。**已截止一律 0。**
+（實作時如調整權重，會更新本節。）
+
+### 4.3 倒數（Countdown）
+
+- `days_left = Math.floor((deadline − now) / 1 天)`，`hours_left` 同理以小時計。
+- `urgency`：無截止日 `none`；已過 `expired`；`days_left ≤ 3` `urgent`；`≤ 7` `soon`；其他 `normal`。
+- `label`：`剩 N 天`；不足 1 天顯示 `剩 N 小時`；`已截止`；`無截止日`。
+
+### 4.4 推薦原因文字
+
+`reason_summary` 格式固定為「你符合：A、B、C」，最多 4 項，順序為 資格 → 目標 → 興趣 → 偏好；
+有需自行確認項目時附加「（另有 N 項需自行確認）」；ineligible 時為「不符合：<條件名稱>」。
+
+---
+
+## 5. 前端可呼叫的函式介面（`import { ... } from '@/core'`）
+
+狀態欄：⬜ 未實作、🟡 實作中、✅ 已完成。最新狀態以 DEVELOPMENT.md 為準。
+所有 async 函式失敗時 throw `Error`（訊息為繁體中文，可直接顯示）。
+
+### 5.1 初始化
+
+| 函式 | 參數 | 回傳 | 說明 | 狀態 |
+|---|---|---|---|---|
+| `initCore()` | — | `Promise<void>` | 由根 `_layout.tsx` 呼叫，載入本機資料；畫面不需呼叫 | ⬜ |
+
+### 5.2 公告
+
+| 函式 | 參數 | 回傳 | 說明 | 狀態 |
+|---|---|---|---|---|
+| `getAnnouncements()` | — | `Promise<Announcement[]>` | 全部公告（含模擬，依 `published_at` 新到舊） | ⬜ |
+| `getAnnouncement(id)` | `id: string` | `Promise<Announcement \| null>` | 單則 | ⬜ |
+| `searchAnnouncements(query, filters?)` | `query: string`, `filters?: SearchFilters` | `Promise<Recommendation[]>` | 標題、摘要、標籤全文搜尋 | ⬜ |
+| `getFeedInfo()` | — | `Promise<FeedInfo>` | 資料來源、更新時間、筆數、模擬筆數 | ⬜ |
+| `refreshFeed()` | — | `Promise<RefreshResult>` | 下載最新靜態 JSON；失敗時沿用本機資料，`ok=false` | ⬜ |
+
+### 5.3 推薦與媒合
+
+| 函式 | 參數 | 回傳 | 說明 | 狀態 |
+|---|---|---|---|---|
+| `getRecommendations(options?)` | `{ includeIneligible?: boolean; includeExpired?: boolean; limit?: number }` | `Promise<Recommendation[]>` | 首頁推薦，依 score 高到低；預設排除 ineligible 與已截止 | ⬜ |
+| `getRecommendation(id)` | `id: string` | `Promise<Recommendation \| null>` | 公告詳情用（含資格比對與推薦原因） | ⬜ |
+| `getUpcomingDeadlines(days?)` | `days = 14` | `Promise<Recommendation[]>` | 近期截止（未截止、非 ineligible），依截止時間近到遠 | ⬜ |
+| `getImportantChanges()` | — | `Promise<Recommendation[]>` | `changes` 非空且使用者尚未看過的公告 | ⬜ |
+| `markChangesSeen(id)` | `id: string` | `Promise<void>` | 標記異動已讀 | ⬜ |
+| `getCountdown(deadline_at, now?)` | `string \| null`, `Date` | `Countdown` | **同步**純函式，畫面每分鐘可重算 | ⬜ |
+
+### 5.4 個人資料
+
+| 函式 | 參數 | 回傳 | 說明 | 狀態 |
+|---|---|---|---|---|
+| `getProfile()` | — | `Promise<Profile>` | 未設定時回傳預設空白檔（`updated_at = null`） | ⬜ |
+| `saveSensitiveProfile(p)` | `SensitiveProfile` | `Promise<void>` | 🔒 只存本機 | ⬜ |
+| `saveNonSensitiveProfile(p)` | `NonSensitiveProfile` | `Promise<void>` | 存本機；若已有 aiFilters 會標記為需重新分析 | ⬜ |
+| `clearAllData()` | — | `Promise<void>` | 一鍵清除：個人資料、收藏、API key、通知排程、快取 | ⬜ |
+
+### 5.5 收藏與追蹤
+
+| 函式 | 參數 | 回傳 | 說明 | 狀態 |
+|---|---|---|---|---|
+| `getSaved()` | — | `Promise<Recommendation[]>` | 已收藏，依截止時間近到遠 | ⬜ |
+| `toggleSaved(id)` | `id: string` | `Promise<boolean>` | 回傳切換後是否收藏 | ⬜ |
+| `getTracking(id)` | `id: string` | `Promise<TrackingItem \| null>` | 申請進度（延伸功能） | ⬜ |
+| `updateTracking(id, patch)` | `id`, `Partial<Pick<TrackingItem,'status'\|'note'>>` | `Promise<void>` | 延伸功能 | ⬜ |
+
+### 5.6 自帶 AI（選用）
+
+| 函式 | 參數 | 回傳 | 說明 | 狀態 |
+|---|---|---|---|---|
+| `getAiSettings()` | — | `Promise<AiSettings>` | | ⬜ |
+| `saveAiSettings(s)` | `AiSettings` | `Promise<void>` | | ⬜ |
+| `setApiKey(key)` | `string` | `Promise<void>` | 存入 expo-secure-store | ⬜ |
+| `hasApiKey()` | — | `Promise<boolean>` | UI 不可讀回 key 原文 | ⬜ |
+| `deleteApiKey()` | — | `Promise<void>` | | ⬜ |
+| `previewAiPayload()` | — | `Promise<AiPayloadPreview>` | **送出前必須先顯示給使用者確認** | ⬜ |
+| `analyzeNeeds()` | — | `Promise<AiDerivedFilters>` | 只送 nonSensitive 欄位；結果存本機 | ⬜ |
+
+### 5.7 通知與常數
+
+| 函式 | 參數 | 回傳 | 說明 | 狀態 |
+|---|---|---|---|---|
+| `getNotificationSettings()` | — | `Promise<NotificationSettings>` | 預設 `{ enabled:false, remind_days_before:[3,1], saved_only:true }` | ⬜ |
+| `saveNotificationSettings(s)` | `NotificationSettings` | `Promise<{ permissionGranted: boolean }>` | 啟用時會請求通知權限並重新排程 | ⬜ |
+| `getOptions()` | — | `{ colleges: string[]; departments: {college, name}[]; interests: string[] }` | 表單選項（同步） | ⬜ |
+| `LABELS` | — | 物件常數 | 類別、Goal、EconomicStatus、Identity、Urgency、Verdict 的中文名稱 | ⬜ |
+
+### 5.8 React hooks（建議畫面使用）
+
+資料變動（儲存個人資料、收藏、更新公告）後，hooks 會自動重新整理。
+
+| Hook | 回傳 | 狀態 |
+|---|---|---|
+| `useRecommendations(options?)` | `{ data: Recommendation[]; loading: boolean; error: string \| null; reload(): void }` | ⬜ |
+| `useRecommendation(id)` | `{ data: Recommendation \| null; loading; error; reload }` | ⬜ |
+| `useUpcomingDeadlines(days?)` | 同上，`data: Recommendation[]` | ⬜ |
+| `useSaved()` | 同上，`data: Recommendation[]` | ⬜ |
+| `useProfile()` | `{ data: Profile \| null; loading; error; reload }` | ⬜ |
+| `useFeedInfo()` | `{ data: FeedInfo \| null; loading; error; reload }` | ⬜ |
+
+### 5.9 在核心完成前
+
+Codex 可以先使用模擬資料開發畫面：
+
+```ts
+import { MOCK_FEED, MOCK_PROFILE, MOCK_MATCHES } from '@/mock/demo.mock';
+```
+
+- `MOCK_FEED`：8 則模擬公告（`src/mock/announcements.mock.json`），涵蓋各類別、已截止、無截止日、有異動、各種資格。
+- `MOCK_PROFILE`：Demo 人物（資工系大三、想讀研究所、對 AI 有興趣、不想面試）。
+- `MOCK_MATCHES`：依第 4 節規則**人工推算**的媒合結果（不是引擎輸出）。
+- 核心函式完成後改用 `@/core`，型別相同，畫面只需換資料來源。
+
+---
+
+## 6. UI 必須遵守的資料規則
+
+1. `is_mock = true` 的公告必須顯示「模擬」標示。
+2. 公告詳情必須提供「查看原始公告」連結（`source.url`）與擷取時間。
+3. 公告詳情要能展開原文（`raw_text`、`eligibility.source_text`）供對照。
+4. `ai.confidence = 'low'` 或 `ai.issues` 非空時，顯示「AI 解析可能有誤，請以原始公告為準」。
+5. 個人中心的敏感／非敏感欄位要分開顯示，敏感區標示「只存在本機、不會送出」。
+6. 自帶 AI 送出前，必須顯示 `previewAiPayload()` 的欄位與 `notice`，使用者確認後才呼叫 `analyzeNeeds()`。
+7. 不得顯示「完全匿名」等字樣（下載公告仍有連線紀錄）。
+
+---
+
+## 7. 變更紀錄
+
+| 日期 | 版本 | 內容 |
+|---|---|---|
+| 2026-12-16 | 1.0 | 初版 |
