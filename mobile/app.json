@@ -43,7 +43,8 @@
       },
       "eas": {
         "projectId": "e3c56cd3-59bb-4f72-8a5b-f232b6120fa0"
-      }
+      },
+      "feedBaseUrl": "https://lincham1022-art.github.io/yezhi"
     },
     "owner": "charlemagne1022"
   }

@@ -52,7 +52,7 @@ D:\Programer\APP_Games
 | 4 | 首頁、公告詳情、個人中心畫面串接 | Codex | ⬜ | `@/core` 唯讀函式與 hooks 已可用 |
 | 5 | 收藏與截止倒數 | Claude + Codex | 🟡 | 核心完成：收藏、申請進度與備註（updateTracking）、每分鐘更新的倒數 hook（useCountdown／useNow）；待畫面 |
 | 6 | 自帶 AI：需求分析 → 篩選條件 | Claude + Codex | 🟡 | 核心完成並以真實 Gemini 測試；待 AI 設定畫面（API_CONTRACT §5.6） |
-| 7 | 靜態 JSON 發布與 App 下載更新 | Claude + 使用者 | 🟡 | 程式、GitHub Actions workflow、設定說明（`docs/PUBLISH_GITHUB_PAGES.md`）完成並以模擬測試；**尚未實際發布**：等使用者建立 repo、放 `GEMINI_API_KEY` secret、開 Pages，再填 `app.json` 的 `extra.feedBaseUrl` 並重新打包 |
+| 7 | 靜態 JSON 發布與 App 下載更新 | Claude + 使用者 | ✅ | 12/17 夜發布成功：repo `lincham1022-art/yezhi`，Pages `https://lincham1022-art.github.io/yezhi/`；Actions 手動執行 1 分 20 秒成功。**App 內下載要重新打包 APK 才生效**（`app.json` 已填 `extra.feedBaseUrl`），尚未實機驗證下載 |
 | 8 | 本機通知 | Claude | 🟡 | 截止提醒與單位新公告通知核心完成，以模擬通知測試；新公告通知要等 #7 實際發布後才會有真實資料觸發；**尚未在實機驗證**（需 Codex 做設定畫面或用測試通知） |
 | 8b | 追蹤單位與動態牆 | Claude + Codex | 🟡 | 核心完成（8 個單位、155 則貼文、API_CONTRACT §5.8.1）；待 Codex 畫面 |
 | 9 | EAS Build 打包 APK | Claude + 使用者 | ✅ | 12/17 夜完成：第一次因 lockfile 不同步失敗，修好後成功（建置 7d5500f8，約 24 分鐘），使用者已在手機安裝。指令與網址見 §3 12/17 夜 |
@@ -124,7 +124,8 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
   - 下載後比對新公告（以 `content_hash` 判斷新增與變動），追蹤單位且開了通知的新貼文發本機通知；沒追蹤或沒開通知的單位不發。
   - 模擬測試 13 項全過（失敗沿用內建、格式錯誤忽略、成功套用、通知內容、重複下載不重複通知、舊資料不覆蓋、未設定網址不連網、請求網址不含個人資料）。
   - GitHub Actions：每 6 小時擷取（pool 1 + 4 個系所，內建 3 秒間隔）→ 只解析新的機會類公告（Gemini key 讀 repo secret，沒設定就略過解析）→ build_feed／build_units → 資料變動 commit 回 repo → 部署 `feed/` 到 Pages。YAML 已用 js-yaml 解析檢查，**尚未在 GitHub 上實際執行**。
-  - **尚未實際發布**：使用者要建 repo、放 secret、開 Pages（步驟見 `docs/PUBLISH_GITHUB_PAGES.md`）。完成前 App 只用內建資料；完成後要把 Pages 網址填進 `app.json` 並重新打包。
+  - **已發布（12/17 23:51）**：使用者建 repo 並放 secret、開 Pages 後手動執行 workflow 成功。線上 `announcements.json` 32 則（0 則模擬）、`units.json` 8 個單位 156 則貼文；用 App 的驗證程式（`isAnnouncementFeed`／`isUnitsFeed`）檢查通過，與內建資料比對無新增或變動（本次沒有新公告）。workflow 自動 commit 資料回 repo（fe6440f）。`app.json` 的 `extra.feedBaseUrl` 已填 Pages 網址。
+  - ~~尚未實際發布~~（以下為發布前的說明）：使用者要建 repo、放 secret、開 Pages（步驟見 `docs/PUBLISH_GITHUB_PAGES.md`）。完成前 App 只用內建資料；完成後要把 Pages 網址填進 `app.json` 並重新打包。
   - 風險（如實）：自動解析的新公告沒有人工逐則核對；`scrape_dyu.py` 的關鍵字漏掉的機會不會進來；GitHub 排程可能延遲。
 - **EAS 打包成功**：
   - 指令（在 `mobile/`）：`npx eas-cli build -p android --profile preview --no-wait`；查詢：`npx eas-cli build:list --platform android --limit 1`。
