@@ -1,6 +1,6 @@
-# AI 解析人工檢查表（2026-12-16T21:22:49+08:00）
+# AI 解析人工檢查表（2026-12-17T22:27:27+08:00）
 
-收錄 29 則；判定為非機會而排除 2 則。
+收錄 32 則；判定為非機會而排除 2 則。
 
 ## 《助學金》115學年度第1學期不利處境學生助學計畫「生活助學金」申請須知
 - ID：`dyu-bulletin-84699`｜類別：scholarship｜信心：high｜模型：gemini-3.5-flash-lite
@@ -132,6 +132,25 @@
 <details><summary>資格原文</summary>
 
 為鼓勵及便利原住民學生應考
+
+</details>
+
+## College of Management Practical Business Case Competition｜管理學院實務個案競賽｜報名開跑！
+- ID：`dyu-bulletin-900139`｜類別：competition｜信心：high｜模型：gemini-3.5-flash-lite
+- 原始公告：https://bulletin.dyu.edu.tw/index.php?msg_ID=900139&pool_ID=5110&isHidden=1&goBack=1（擷取 2026-12-17T22:25:37+08:00）
+- 摘要：管理學院舉辦 115 學年度第 1 學期實務個案競賽，限管理學院在學學生組隊參加（每隊 3-5 人），挑戰企業實務個案分析。最高可獲得獎金新臺幣 3,000 元。報名截止時間為 2026 年 11 月 16 日。
+- 截止：2026-11-16T23:59:00+08:00（原文：115 年 11 月 16 日（星期一））
+- 金額：{'amount_twd': 3000, 'text': '第一名 3,000 元、第二名 2,000 元、第三名 1,000 元'}
+- 資格：系 None／院 ['管理學院']／年級 None／學制 None／成績 None／經濟 None／身分 None
+- 其他條件：['每隊 3 至 5 人，每人限參加 1 隊，不得跨隊參賽']
+- 面試 False｜線上 True｜組隊 {'min': 3, 'max': 5}
+- 標籤：['個案競賽', '管理', '商業分析', '團隊合作', 'AI應用']｜目標：['graduate_school', 'earn_money']
+- 解析問題：['原文未寫截止時刻']
+- 人工檢查：⬜ 正確　⬜ 有誤（請寫明）
+
+<details><summary>資格原文</summary>
+
+管理學院在學學生。每隊 3 至 5 人 每人限參加 1 隊 不得跨隊參賽。
 
 </details>
 
@@ -436,6 +455,44 @@
 <details><summary>資格原文</summary>
 
 具中華民國國籍，在本校有正式學籍且在學之學士班及碩、博士班學生(不含延畢生、碩士在職專班、碩士班在職組及公費生)，並符合經濟或文化不利學生身分
+
+</details>
+
+## Announcement: 115-1 Scholarship Application for International Students and Overseas Chinese Students & Service Hour Recognition Guidelines 公告：115-1學期境外學生（含港澳及僑生）獎助學金申請暨服務時數認定準則
+- ID：`dyu-bulletin-84186`｜類別：scholarship｜信心：high｜模型：gemini-3.5-flash-lite
+- 原始公告：https://bulletin.dyu.edu.tw/index.php?msg_ID=84186&pool_ID=5110&isHidden=1&goBack=1（擷取 2026-12-17T22:25:57+08:00）
+- 摘要：115-1學期境外學生（含港澳及僑生）獎助學金開放申請。凡符合資格的境外學生可透過線上表單申請並繳交紙本文件，獲得獎學金者需完成相應的服務時數。申請期限至2026年9月18日23:59止。
+- 截止：2026-09-18T23:59:00+08:00（原文：2026/9/7 ~ 9/18 23:59）
+- 金額：{'amount_twd': None, 'text': '獎助學金（金額未明列）'}
+- 資格：系 None／院 None／年級 None／學制 None／成績 None／經濟 None／身分 ['international', 'overseas_chinese']
+- 其他條件：['適用於境外學生、港澳及僑生', '114-1學期(含)入學之學生，必須先完成 10 小時服務時數，始得申請獎學金', '若獎學金申請通過，必須額外再完成 10 小時服務時數', '非華語系統國家之學士班學生(僑生不須提供)，如入學第五學期時須提供中文檢定證明TOCFL A2', '需檢附有關證明文件，並於期限內上傳及繳交紙本資料']
+- 面試 False｜線上 True｜組隊 None
+- 標籤：['獎助學金', '境外生', '僑生', '助學金']｜目標：['earn_money']
+- 解析問題：無
+- 人工檢查：⬜ 正確　⬜ 有誤（請寫明）
+
+<details><summary>資格原文</summary>
+
+境外學生（含港澳及僑生）
+
+</details>
+
+## 115 年度大葉大學 My DYU Story－我的大葉時光  短影音競賽
+- ID：`dyu-bulletin-84199`｜類別：competition｜信心：high｜模型：gemini-3.5-flash-lite
+- 原始公告：https://bulletin.dyu.edu.tw/index.php?msg_ID=84199&pool_ID=5110&isHidden=1&goBack=1（擷取 2026-12-17T22:25:50+08:00）
+- 摘要：大葉大學舉辦 115 年度「My DYU Story－我的大葉時光」短影音競賽，限本校外國國籍在學學生參加，透過短影音記錄學習與生活點滴。第一名可獲獎金 5,000 元與獎狀，另設有參加獎。報名自即日起至 2026 年 11 月 5 日 17:00 截止。
+- 截止：2026-11-05T17:00:00+08:00（原文：115年11月05日(四)下午17:00截止收件）
+- 金額：{'amount_twd': 5000, 'text': '第一名獎金新台幣 5,000 元及獎狀；第二名 3,000 元；第三名 1,000 元；參加獎為綜合小禮包。'}
+- 資格：系 None／院 None／年級 None／學制 None／成績 None／經濟 None／身分 ['international']
+- 其他條件：['每人至多參賽2件，須為不同主題']
+- 面試 False｜線上 True｜組隊 None
+- 標籤：['短影音', '競賽', '國際學生', '校園生活', '獎金']｜目標：['earn_money']
+- 解析問題：['海報：PDF 無可擷取文字（可能是掃描圖片，交給 AI 讀取）']
+- 人工檢查：⬜ 正確　⬜ 有誤（請寫明）
+
+<details><summary>資格原文</summary>
+
+本校具外國國籍之在學學生
 
 </details>
 

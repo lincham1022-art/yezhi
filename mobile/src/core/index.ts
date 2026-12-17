@@ -8,7 +8,9 @@ import { getAnnouncements, resetAnnouncementCaches } from './announcements';
 import { emptyProfile, replaceProfile, resetProfileCache, getProfile } from './profile';
 import { API_KEY_STORE_KEY } from './config';
 import { removeAllOwnKeys } from './storage';
+import { cancelAllReminders, initNotifications } from './notifications';
 import { resetTrackingCache } from './tracking';
+import { resetFollowCache } from './units';
 import { MOCK_PROFILE } from '../mock/demo.mock';
 
 export * from './types';
@@ -39,11 +41,25 @@ export {
   useProfile,
   useFeedInfo,
   useTracking,
+  useUnitStates,
+  useUnitFeed,
+  useNotificationSettings,
   useNow,
   useCountdown,
   type AsyncState,
 } from './hooks';
 export { getTracking, updateTracking } from './tracking';
+export { getUnits, getUnitStates, isFollowing, followUnit, unfollowUnit, getUnitFeed, markUnitPostsSeen, setUnitsFeed } from './units';
+export {
+  getNotificationSettings,
+  saveNotificationSettings,
+  setUnitNotify,
+  sendTestNotification,
+  checkUnitUpdates,
+  getScheduledReminders,
+  onNotificationTap,
+  type NotificationTarget,
+} from './notifications';
 export { getAiSettings, saveAiSettings, setApiKey, hasApiKey, deleteApiKey, previewAiPayload, analyzeNeeds, clearAiFilters } from './ai';
 export { DEFAULT_AI_MODEL, AI_PRIVACY_NOTICE } from './ai-gemini';
 export { subscribe } from './events';
@@ -52,6 +68,8 @@ export { subscribe } from './events';
 /** 由根 _layout.tsx 呼叫：預先載入本機資料 */
 export async function initCore(): Promise<void> {
   await Promise.all([getAnnouncements(), getProfile()]);
+  // 通知失敗（例如沒有權限）不應該影響 App 其他功能
+  await initNotifications().catch((e) => console.warn('[core] 通知初始化失敗', e));
 }
 
 /** 一鍵清除本機所有資料（個人資料、收藏、快取、API key） */
@@ -62,8 +80,9 @@ export async function clearAllData(): Promise<void> {
   } catch {
     // 沒有存過 key 時忽略
   }
-  // TODO（通知功能完成後）：取消所有已排程的本機通知
+  await cancelAllReminders();
   resetAnnouncementCaches();
+  resetFollowCache();
   resetProfileCache();
   resetTrackingCache();
   emitChange();

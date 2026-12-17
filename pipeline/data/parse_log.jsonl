@@ -54,3 +54,6 @@
 {"at": "2026-12-16T21:22:00+08:00", "id": "dyu-bulletin-84662", "status": "recheck", "problems": ["原文找不到依據，已移除 identities：new_resident_child、single_parent_family"]}
 {"at": "2026-12-16T21:22:00+08:00", "id": "dyu-bulletin-84741", "status": "recheck", "problems": ["原文找不到依據，已移除 identities：new_resident_child、single_parent_family"]}
 {"at": "2026-12-16T21:22:00+08:00", "id": "dyu-bulletin-84903", "status": "recheck", "problems": ["原文找不到依據，已移除 identities：international"]}
+{"at": "2026-12-17T22:26:22+08:00", "id": "dyu-bulletin-84186", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-17T22:26:55+08:00", "id": "dyu-bulletin-84199", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-17T22:27:22+08:00", "id": "dyu-bulletin-900139", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": []}

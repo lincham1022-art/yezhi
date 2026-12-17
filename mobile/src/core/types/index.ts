@@ -394,3 +394,70 @@ export interface SearchFilters {
   /** 隱藏模擬資料 */
   hide_mock?: boolean;
 }
+
+// ─────────────────────────────────────────────
+// 6. 追蹤單位與動態牆（追蹤清單與通知設定只存本機，屬隱私資料，不上傳）
+// ─────────────────────────────────────────────
+
+export type UnitKind = 'office' | 'department';
+
+/** 可追蹤的單位（處室或系所）。id 固定不變，使用者的追蹤設定以 id 儲存。 */
+export interface FollowableUnit {
+  id: string;
+  /** 全名，例如「學生事務處」 */
+  name: string;
+  /** 簡稱，例如「學務處」 */
+  short_name: string;
+  kind: UnitKind;
+}
+
+/** 單位發布的一則公告（一般公告只有標題、日期、連結，不做 AI 解析） */
+export interface UnitPost {
+  /** 與公告 ID 相同格式，例如 "dyu-bulletin-84662" */
+  id: string;
+  unit_id: string;
+  title: string;
+  /** YYYY-MM-DD */
+  published_at: string;
+  /** 原始公告連結 */
+  url: string;
+  /** 不為 null = 這是經過 AI 解析的機會類公告，可用 getRecommendation(announcement_id) 取得詳情 */
+  announcement_id: string | null;
+}
+
+/** 單位清單與目前追蹤狀態 */
+export interface UnitState {
+  unit: FollowableUnit;
+  followed: boolean;
+  /** 這個單位有新公告時是否通知（只有已追蹤才有意義） */
+  notify: boolean;
+  /** 資料範圍內的公告數 */
+  post_count: number;
+  /** 最新公告日期；沒有公告為 null */
+  latest_post_at: string | null;
+}
+
+/** 動態牆的一則（追蹤單位的公告，依時間由新到舊） */
+export interface UnitFeedItem {
+  post: UnitPost;
+  unit: FollowableUnit;
+  /** 追蹤後才出現、尚未看過的公告 */
+  is_new: boolean;
+  /** 機會類公告才有：符合狀態、推薦原因、倒數、收藏狀態；一般公告為 null */
+  recommendation: Recommendation | null;
+}
+
+export interface UnitFeedOptions {
+  /** 只看某個單位；省略 = 所有追蹤中的單位 */
+  unit_id?: string;
+  /** 只顯示機會類公告 */
+  opportunities_only?: boolean;
+  limit?: number;
+}
+
+export interface UnitsFeed {
+  schema_version: '1.0';
+  generated_at: string;
+  units: (FollowableUnit & { source: { pool_ID: number; org_ID: string | null } })[];
+  posts: UnitPost[];
+}

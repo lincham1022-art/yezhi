@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T21:22:49+08:00",
+  "generated_at": "2026-12-17T22:27:27+08:00",
   "is_mock": false,
   "note": "真實公告：擷取自大葉大學公開公告頁面與使用者提供的公告檔案，由 AI（Gemini）解析成結構化資料。AI 解析可能有誤，請以原始公告為準。",
   "announcements": [
@@ -642,6 +642,102 @@
       },
       "raw_text": "◇◆訊息轉知◇◆ 115年度第2次原住民族語言能力認證測驗補助交通、住宿及工作費實施計畫\n\n財團法人原住民族語言研究發展基金會-來函\r\n115年度第2次原住民族語言能力認證測驗補助交通、住宿及工作費實施計畫\r\n一、原住民族委員會與本基金會訂於115年12月5日（星期六）辦理「原住民族語言能力認證測驗」，為鼓勵及便利原住民學生應考，特訂定旨揭補助計畫。\r\n二、請惠予轉知所屬學校，並請學校依旨揭計畫所定補助對象、申請期限及相關規定提出申請。",
       "content_hash": "71dd58bea74c5f8a",
+      "revision": 1,
+      "changes": []
+    },
+    {
+      "id": "dyu-bulletin-900139",
+      "is_mock": false,
+      "title": "College of Management Practical Business Case Competition｜管理學院實務個案競賽｜報名開跑！",
+      "category": "competition",
+      "summary": "管理學院舉辦 115 學年度第 1 學期實務個案競賽，限管理學院在學學生組隊參加（每隊 3-5 人），挑戰企業實務個案分析。最高可獲得獎金新臺幣 3,000 元。報名截止時間為 2026 年 11 月 16 日。",
+      "highlights": [
+        "限管理學院在學學生參加，每隊 3 至 5 人",
+        "競賽日期為 2026 年 12 月 2 日",
+        "第一名可獲獎金新臺幣 3,000 元",
+        "線上報名截止日為 2026 年 11 月 16 日"
+      ],
+      "tags": [
+        "個案競賽",
+        "管理",
+        "商業分析",
+        "團隊合作",
+        "AI應用"
+      ],
+      "deadline_at": "2026-11-16T23:59:00+08:00",
+      "deadline_text": "115 年 11 月 16 日（星期一）",
+      "starts_at": "2026-12-02T09:00:00+08:00",
+      "benefit": {
+        "amount_twd": 3000,
+        "text": "第一名 3,000 元、第二名 2,000 元、第三名 1,000 元"
+      },
+      "eligibility": {
+        "departments": null,
+        "colleges": [
+          "管理學院"
+        ],
+        "grades": null,
+        "degrees": null,
+        "min_avg_score": null,
+        "economic_status": null,
+        "identities": null,
+        "economic_or_identity": false,
+        "other_conditions": [
+          "每隊 3 至 5 人，每人限參加 1 隊，不得跨隊參賽"
+        ],
+        "source_text": "管理學院在學學生。每隊 3 至 5 人 每人限參加 1 隊 不得跨隊參賽。"
+      },
+      "requirements": {
+        "interview": false,
+        "online": true,
+        "team_size": {
+          "min": 3,
+          "max": 5
+        },
+        "documents": []
+      },
+      "goal_tags": [
+        "graduate_school",
+        "earn_money"
+      ],
+      "attachments": [
+        {
+          "type": "image",
+          "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=900139&pool_ID=5110&isHidden=1&img=file/A0245/163807.jpg",
+          "name": "查看原圖",
+          "parsed": true
+        },
+        {
+          "type": "pdf",
+          "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDI0NS8xNjM0MjYucGRm",
+          "name": "競賽辦法(Competition Rules)",
+          "parsed": true
+        },
+        {
+          "type": "image",
+          "url": "https://bulletin.dyu.edu.tw/file/A0245/163807.jpg",
+          "name": "內文圖片",
+          "parsed": true
+        }
+      ],
+      "source": {
+        "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900139&pool_ID=5110&isHidden=1&goBack=1",
+        "site": "大葉大學企業管理學系 最新消息",
+        "publisher": "企業管理學系",
+        "published_at": "2026-11-11",
+        "fetched_at": "2026-12-17T22:25:37+08:00"
+      },
+      "contact": "聯絡人：鄭玉慈\neMail：\nba5110@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 3011",
+      "ai": {
+        "model": "gemini-3.5-flash-lite",
+        "parsed_at": "2026-12-17T22:27:22+08:00",
+        "confidence": "high",
+        "issues": [
+          "原文未寫截止時刻"
+        ]
+      },
+      "raw_text": "College of Management Practical Business Case Competition｜管理學院實務個案競賽｜報名開跑！\n\n查看原圖\nCollege of Management Practical Business Case Competition｜管理學院實務個案競賽｜報名開跑！\r\n想展現你的分析力、創意與團隊合作能力嗎？歡迎管理學院同學組隊參賽，挑戰企業實務問題，展現你的實力！\r\nReady to showcase your analytical thinking, creativity, and teamwork? Join the competition and put your business knowledge into practice!\r\n1.競賽日期 Date｜ 2026/12/2（三）Wed. 09:00–15:30\r\n2.競賽地點 Venue｜ 管理學院 / College of Management B308\r\n3.參賽組隊 Team Size｜ 每隊 3–5 人 / 3–5 members per team\r\n4.報名截止 Registration Deadline｜ 2026/11/16（一）Mon.\r\n5.競賽獎金 Awards｜\r\n　第一名 1st Prize：NT$3,000／隊 per team\r\n　第二名 2nd Prize：NT$2,000／隊 per team\r\n　第三名 3rd Prize：NT$1,000／隊 per team\r\n立即組隊報名！Form your team and register now!\r\n競賽辦法及報名資訊請開啟下方連結。Please click on the link below for competition rules and registration details.\n\n【附件：競賽辦法(Competition Rules)】\n大葉大學 115 學年度第 1 學期管理學院 \n實務個案競賽 \n一、 競賽目的： 透過企業實務個案分析： 培養學生理論與實務整合：、 問題分析：、\n決策判斷、團隊合作及簡報表達能力 並提升運用數位工具及生成式 AI 解\n決實務問題之能力。 \n二、 參賽對象 \n(一)管理學院在學學生。 \n(二)每隊 3 至 5 人 每人限參加 1 隊 不得跨隊參賽。 \n(三)各隊應於報名時確認隊員名單： 報名截止後如需更換隊員： 須經主辦單\n位同意。 \n三、 競賽日期 115 年 12 月 2 日(星期三)09:00–15:30 \n四、 報名方式  \n(一)採線上報名 報名連結 https://forms.gle/Xfx29kxYVuNBxRdK6 \n(二)報名期間 即日起至 115 年 11 月 16 日（星期一） \n(三)每隊由 1 名隊員代表完成報名 並填寫完整隊員資料。 \n(四)若報名隊伍超過 10 隊 主辦單位得另行辦理初賽 相關方式及時間另\n行公告。 \n五、 競賽地點 管理學院 B308 教室 \n六、 競賽方式 \n(一)競賽當日現場公布實務個案。 \n(二)各隊進行 90 分鐘之個案閱讀、分析、討論及簡報製作。 \n(三)簡報順序於競賽當日抽籤決定。 \n(四)每隊簡報 15 分鐘 評審問答 5 分鐘 共計 20 分鐘。 \n(五)各隊須於規定時間內完成簡報及問答 逾時由評審依情形處理。 \n(六)個案分析時間結束後 各隊須於 10 分鐘內完成簡報檔案提交。 \n(七)各評審依評分項目進行評分： 取各評審評分之平均分數為各隊最終成績： \n並依總成績決定名次。 \n七、 競賽規範 \n(一)資料及數位工具使用 \n1.競賽期間得使用主辦單位提供之個案及相關資料。 \n2.開放使用網路：、 公開參考資料及數位工具進行資料蒐集：、 分析及簡報製作：。  \n3.競賽過程中不得與其他參賽隊伍交換或共享個案分析：、 解題方向或簡報資\n料。 \n(二)生成式 AI 使用規範 \n1. 本競賽開放使用生成式 AI 工具： 作為資料整理：、 觀點發想：、 問題分析及文\n字修正等輔助工具。 \n2. 簡報內容：、 圖片及圖表均須由參賽隊伍自行編輯製作： 不得使用生成式 AI\n工具直接生成。 \n3. 個案分析：、 策略選擇及最終決策應由參賽團隊自行完成： 並對最終內容負\n責。 \n4. 簡報須使用 Microsoft PowerPoint 製作 不得使用 Canva 或其他簡報製作\n平台。 \n5. 不得將競賽個案之文字：、 圖片：、 影像或其他競賽資料： 以拍照：、 截圖或其\n他方式上傳至生成式 AI 工具 使用生成式 AI 者 須於簡報最後一頁註明\n使用工具及主要用途 未使用者須註明「本隊未使用生成式 AI」。  \n八、 評分項目及比例 \n• 個案分析與問題掌握 30% \n• 解決方案與可行性 30% \n• 創意與創新 20% \n• 簡報表達與團隊合作 20% \n如遇同分： 依：「 個案分析與問題掌握」及：「 解決方案與可行性」之得分依\n序比較 若仍同分 由評審討論決定名次。 \n九、 競賽獎勵 \n• 第一名 獎金新臺幣 3000 元/隊。 \n• 第二名 獎金新臺幣 2000 元/隊。 \n• 第三名 獎金新臺幣 1000 元/隊。 \n• 獎金依學校相關規定辦理。 \n十、 競賽流程  \n0850-0900 報到及手機統一保管 \n0900-0910 開幕及競賽規則說明 \n0910-1040 個案閱讀、分析、討論及簡報製作 \n1040-1050 簡報檔案提交 \n1050-1210 上午場 各隊簡報及評審問答 \n1210-1300 午餐及休息 \n1300-1500 下午場 各隊簡報及評審問答 \n1500-1520 評審成績確認 \n1520-1530 頒獎及合影 \n十一、 注意事項 \n(一) 參賽隊伍應準時報到 逾時未報到者視同放棄參賽資格。 \n(二) 各隊須自行準備筆記型電腦 以供個案分析及簡報製作使用。 \n(三) 競賽期間不得攜帶手機進入競賽會場： 手機須於報到時交由主辦單位統\n一保管 並於競賽結束後領回。 \n(四) 參賽隊伍應遵守競賽規則及評審指示： 如有違反規定或影響競賽公平性\n之行為 主辦單位得取消其參賽資格或成績。 \n(五) 參賽隊伍應自行確認網路資料及生成式 AI 產出內容之正確性： 並對簡報\n內容負責。 \n(六) 主辦單位得進行活動攝影：、 錄影及成果紀錄： 相關影像得作為校務：、 競\n賽成果及宣傳使用。 \n(七) 本辦法未盡事宜： 由主辦單位另行公告： 如有疑義： 由主辦單位及評審\n共同議定之。 \n  \nDa-Yeh University College of Management \nFall Semester, Academic Year 2026 \nPractical Business Case Competition Rules \n1. Competition Objectives \nThrough the analysis of real-world business cases, the competition aims to develop \nstudents’ ability to integrate theory and practice, analyze problems, make decisions, \nwork in teams, and deliver presentations. It also aims to enhance students’ ability to \nuse digital tools and generative AI to address practical problems. \n2. Eligibility \n1. The competition is open to currently enrolled students of the College of \nManagement. \n2. Each team must consist of 3 to 5 students. Each student may join only one \nteam, and cross-team participation is not permitted. \n3. Teams must confirm their team member list when registering. Any \nchanges after the registration deadline require approval from the \norganizer. \n3. Competition Date \nWednesday, December 2, 2026, from 9:00 a.m. to 3:30 p.m. \n4. Registration \n1. Registration online: https://forms.gle/Xfx29kxYVuNBxRdK6 \n2. Registration deadline: Monday, November 16, 2026. \n3. One team member must register on behalf of the team and provide \ncomplete information for all team members. \n4. If more than 10 teams register, the organizer may hold a preliminary \nround. Details and the schedule will be announced separately. \n5. Venue \nRoom B308, College of Management. \n6. Competition Format \n1. The practical business case will be announced on site on the day of the \ncompetition. \n2. Each team will have 90 minutes to read, analyze, and discuss the case \nand prepare its presentation. \n3. The presentation priority will be determined by drawing lots on the day of \nthe competition. \n4. Each team will have 15 minutes to present, followed by 5 minutes of \nquestions and answers with the judges, for a total of 20 minutes. \n5. Teams must complete their presentations and the Q&A within the allotted \ntime. The judges will determine how to handle any overrun. \n6. Teams must submit their presentation files within 10 minutes after the \ncase-analysis period ends. \n7. Judges will score each team according to the stated criteria. A team’s final \nscore will be the average of the scores given by all judges, and rankings \nwill be determined by the final scores. \n7. Competition Rules \n(1) Use of Information and Digital Tools \n1. Teams may use the case and related materials provided by the organizer \nduring the competition. \n2. Teams may use the internet, publicly available reference materials, and \ndigital tools to collect information, conduct analysis, and prepare their \npresentations. \n3. Teams must not exchange or share case analyses, proposed solutions, or \npresentation materials with other competing teams during the competition. \n(2) Use of Generative AI \n1. Generative AI tools may be used to assist with organizing information, \nbrainstorming ideas, analyzing problems, and revising text. \n2. Presentation text, images, and charts must be prepared and edited by the \nteam and must not be directly generated by generative AI tools. \n3. The team must independently conduct the case analysis, select its \nstrategies, and make its final decisions, and is responsible for the final \ncontent. \n4. Presentations must be created using Microsoft PowerPoint. Canva and \nother presentation platforms are not permitted. \n5. Teams must not upload the case text, images, videos, or any other \ncompetition materials to generative AI tools by taking photos, screenshots, \nor by any other means. Teams that use generative AI must identify the \ntools used and their primary purposes on the final slide. Teams that do not \nuse generative AI must state: “Our team did not use generative AI.” \n8. Judging Criteria \n• Case Analysis and Identification of Key Issues: 30% \n• Solutions and Feasibility: 30% \n• Creativity and Innovation: 20% \n• Presentation Skills and Teamwork: 20% \nIn the event of a tie, the scores for “Case Analysis and Identification of Key Issues” \nand “Solutions and Feasibility” will be compared in that order. If the tie remains, the \njudges will discuss and determine the ranking. \n9. Awards \n• The First Place Winner: NT$3,000 per team \n• The Second Place Winner: NT$2,000 per team \n• The Third Place Winner: NT$1,000 per team \nAward payments will be processed in accordance with the university’s relevant \nregulations. \n10. Competition Schedule \nTime Activity \n8:50–9:00 a.m. Registration and collection of mobile phones for \nsafekeeping \n9:00–9:10 a.m. Opening and explanation of competition rules \n9:10–10:40 a.m. Business case reading, analysis, discussion, and \npresentation preparation \n10:40–10:50 a.m. Submission of presentation files \n10:50 a.m.–12:10 p.m. Morning session: team presentations and Q&A \n12:10–1:00 p.m. Lunch and break \n1:00–3:00 p.m. Afternoon session: team presentations and Q&A \n3:00–3:20 p.m. Confirmation of judges’ scores \n3:20–3:30 p.m. Awards and group photo \n11. Important Notes \n1. Teams must check in on time. Any team that fails to check in on time will \nbe considered to have forfeited its right to participate. \n2. Each team must bring its own laptop for case analysis and presentation \npreparation. \n3. Mobile phones are not allowed in the competition venue during the \ncompetition. Phones must be handed to the organizer for safekeeping at \ncheck-in and will be returned after the competition. \n4. Teams must follow the competition rules and the judges’ instructions. The \norganizer may disqualify a team or invalidate its score for violations or \nconduct that compromises fair competition. \n5. Teams are responsible for verifying the accuracy of information obtained \nonline and content generated by generative AI, and for the content of their \npresentations. \n6. The organizer may take photographs and videos and document the event. \nThese related images may be used for university administration, \ncompetition records, and promotion purpose. \n7. Matters not covered by these rules will be announced separately by the \norganizer. Any questions or disputes will be resolved jointly by the organizer \nand the judges.",
+      "content_hash": "f288b1e54dc69bae",
       "revision": 1,
       "changes": []
     },
@@ -2103,6 +2199,200 @@
       },
       "raw_text": "《高教深耕計畫》115年度經文不利學生證照報名費補助及證照獎勵金申請(至12/15止)\n\n1.有關 115 年度經濟或文化不利學生證照報名費補助申請，申請資格及相關規定詳如附件說明，請參閱。\r\n2.另考取單張證照報名費超過新臺幣6萬元之證照者，請務必於證照考試前提出申請（申請表如附件），並經核准後，始得申請補助費用。\r\n3.凡符合經濟或文化不利學生身分，於115年1月以後取得之證照（以證照發照日為準），其證照獎勵金請依「完善就學計畫實施辦法」辦理申請，獎勵金額為：甲級 3,000 元、乙級 2,000 元。\n\n【附件：大葉大學完善就學計畫實施辦法】\n大葉大學完善就學計畫實施辦法 \n       107年11月01日第119次行政會議通過 \n111年07月07日第148次行政會議修正通過施行 \n第一條    為落實教育部提升高教之公共性，完善就學協助機制，以照顧本校經濟\n不利學生，使其安心向學，訂定本辦法。 \n第二條    本辦法所稱經濟不利學生，指具中華民國國籍，在本校有正式學籍且在\n學之學士班及碩、博士班學生(不含延畢生、碩士在職專班、碩士班在職組\n及公費生)，並符合下列各款情形之一者： \n一、低收入戶學生：符合社會救助法之低收入戶標準，具有直轄市、縣\n(市)政府社會局(處)或鄉(鎮、市、區)公所核發低收入戶證明文件\n者(低收入戶證明應載明學生姓名)。 \n二、中低收入戶學生︰符合社會救助法之中低收入戶標準，具有直轄\n市、縣(市)政府社會局(處)或鄉(鎮、市、區)公所核發中低收入戶\n證明文件者(中低收入戶證明應載明學生姓名)。 \n三、身心障礙學生及身心障礙人士子女：指領有身心障礙證明之學生或\n其父母或法定監護人領有身心障礙證明。 \n四、特殊境遇家庭子女或孫子女︰符合特殊境遇家庭扶助條例之特殊境\n遇家庭標準，具有直轄市、縣(市)政府社會局(處)或鄉(鎮、市、\n區)公所核發特殊境遇家庭子女或孫子女證明文件者(特殊境遇家庭\n子女或孫子女證明應載明學生姓名)。 \n五、原住民學生︰符合原住民身分法之原住民身分，且於戶口名簿或其\n他戶籍資料證明文件載明原住民身分者。 \n六、符合申請教育部大專校院弱勢學生助學計畫條件之學生。 \n七、懷孕學生或扶養未滿3歲子女之學生。 \n八、家庭突遭變故經學校審核通過者。 \n第三條    本辦法之經費來源如下： \n一、教育部高等教育深耕計畫，提升高教公共性之補助款。 \n二、本校募款。 \n第四條    本辦法之學生助學金項目規定如下： \n一、學習助學金：為落實學生學習預警制度，輔導學習成效不佳之學\n生，提升學習成效，由各課程老師評估學習成效不佳之學生需求，\n進行課業輔導。 \n二、勵學助學金：參與專題研究、自學課程學習討論、讀書會及職涯發\n展中心之相關活動。 \n三、師徒學習助學金：透過師徒學習輔導方式，所進行之專業學習輔\n導。 \n四、成績優異獎學金：正式課程學習後參與前述三項助學金之一，符合\n本校學業成績傑出暨優良學生獎勵辦法。 \n五、成績進步獎勵金：正式課程學習後參與前述三項助學金之一，符合\n當學期成績為系排名前百分之四十，排名前者優先錄取，或學期成\n績達進步五分以上者，進步幅度大者優先錄取。 \n六、證照考照報名費：經校內證照輔導班或正式課程輔導並報考專業證\n照之報名費。 \n七、證照獎勵金：經校內證照輔導班或正式課程輔導並考取專業證照之\n獎勵金。 \n第五條    本辦法助學金發放標準如下： \n一、學習助學金：在學期間，參與補救教學課程，每月接受輔導三十小\n時，每月補助新臺幣(以下同)五千六百元。 \n二、勵學助學金：在學期間，每月接受專題研究、自學課程學習、職涯\n輔導或自我學習時數三十小時，每月補助五千六百元。 \n三、師徒學習助學金：在學期間，參與師徒學習輔導，每月補助一千四\n百元。 \n四、成績優異獎學金：依據大葉大學學業成績傑出暨優良學生獎勵辦法\n辦理。 \n五、成績進步獎勵金：審查通過之學生，每學年發放二次，於上學期\n三、四月及下學期九、十月提出申請，每次發放三千五百元。 \n六、證照考照報名費：依報名費收據金額全額補助。 \n七、證照獎勵金：檢具相關證明文件，得申請下列獎勵金： \n(一)政府機構舉辦之專門職業及技術人員高等考試或專業技術人員\n技師類證照考試或各類等同高等考試或專業技術人員技師類證\n照考試，取得合格證照者，每件獎勵金五千元。本獎勵金可於\n畢業後一年內申請。 \n(二)政府機構舉辦之專門職業及技術人員普通考試、甲級技術士技\n能檢定或其他同等級證照之檢定，取得合格證照者，每件獎勵\n金三千元。 \n勞動部勞動力發展署技術士技能檢定乙級技術士證或其他同等\n級證照之檢定，取得合格證照者，每件獎勵金二千元。 \n第六條    依本辦法申請獎助學金之申請時間及應檢附文件，應依本校各業管單位\n公告之作業規定辦理。 \n本校各業管單位辦理本辦法之獎助學金，應訂定作業規定，報學務處核\n備。 \n第七條    本校辦理本辦法之各類獎助學金補助，得依本校各該年度預算經費適當\n調整。 \n第八條    申請本辦法之獎助學金，如發現有偽造或變造文書證明等情事，應追回\n已發給之獎助學金，並依本校學生獎懲辦法規定辦理。 \n第九條    本辦法經行政會議通過後施行，修正時亦同。\n\n【附件：115年經濟或文化不利學生證照考照報名費補助申請說明】\n大葉大學 \n115 年經濟或文化不利學生證照考照報名費補助申請說明 \n \n一、目的：配合教育部高等教育深耕計畫，為培養經濟或文化不利學生加強 \n專業能力，鼓勵學生於在校期間積極考取證照，增加就業競爭力之證照\n獎勵措施。 \n二、申請資格：符合本計畫之經濟或文化不利學生定義。 \n    114 學年度有辦理以下身分減免且通過者，才得已符合資格【不含延畢生】。 \n    並符合下列任一資格者： \n(一)具學雜費減免資格者(A.低收入戶 B.中低收入戶 C.身心障礙學生及身心障\n礙人士子女 D.特殊境遇家庭子女孫子女學生) \n(二)原住民學生雜費減免資格 \n(三)獲教育部大專校院不利處境學生助學金補助之學生 \n三、申請方式：請繳交申請表、考照心得(如附件一、二)及報名費收據至職涯中心。 \n    (一)須為 115 年報考之正式收據(報考單位開立之收據正本) \n    (二)收據品名須開立證照報名費。 \n    【1-7 月之收據請於 7 月底前提出申請；8-12 月之收據請於 12/15 前提出申\n請，逾期不受理申請。】 \n四、補助金額： \n (一)全額補助報名費，依報名費收據為依據辦理。【同一張證照僅補助一次報\n名費】 \n    (二)報名費 6 萬元以上之證照，須於考前提出申請，審核通過才可補助證照考  \n        試報名費。 \n五、申請時間：即日起至 115 年 12 月 15 日止，逾期不受理申請。 \n \n \n \n115年度經濟或文化不利學生專業證照考試報名費申請表 \n姓 名  學 號  \n系 級  申請日期  \n銀行 \n帳號 \n□已提供給學校建檔 \n□未提供(請自備存摺影本) \n連絡手機  \n戶籍地址  \n弱勢資格 \n□ 低收入戶 \n□ 中低收入戶 \n□ 原住民學生 \n□ 身心障礙學生及身心障礙人士子女 \n□ 特殊境遇家庭子女或孫子女 \n□ 符合教育部大專校院不利處境學生助學金補助之學生 \n \n證照名稱  補助費用  \n收據(發票)正本黏貼處 \n證照考試報名費正本黏貼處(請浮貼) \n \n備註：申請人請檢具證照考試報名費正本，向職涯發展暨校友中心(A107)提出申請。 \n---------------------------------------------------------------- \n承辦人員：                                  \n \n附件一 \n115 年度大葉大學完善就學協助機制-專業證照考照心得 \n姓名： 系所： 學號： \n證照名稱： \n考試日期：2026/     /      證照辦理單位： \n心得（300 字以上，如何得知證照考試資訊？如何準備考試？所考證照對未來就業可能之助\n益？） \n \n電子檔名請命名為：姓名+學號+證照+心得，並寄到 chichen@mail.dyu.edu.tw，紙本隨申請表附上 \n範例：王大葉 F0670112 ○○○○○○證照心得 \n您所提供的資料將會使用於高教深耕計畫 \n \n附件二",
       "content_hash": "8436a22df2b26892",
+      "revision": 1,
+      "changes": []
+    },
+    {
+      "id": "dyu-bulletin-84186",
+      "is_mock": false,
+      "title": "Announcement: 115-1 Scholarship Application for International Students and Overseas Chinese Students & Service Hour Recognition Guidelines 公告：115-1學期境外學生（含港澳及僑生）獎助學金申請暨服務時數認定準則",
+      "category": "scholarship",
+      "summary": "115-1學期境外學生（含港澳及僑生）獎助學金開放申請。凡符合資格的境外學生可透過線上表單申請並繳交紙本文件，獲得獎學金者需完成相應的服務時數。申請期限至2026年9月18日23:59止。",
+      "highlights": [
+        "適用對象為境外學生、港澳及僑生",
+        "線上申請並須繳交紙本文件",
+        "申請截止日為2026年9月18日",
+        "獲獎者須完成額外服務時數"
+      ],
+      "tags": [
+        "獎助學金",
+        "境外生",
+        "僑生",
+        "助學金"
+      ],
+      "deadline_at": "2026-09-18T23:59:00+08:00",
+      "deadline_text": "2026/9/7 ~ 9/18 23:59",
+      "starts_at": "2026-09-07T00:00:00+08:00",
+      "benefit": {
+        "amount_twd": null,
+        "text": "獎助學金（金額未明列）"
+      },
+      "eligibility": {
+        "departments": null,
+        "colleges": null,
+        "grades": null,
+        "degrees": null,
+        "min_avg_score": null,
+        "economic_status": null,
+        "identities": [
+          "international",
+          "overseas_chinese"
+        ],
+        "economic_or_identity": false,
+        "other_conditions": [
+          "適用於境外學生、港澳及僑生",
+          "114-1學期(含)入學之學生，必須先完成 10 小時服務時數，始得申請獎學金",
+          "若獎學金申請通過，必須額外再完成 10 小時服務時數",
+          "非華語系統國家之學士班學生(僑生不須提供)，如入學第五學期時須提供中文檢定證明TOCFL A2",
+          "需檢附有關證明文件，並於期限內上傳及繳交紙本資料"
+        ],
+        "source_text": "境外學生（含港澳及僑生）"
+      },
+      "requirements": {
+        "interview": false,
+        "online": true,
+        "team_size": null,
+        "documents": [
+          "線上申請表",
+          "Enrollment Statement",
+          "Transcript",
+          "服務學習證明"
+        ]
+      },
+      "goal_tags": [
+        "earn_money"
+      ],
+      "attachments": [
+        {
+          "type": "pdf",
+          "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMTE4MS8xNjEzMjMucGRm",
+          "name": "SOP Print out Trancsript Grade 2026",
+          "parsed": true
+        }
+      ],
+      "source": {
+        "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84186&pool_ID=5110&isHidden=1&goBack=1",
+        "site": "大葉大學企業管理學系 最新消息",
+        "publisher": "國際暨兩岸交流處",
+        "published_at": "2026-09-08",
+        "fetched_at": "2026-12-17T22:25:57+08:00"
+      },
+      "contact": "聯絡人：費其勒\neMail：\naqilas07@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1826",
+      "ai": {
+        "model": "gemini-3.5-flash-lite",
+        "parsed_at": "2026-12-17T22:26:22+08:00",
+        "confidence": "high",
+        "issues": []
+      },
+      "raw_text": "Announcement: 115-1 Scholarship Application for International Students and Overseas Chinese Students & Service Hour Recognition Guidelines 公告：115-1學期境外學生（含港澳及僑生）獎助學金申請暨服務時數認定準則\n\n115-1 境外生獎助學金申請開始\r\nThe Da-Yeh University Scholarship for the 115-1 Fall Semester is now open\r\n請有意申請的同學，請下方點選連結申請，謝謝。\r\nFor registered students who wish to apply for the DYU Scholarship, the application period remains the same as latest announcement. Please click the link below to complete your application. Thank you.\r\nApplication Link:  https://forms.gle/psE7g5Y3MqGT4Bhj8\r\n申請時間:\r\n2026/9/7 ~ 9/18 23:59\r\nApplication Period:\r\nSeptember 7, 2026 – September 18, 2026, 23:59\r\n------------------------------------------------------------------------\r\n*重要通知：服務時數規定 Important Notice: Service Hour Policy (* New Update)\r\n1.114-1 學期(含)入學之學生，必須先完成 10 小時服務時數，始得申請獎學金。（此為入學之必要要求)\r\nStudents Enrolled FROM Semester 114-1 Onwards (Including New Fall 2026 Students) Completion of 10 service hours is a mandatory prerequisite for scholarship applications.\r\n2. 獎學金申請者 (適用於全體學生) For Scholarship Applicants (All Students)\r\nA. 若獎學金申請通過： 必須「額外」再完成 10 小時 服務時數\r\nIf your scholarship is APPROVED: You must complete an ADDITIONAL 10 service hours.\r\nB. 若未申請或申請未通過： 則無需完成這額外的 10 小時。 \r\nIf you are NOT APPLYING or NOT APPROVED ：You do not need to complete these extra 10 hours.\r\n-----------------------------------------------------------------------\r\n** 注意 Important Notice: Please read carefully…!\r\n1.非華語系統國家之學士班學生(僑生不須提供)，如果入學第五學期時須提供中文檢定證明TOCFL A2。\r\nBachelor’s degree students from non-Chinese-speaking countries are required to submit a Chinese proficiency certificate at the TOCFL A2 level by their fifth semester of study. (Overseas Chinese students, as well as students from Hong Kong and Macau, are exempt from this requirement.)\r\n2.學士班學生申請獎助學金需檢附十小時服務學習證明，煩請先至國際暨兩岸交流處辦公室A205或線上google表單登記。\r\nScholarship applicants (Bachelor’s) must complete 10 hours of service learning in the Office of International Affairs. Please register in advance at OIA (Room A205) or through the Google Form link online. Thank you\r\nService Hour Application Link: https://forms.gle/k859oBGAQ3dVpQ7N6\r\n3.114-1學期起申請獎助學金者須檢附有關證明文件。並於申請結束期限內上傳，且繳交紙本資料，始可完成申請，未繳交者相關文件視同未申請。\r\nStarting from semester 114-1 (2025), scholarship applicants must upload the required documents online and submit the paper hard copies (Enrollment Statement and Transcript) before the application deadline. Only after both steps are completed will the application be considered valid. Failure to submit the required paper documents will result in the application being considered incomplete.\n\n【附件：SOP Print out Trancsript Grade 2026】\nSop Print out Transcript Grade \n1. Step 1 \n1. Prepare your ARC \n2. Go to Document Vending \nMachine (Next to 7/11) \n \n \n3. Step 2 \n3.Click the Number 1 for the \nTranscript printing \n \n \n \n4. Step 3 \n4. Insert Your Arc Number and \nBirthday in Chinese year \n(example for the year 2000 is \n89) than continue Month/Date \n \n\n5. Step 4 \n5.Choose the first option \n \n \n \n \n6. Step 5 \n6. Set-up the Setting of your \nTranscript (114 for 2025), \nClick “ 上 學期” for the first \nsemester, continue to Click “系+\n班排名” for Department + Class \nRanking than click “確定” \n \nStep 6 \n \n \n \n \nNote: The last step Pay $20",
+      "content_hash": "ae76d95cc06465cf",
+      "revision": 1,
+      "changes": []
+    },
+    {
+      "id": "dyu-bulletin-84199",
+      "is_mock": false,
+      "title": "115 年度大葉大學 My DYU Story－我的大葉時光  短影音競賽",
+      "category": "competition",
+      "summary": "大葉大學舉辦 115 年度「My DYU Story－我的大葉時光」短影音競賽，限本校外國國籍在學學生參加，透過短影音記錄學習與生活點滴。第一名可獲獎金 5,000 元與獎狀，另設有參加獎。報名自即日起至 2026 年 11 月 5 日 17:00 截止。",
+      "highlights": [
+        "限本校外國國籍在學學生參加",
+        "最高獎金新台幣 5,000 元",
+        "每人至多參賽 2 件作品",
+        "報名至 2026 年 11 月 5 日截止"
+      ],
+      "tags": [
+        "短影音",
+        "競賽",
+        "國際學生",
+        "校園生活",
+        "獎金"
+      ],
+      "deadline_at": "2026-11-05T17:00:00+08:00",
+      "deadline_text": "115年11月05日(四)下午17:00截止收件",
+      "starts_at": null,
+      "benefit": {
+        "amount_twd": 5000,
+        "text": "第一名獎金新台幣 5,000 元及獎狀；第二名 3,000 元；第三名 1,000 元；參加獎為綜合小禮包。"
+      },
+      "eligibility": {
+        "departments": null,
+        "colleges": null,
+        "grades": null,
+        "degrees": null,
+        "min_avg_score": null,
+        "economic_status": null,
+        "identities": [
+          "international"
+        ],
+        "economic_or_identity": false,
+        "other_conditions": [
+          "每人至多參賽2件，須為不同主題"
+        ],
+        "source_text": "本校具外國國籍之在學學生"
+      },
+      "requirements": {
+        "interview": false,
+        "online": true,
+        "team_size": null,
+        "documents": [
+          "短影音作品電子檔",
+          "個資與著作權授權同意書"
+        ]
+      },
+      "goal_tags": [
+        "earn_money"
+      ],
+      "attachments": [
+        {
+          "type": "image",
+          "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=84199&pool_ID=5110&isHidden=1&img=file/F1239/161369.jpg",
+          "name": "查看原圖",
+          "parsed": true
+        },
+        {
+          "type": "doc",
+          "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMTIzOS8xNjEzNzAuZG9jeA%3D%3D",
+          "name": "115 年度大葉大學【My DYU Story】短影音競賽辦法 - 中英版本",
+          "parsed": false
+        },
+        {
+          "type": "pdf",
+          "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMTIzOS8xNjEzNzEucGRm",
+          "name": "海報",
+          "parsed": true
+        },
+        {
+          "type": "doc",
+          "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMTIzOS8xNjE0MTIuZG9j",
+          "name": "報名表",
+          "parsed": false
+        },
+        {
+          "type": "image",
+          "url": "https://bulletin.dyu.edu.tw/file/F1239/161369.jpg",
+          "name": "內文圖片",
+          "parsed": true
+        }
+      ],
+      "source": {
+        "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84199&pool_ID=5110&isHidden=1&goBack=1",
+        "site": "大葉大學企業管理學系 最新消息",
+        "publisher": "校務發展處",
+        "published_at": "2026-09-08",
+        "fetched_at": "2026-12-17T22:25:50+08:00"
+      },
+      "contact": "聯絡人：林琬玲\neMail：\nf1239@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1457",
+      "ai": {
+        "model": "gemini-3.5-flash-lite",
+        "parsed_at": "2026-12-17T22:26:55+08:00",
+        "confidence": "high",
+        "issues": [
+          "海報：PDF 無可擷取文字（可能是掃描圖片，交給 AI 讀取）"
+        ]
+      },
+      "raw_text": "115 年度大葉大學 My DYU Story－我的大葉時光  短影音競賽\n\n查看原圖\n一、活動主旨：為鼓勵國際學生分享在大葉大學的學習與生活點滴，透過短影音記錄課堂學習、校園生活、文化交流及在臺體驗，以學生視角說出屬於自己的大葉故事，展現多元文化交流與校園特色，留下精彩而難忘的「My DYU Story」。\r\n二、報名資格：本校具外國國籍之在學學生\r\n三、影片主題：\r\n1.我的大葉學習與生活\r\n—分享在大葉大學的課程學習、校園生活、特色環境、社團活動、師生互動、文化交流或在地生活體驗，呈現屬於自己的大葉日常與難忘回憶。\r\n2.我想推薦大葉給你\r\n—分享選擇大葉大學的原因、就讀後的真實感受與成長收穫，並以自身經驗向母國學弟妹介紹大葉，提供未來來臺、來大葉留學的實用建議。\r\n四、報名時間：即日起至 115 年 11 月 05 日 (四)下午 17:00 截止收件。\r\n五、報名方式： 採線上報名，請至google表單https://dyu.edu.tw/11502填寫報名資料，並上傳以下檔案：\r\n1.短影音作品電子檔請依照附件「115 年度_ My DYU Story短影音_投稿資料」格式編輯，繳交檔名請用「短影音_系級_學號_姓名」，範例： 短影音_資管4年級_F0223546_林小帥。 \r\n2.個資與著作權授權同意書（列印簽名後掃描或拍照成 PDF 檔上傳）。\r\n3.每人至多參賽2件，須為不同主題。\r\n六、競賽獎勵\r\n 第一名：1名，獎金新台幣5,000元、獎狀乙紙。 \r\n 第二名：1名，獎金新台幣3,000元、獎狀乙紙。 \r\n 第三名：3名，獎金新台幣1,000元、獎狀乙紙。\r\n 參加獎：綜合小禮包(人人有獎!!)\r\n※ 更多詳細內容及注意事項請詳閱「115 年度大葉大學【My DYU Story－我的大葉時光】 短影音競賽辦法」。\r\n※ 單一類別參加學生人數未達15人以上，主辦單位則取消競賽活動，請大家踴躍投稿！\r\n※ 如有任何疑問，請聯絡活動聯絡人。\r\n活動聯絡人：\r\n校務發展處 林琬玲小姐\r\n電話：04-8511888 分機1457\r\nE-mail：f1239@mail.dyu.edu.tw",
+      "content_hash": "48a78ed27abf9c0b",
       "revision": 1,
       "changes": []
     },

@@ -13,6 +13,7 @@ export const KEYS = {
   feedCheckedAt: 'feed_checked_at',
   settings: 'settings',
   tracking: 'tracking',
+  follows: 'follows',
   aiSettings: 'ai_settings',
   notificationSettings: 'notification_settings',
 } as const;

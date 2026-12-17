@@ -9,6 +9,7 @@ scrape_dyu.py   擷取大葉大學公開公告（請求間隔 3 秒）→ data/r
 inputs/manual/  使用者提供的海報、PDF（說明見該資料夾 README）
 parse_ai.py     Gemini 解析 → data/parsed/*.json；成功／失敗紀錄 → data/parse_log.jsonl
 build_feed.py   組合 → feed/announcements.json、mobile/src/core/data/bundled-feed.json、data/review.md（人工檢查表）
+build_units.py   追蹤單位與單位公告時間軸（只存標題／日期／連結）→ feed/units.json、mobile/src/core/data/bundled-units.json
 ```
 
 Prompt：`prompts/parse_announcement.md`（競賽繳件需要附上）。
@@ -37,6 +38,7 @@ Prompt：`prompts/parse_announcement.md`（競賽繳件需要附上）。
 .venv\Scripts\python scrape_dyu.py --since 2026-08-01 --limit 25
 .venv\Scripts\python parse_ai.py
 .venv\Scripts\python build_feed.py
+.venv\Scripts\python build_units.py --since 2026-08-01   # 追蹤單位貼文（每個 pool 1 次請求）
 ```
 
 - `parse_ai.py --dry-run`：只列出待解析項目，不呼叫 API。

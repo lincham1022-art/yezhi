@@ -284,8 +284,15 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 
 | 函式 | 參數 | 回傳 | 說明 | 狀態 |
 |---|---|---|---|---|
-| `getNotificationSettings()` | — | `Promise<NotificationSettings>` | 預設 `{ enabled:false, remind_days_before:[3,1], saved_only:true }` | ⬜ |
-| `saveNotificationSettings(s)` | `NotificationSettings` | `Promise<{ permissionGranted: boolean }>` | 啟用時會請求通知權限並重新排程 | ⬜ |
+| `getNotificationSettings()` | — | `Promise<NotificationSettings>` | 預設 `{ enabled:false, remind_days_before:[3,1], saved_only:true }`（`saved_only` 目前固定只提醒已收藏的，欄位保留） | ✅ |
+| `saveNotificationSettings(s)` | `NotificationSettings` | `Promise<{ permissionGranted: boolean }>` | 啟用時會請求系統通知權限；沒拿到權限就不會啟用（`permissionGranted=false`，UI 要提示去系統設定開啟）。成功後自動重新排程截止提醒 | ✅ |
+| `sendTestNotification()` | — | `Promise<{ permissionGranted: boolean }>` | 5 秒後出現一則測試通知，給設定畫面的「傳送測試通知」按鈕 | ✅ |
+| `getScheduledReminders()` | — | `Promise<{identifier,title,fire_at}[]>` | 目前排程中的截止提醒（除錯／設定畫面顯示「已排程 N 則」） | ✅ |
+| `onNotificationTap(handler)` | `(NotificationTarget)=>void` | 取消訂閱函式 | 根 `_layout.tsx` 已處理（機會公告 → `/announcement/<id>`；一般公告 → 開啟原始網頁），畫面不需要呼叫 | ✅ |
+
+**截止提醒規則**（本機通知，不需網路、不經過任何伺服器）：已收藏且有截止時間的公告，在截止前 3 天與 1 天的**早上 9:00** 提醒
+（可由 `remind_days_before` 調整）；若這兩個時間都已過，改在截止前 3 小時提醒一次。收藏、取消收藏、改設定、清除資料後會自動重新排程。
+Android 13 以上要使用者同意通知權限；不同意就不提醒。
 | `getOptions()` | — | `{ colleges: string[]; departments: {college, name}[]; interests: string[] }` | 表單選項（同步）。目前由公告資料整理而來；大葉完整系所清單整理後補上 | 🟡 |
 | `LABELS` | — | 物件常數 | 類別、Goal、EconomicStatus、Identity、Urgency、Verdict 的中文名稱 | ✅ |
 
@@ -304,6 +311,39 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 | `useTracking(id)` | `{ data: TrackingItem \| null; loading; error; reload }` | ✅ |
 | `useNow(intervalMs = 60000)` | `Date`，每 intervalMs 更新；列表畫面共用一個 now 重算倒數 | ✅ |
 | `useCountdown(deadline_at)` | `Countdown`，每分鐘自動更新 | ✅ |
+| `useUnitStates()` | `{ data: UnitState[]; loading; error; reload }` | ✅ |
+| `useUnitFeed(options?)` | `{ data: UnitFeedItem[]; loading; error; reload }` | ✅ |
+| `useNotificationSettings()` | `{ data: NotificationSettings \| null; loading; error; reload }` | ✅ |
+
+### 5.8.1 追蹤單位（像時間軸，Codex 呼叫這一組）
+
+追蹤處室或系所，動態牆依時間顯示它們的公告。**追蹤清單、通知開關、已讀紀錄只存在手機本機，屬於隱私資料，不會上傳。**
+一般公告只有標題、日期、連結（沒有送 AI）；機會類公告（`announcement_id` 不為 null）才有符合狀態與推薦理由。
+**追蹤與推薦互補**：沒追蹤的單位發出的機會公告，只要符合條件仍然出現在首頁推薦（`getRecommendations` 不受追蹤影響）。
+
+目前內建 8 個單位：學務處、教務處、研發處、國際處（都來自一般行政公告）與資工、企管、資管、會計資訊系（各系所公告）。資料範圍 2026-08-01 起，共 155 則貼文。
+
+| 函式 | 參數 | 回傳 | 說明 |
+|---|---|---|---|
+| `getUnits()` | — | `FollowableUnit[]`（同步） | 單位清單 `{id, name, short_name, kind: 'office'\|'department'}` |
+| `getUnitStates()` | — | `Promise<UnitState[]>` | 每個單位 + `followed`、`notify`、`post_count`、`latest_post_at`。單位列表畫面用 |
+| `followUnit(unitId)` | `string` | `Promise<void>` | 追蹤。追蹤當下既有的公告視為已讀，不會一次通知一堆 |
+| `unfollowUnit(unitId)` | `string` | `Promise<void>` | 取消追蹤（該單位的通知一併關閉） |
+| `setUnitNotify(unitId, on)` | `string`, `boolean` | `Promise<{ permissionGranted }>` | 單位新公告通知開關（每個單位獨立，預設關）。需先追蹤。開啟時若通知尚未啟用會請求權限並一併啟用；權限被拒絕時回傳 `permissionGranted:false`、不會開啟 |
+| `getUnitFeed(options?)` | `{ unit_id?, opportunities_only?, limit? }` | `Promise<UnitFeedItem[]>` | 動態牆：預設 = 所有**追蹤中**單位，由新到舊。`unit_id` 可指定單一單位（單位頁；未追蹤也能看）。沒追蹤任何單位時回傳 `[]`，UI 請引導使用者去追蹤 |
+| `markUnitPostsSeen(unitId?)` | `string?` | `Promise<void>` | 進入動態牆或單位頁後呼叫，清除「新」標記 |
+
+`UnitFeedItem = { post: UnitPost, unit: FollowableUnit, is_new: boolean, recommendation: Recommendation | null }`。
+`UnitPost = { id, unit_id, title, published_at, url, announcement_id: string | null }`。
+
+動態牆畫面規則：
+1. 一般公告（`recommendation === null`）：顯示單位簡稱、標題、日期；點擊用外部瀏覽器開啟 `post.url`（原始公告）。
+2. 機會類公告（`recommendation` 不為 null）：顯示符合狀態（`match.verdict`）、`match.reason_summary`、倒數（`match.countdown`），點擊進公告詳情 `/announcement/<announcement_id>`；可直接收藏（`toggleSaved`）。
+3. `is_new` 為 true 的貼文標示「新」。
+4. 單位通知開關放在單位列表或單位頁，用 `setUnitNotify`；被拒絕權限時提示「請到手機系統設定開啟葉知的通知」。
+
+**新公告通知的限制（如實標示）**：通知是在「公告資料更新後發現新貼文」時發出。目前 App 使用內建資料，**更新機制（靜態 JSON 下載）尚未做**，
+所以現在只有發布新版 App 或之後接上下載更新時，才會有新公告通知；截止提醒不受影響。簡報請標示「新公告通知：規劃中（資料更新機制完成後啟用）」。
 
 ### 5.9 模擬資料與 Demo 人物
 
@@ -327,6 +367,7 @@ Demo 操作入口：個人中心 → 載入模擬人物 → 回首頁看推薦�
 5. 個人中心的敏感／非敏感欄位要分開顯示，敏感區標示「只存在本機、不會送出」。
 6. 自帶 AI 送出前，必須顯示 `previewAiPayload()` 的欄位與 `notice`，使用者確認後才呼叫 `analyzeNeeds()`。
 7. 不得顯示「完全匿名」等字樣（下載公告仍有連線紀錄）。
+8. 追蹤單位與通知設定是隱私資料：畫面要標示「只存在這支手機」，不得加入任何上傳、分享或分析行為；一般公告不得送進 AI。
 
 ---
 
@@ -338,3 +379,4 @@ Demo 操作入口：個人中心 → 載入模擬人物 → 回首頁看推薦�
 | 2026-12-16 | 1.0 | Eligibility 新增選填欄位 `economic_or_identity`（相容舊資料） |
 | 2026-12-16 | 1.0 | 唯讀函式、hooks、收藏、個人資料儲存完成；新增 `isSaved`、`loadDemoProfile`；移除手寫 `MOCK_MATCHES`；補充推薦原因規則 |
 | 2026-12-16 | 1.1 | 收藏與追蹤：`getTracking`／`updateTracking` 完成、`getSaved` 排序改為未截止 → 無截止日 → 已截止；新增 `useTracking`、`useNow`、`useCountdown`。自帶 AI §5.6 全部完成；`AiPayloadPreview` 新增 `blocked_reasons`、`AiDerivedFilters` 新增選填 `stale`；新增 `clearAiFilters`、`DEFAULT_AI_MODEL`、`AI_PRIVACY_NOTICE` |
+| 2026-12-17 | 1.2 | 追蹤單位與動態牆（§5.8.1）：`getUnits`、`getUnitStates`、`followUnit`、`unfollowUnit`、`setUnitNotify`、`getUnitFeed`、`markUnitPostsSeen`、`useUnitStates`、`useUnitFeed`；本機通知（§5.7）：`getNotificationSettings`、`saveNotificationSettings` 完成，新增 `sendTestNotification`、`getScheduledReminders`、`onNotificationTap`、`useNotificationSettings`；新增型別 `FollowableUnit`、`UnitPost`、`UnitState`、`UnitFeedItem`、`UnitFeedOptions` |

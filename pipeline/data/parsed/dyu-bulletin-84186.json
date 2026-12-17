@@ -1,0 +1,151 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84186",
+    "is_mock": false,
+    "title": "Announcement: 115-1 Scholarship Application for International Students and Overseas Chinese Students & Service Hour Recognition Guidelines 公告：115-1學期境外學生（含港澳及僑生）獎助學金申請暨服務時數認定準則",
+    "category": "scholarship",
+    "summary": "115-1學期境外學生（含港澳及僑生）獎助學金開放申請。凡符合資格的境外學生可透過線上表單申請並繳交紙本文件，獲得獎學金者需完成相應的服務時數。申請期限至2026年9月18日23:59止。",
+    "highlights": [
+      "適用對象為境外學生、港澳及僑生",
+      "線上申請並須繳交紙本文件",
+      "申請截止日為2026年9月18日",
+      "獲獎者須完成額外服務時數"
+    ],
+    "tags": [
+      "獎助學金",
+      "境外生",
+      "僑生",
+      "助學金"
+    ],
+    "deadline_at": "2026-09-18T23:59:00+08:00",
+    "deadline_text": "2026/9/7 ~ 9/18 23:59",
+    "starts_at": "2026-09-07T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "獎助學金（金額未明列）"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "international",
+        "overseas_chinese"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [
+        "適用於境外學生、港澳及僑生",
+        "114-1學期(含)入學之學生，必須先完成 10 小時服務時數，始得申請獎學金",
+        "若獎學金申請通過，必須額外再完成 10 小時服務時數",
+        "非華語系統國家之學士班學生(僑生不須提供)，如入學第五學期時須提供中文檢定證明TOCFL A2",
+        "需檢附有關證明文件，並於期限內上傳及繳交紙本資料"
+      ],
+      "source_text": "境外學生（含港澳及僑生）"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "線上申請表",
+        "Enrollment Statement",
+        "Transcript",
+        "服務學習證明"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "attachments": [
+      {
+        "type": "pdf",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMTE4MS8xNjEzMjMucGRm",
+        "name": "SOP Print out Trancsript Grade 2026",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84186&pool_ID=5110&isHidden=1&goBack=1",
+      "site": "大葉大學企業管理學系 最新消息",
+      "publisher": "國際暨兩岸交流處",
+      "published_at": "2026-09-08",
+      "fetched_at": "2026-12-17T22:25:57+08:00"
+    },
+    "contact": "聯絡人：費其勒\neMail：\naqilas07@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1826",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-17T22:26:22+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "Announcement: 115-1 Scholarship Application for International Students and Overseas Chinese Students & Service Hour Recognition Guidelines 公告：115-1學期境外學生（含港澳及僑生）獎助學金申請暨服務時數認定準則\n\n115-1 境外生獎助學金申請開始\r\nThe Da-Yeh University Scholarship for the 115-1 Fall Semester is now open\r\n請有意申請的同學，請下方點選連結申請，謝謝。\r\nFor registered students who wish to apply for the DYU Scholarship, the application period remains the same as latest announcement. Please click the link below to complete your application. Thank you.\r\nApplication Link:  https://forms.gle/psE7g5Y3MqGT4Bhj8\r\n申請時間:\r\n2026/9/7 ~ 9/18 23:59\r\nApplication Period:\r\nSeptember 7, 2026 – September 18, 2026, 23:59\r\n------------------------------------------------------------------------\r\n*重要通知：服務時數規定 Important Notice: Service Hour Policy (* New Update)\r\n1.114-1 學期(含)入學之學生，必須先完成 10 小時服務時數，始得申請獎學金。（此為入學之必要要求)\r\nStudents Enrolled FROM Semester 114-1 Onwards (Including New Fall 2026 Students) Completion of 10 service hours is a mandatory prerequisite for scholarship applications.\r\n2. 獎學金申請者 (適用於全體學生) For Scholarship Applicants (All Students)\r\nA. 若獎學金申請通過： 必須「額外」再完成 10 小時 服務時數\r\nIf your scholarship is APPROVED: You must complete an ADDITIONAL 10 service hours.\r\nB. 若未申請或申請未通過： 則無需完成這額外的 10 小時。 \r\nIf you are NOT APPLYING or NOT APPROVED ：You do not need to complete these extra 10 hours.\r\n-----------------------------------------------------------------------\r\n** 注意 Important Notice: Please read carefully…!\r\n1.非華語系統國家之學士班學生(僑生不須提供)，如果入學第五學期時須提供中文檢定證明TOCFL A2。\r\nBachelor’s degree students from non-Chinese-speaking countries are required to submit a Chinese proficiency certificate at the TOCFL A2 level by their fifth semester of study. (Overseas Chinese students, as well as students from Hong Kong and Macau, are exempt from this requirement.)\r\n2.學士班學生申請獎助學金需檢附十小時服務學習證明，煩請先至國際暨兩岸交流處辦公室A205或線上google表單登記。\r\nScholarship applicants (Bachelor’s) must complete 10 hours of service learning in the Office of International Affairs. Please register in advance at OIA (Room A205) or through the Google Form link online. Thank you\r\nService Hour Application Link: https://forms.gle/k859oBGAQ3dVpQ7N6\r\n3.114-1學期起申請獎助學金者須檢附有關證明文件。並於申請結束期限內上傳，且繳交紙本資料，始可完成申請，未繳交者相關文件視同未申請。\r\nStarting from semester 114-1 (2025), scholarship applicants must upload the required documents online and submit the paper hard copies (Enrollment Statement and Transcript) before the application deadline. Only after both steps are completed will the application be considered valid. Failure to submit the required paper documents will result in the application being considered incomplete.\n\n【附件：SOP Print out Trancsript Grade 2026】\nSop Print out Transcript Grade \n1. Step 1 \n1. Prepare your ARC \n2. Go to Document Vending \nMachine (Next to 7/11) \n \n \n3. Step 2 \n3.Click the Number 1 for the \nTranscript printing \n \n \n \n4. Step 3 \n4. Insert Your Arc Number and \nBirthday in Chinese year \n(example for the year 2000 is \n89) than continue Month/Date \n \n\n5. Step 4 \n5.Choose the first option \n \n \n \n \n6. Step 5 \n6. Set-up the Setting of your \nTranscript (114 for 2025), \nClick “ 上 學期” for the first \nsemester, continue to Click “系+\n班排名” for Department + Class \nRanking than click “確定” \n \nStep 6 \n \n \n \n \nNote: The last step Pay $20",
+    "content_hash": "ae76d95cc06465cf",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "scholarship",
+    "summary": "115-1學期境外學生（含港澳及僑生）獎助學金開放申請。凡符合資格的境外學生可透過線上表單申請並繳交紙本文件，獲得獎學金者需完成相應的服務時數。申請期限至2026年9月18日23:59止。",
+    "highlights": [
+      "適用對象為境外學生、港澳及僑生",
+      "線上申請並須繳交紙本文件",
+      "申請截止日為2026年9月18日",
+      "獲獎者須完成額外服務時數"
+    ],
+    "tags": [
+      "獎助學金",
+      "境外生",
+      "僑生",
+      "助學金"
+    ],
+    "deadline_at": "2026-09-18T23:59:00+08:00",
+    "deadline_text": "2026/9/7 ~ 9/18 23:59",
+    "starts_at": "2026-09-07T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "獎助學金（金額未明列）"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "international",
+        "overseas_chinese"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [
+        "適用於境外學生、港澳及僑生",
+        "114-1學期(含)入學之學生，必須先完成 10 小時服務時數，始得申請獎學金",
+        "若獎學金申請通過，必須額外再完成 10 小時服務時數",
+        "非華語系統國家之學士班學生(僑生不須提供)，如入學第五學期時須提供中文檢定證明TOCFL A2",
+        "需檢附有關證明文件，並於期限內上傳及繳交紙本資料"
+      ],
+      "source_text": "境外學生（含港澳及僑生）"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "線上申請表",
+        "Enrollment Statement",
+        "Transcript",
+        "服務學習證明"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

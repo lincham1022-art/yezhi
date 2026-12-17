@@ -6,8 +6,10 @@ import { getFeedInfo, getRecommendation, getRecommendations, getSaved, getUpcomi
 import { subscribe } from './events';
 import { getCountdown } from './countdown';
 import { getProfile } from './profile';
+import { getNotificationSettings } from './notifications';
 import { getTracking } from './tracking';
-import type { Countdown, FeedInfo, Profile, Recommendation, TrackingItem } from './types';
+import { getUnitFeed, getUnitStates } from './units';
+import type { Countdown, FeedInfo, NotificationSettings, Profile, Recommendation, TrackingItem, UnitFeedItem, UnitFeedOptions, UnitState } from './types';
 
 export interface AsyncState<T> {
   data: T;
@@ -105,4 +107,19 @@ export function useNow(intervalMs = 60_000): Date {
 export function useCountdown(deadline_at: string | null): Countdown {
   const now = useNow();
   return getCountdown(deadline_at, now);
+}
+
+/** 所有可追蹤單位與追蹤／通知狀態 */
+export function useUnitStates(): AsyncState<UnitState[]> {
+  return useCoreQuery<UnitState[]>(getUnitStates, [], []);
+}
+
+/** 動態牆：追蹤單位的公告（由新到舊） */
+export function useUnitFeed(options: UnitFeedOptions = {}): AsyncState<UnitFeedItem[]> {
+  const key = JSON.stringify(options);
+  return useCoreQuery<UnitFeedItem[]>(() => getUnitFeed(options), [], [key]);
+}
+
+export function useNotificationSettings(): AsyncState<NotificationSettings | null> {
+  return useCoreQuery<NotificationSettings | null>(getNotificationSettings, null, []);
 }

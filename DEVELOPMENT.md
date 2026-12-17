@@ -3,7 +3,7 @@
 > 負責人：Claude Code。Codex 可以在「變更請求」「Codex 進度」兩區**新增**內容，其他區請勿修改。
 > 需求以 CLAUDE.md 為準，介面以 API_CONTRACT.md 為準。三份文件衝突時，寫在「待使用者決定」。
 
-最後更新：2026-12-16 晚（Claude Code）
+最後更新：2026-12-17 夜（Claude Code）
 
 ---
 
@@ -53,8 +53,9 @@ D:\Programer\APP_Games
 | 5 | 收藏與截止倒數 | Claude + Codex | 🟡 | 核心完成：收藏、申請進度與備註（updateTracking）、每分鐘更新的倒數 hook（useCountdown／useNow）；待畫面 |
 | 6 | 自帶 AI：需求分析 → 篩選條件 | Claude + Codex | 🟡 | 核心完成並以真實 Gemini 測試；待 AI 設定畫面（API_CONTRACT §5.6） |
 | 7 | 靜態 JSON 發布與 App 下載更新 | Claude | ⏸ | 使用者決定：主線完成後再做；目前用 App 內建資料 |
-| 8 | 背景更新與本機通知 | Claude | ⬜ | Expo Go 可測本機通知（不支援遠端推播） |
-| 9 | EAS Build 打包 APK | Claude + 使用者 | ⬜ | **12/18 中午前**；需使用者登入 Expo 帳號 |
+| 8 | 本機通知 | Claude | 🟡 | **截止提醒（收藏的公告，截止前 3 天、1 天）核心完成並以模擬通知測試**；新公告通知依賴資料更新機制，**規劃中**；尚未在實機驗證（需 Codex 做設定畫面或用測試通知） |
+| 8b | 追蹤單位與動態牆 | Claude + Codex | 🟡 | 核心完成（8 個單位、155 則貼文、API_CONTRACT §5.8.1）；待 Codex 畫面 |
+| 9 | EAS Build 打包 APK | Claude + 使用者 | 🟡 | `mobile/eas.json`（preview、apk）已設定；**等使用者登入 Expo 帳號並送出打包**（指令見 §3 12/17） |
 | 10 | 自動化爬蟲、多家 AI、本機 LLM | — | 規劃中 | 簡報標示「規劃中」 |
 
 Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究所、對 AI 有興趣）→ 首頁推薦 →
@@ -108,6 +109,27 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
   （「你符合：對 AI 有興趣、免面試（另有 3 項需自行確認）」）；生活助學金、族語認證補助正確判定為不符合；24 則已截止。
 - 依 Codex 變更請求加入 ESLint（`npm run lint` 通過），修正 `core/hooks.ts` 兩個 React hooks 規則問題。
 - 新增 `docs/TESTING_EXPO_GO.md`（手機測試步驟）、`pipeline/stats.py`（可重現的統計）。
+
+### 2026-12-17 夜
+- **EAS Build 設定**：`mobile/eas.json` 的 `preview` profile（`distribution: internal`、`buildType: apk`）。`expo-doctor` 19/20 通過，
+  唯一未過是 3 個套件小版本落後（expo 58.1.3→58.1.4、expo-notifications、expo-router），不影響打包，打包後再決定要不要升級。
+  Android 通知權限 `POST_NOTIFICATIONS` 已加入 `app.json`。**尚未打包**：需要使用者登入 Expo 帳號（`npx eas-cli login` → `npx eas-cli init` → `npx eas-cli build -p android --profile preview --no-wait`）。
+- **追蹤單位**（pipeline `build_units.py` → `feed/units.json`、App 內建 `bundled-units.json`）：
+  - 行政單位都在一般行政公告（pool_ID=1），用每則的 `org_ID` 區分：學務處 2700（84 則）、教務處 2400（30）、研發處 2900（4）、國際暨兩岸交流處 2950（6）。
+  - 系所各有自己的 pool_ID（掃描 51xx 得到）：資工 5100（18 則）、企管 5110（7）、資管 5120（3）、會計資訊 5140（3）。
+  - 8/1–12/17 共 155 則貼文，**只存標題、日期、連結**；一般公告不做 AI 解析。
+  - 其中 27 則是已經 AI 解析的機會類公告，會帶 `announcement_id`，動態牆才能顯示符合狀態與推薦理由。
+  - 新系所 pool 的關鍵字公告：企管系 3 則（皆已截止）經 `scrape_dyu.py --pool` 擷取並解析，App 內建公告增為 32 則。
+  - 請求：每個 pool 只抓 1 次列表頁，間隔 3 秒；掃描 51xx 約 100 次請求（間隔 2 秒），只讀每頁的單位名稱。
+- **@/core 追蹤單位**（`units.ts`）：追蹤／取消追蹤、各單位通知開關、動態牆（含 `is_new`、機會公告的 `recommendation`）。
+  追蹤清單、通知開關、已讀紀錄只存 AsyncStorage（本機），一鍵清除會全部刪除。
+  **沒追蹤的單位發出的機會公告仍在首頁推薦**（測試：未追蹤資工系，競賽公告仍在推薦清單；追蹤前後推薦清單完全相同）。
+- **本機通知**（`notifications.ts`）：
+  - 截止提醒：已收藏公告，截止前 3 天與 1 天的 9:00；兩個時間都過了就改在截止前 3 小時提醒一次（例：12/18 23:00 截止，12/17 晚上才收藏 → 12/18 20:00 提醒）。收藏／取消收藏／改設定自動重排。
+  - 單位新公告通知：每個單位獨立開關，同一單位多則合併成一則，每則公告只通知一次，點開機會公告 → 公告詳情、一般公告 → 原始網頁。
+  - 測試（模擬 expo-notifications，28 項全過）：權限被拒絕時不啟用、關閉總開關不排程、已截止不排程、取消收藏取消提醒、清除資料取消所有排程、追蹤當下既有公告不通知。
+  - **限制（如實）**：新公告通知要等「公告資料更新」才會發生；目前 App 只用內建資料，下載更新機制（待辦 #7）尚未做，所以新公告通知目前**只有程式與模擬測試，沒有實機效果**。
+  - 尚未在實機驗證任何通知（Expo Go 可測本機通知；`sendTestNotification()` 可用來確認手機有顯示）。
 
 ### 2026-12-16 深夜
 - AI 解析新增**資格證據檢查**（`parse_ai.py check_evidence`，`--recheck` 可不呼叫 AI 重跑）：發現改 Prompt 後 AI 仍編造身分資格，5 則已修正。
@@ -173,7 +195,9 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
 
 1. 使用者實機測試（`docs/TESTING_EXPO_GO.md`），回報問題。
 2. 使用者人工檢查 `pipeline/data/review.md`（至少 3 則開放中的公告）。
-3. **給 Codex**（核心已可用，見 API_CONTRACT §5.5、§5.6、§5.8）：
+3. **給 Codex**（核心已可用，見 API_CONTRACT §5.5、§5.6、§5.7、§5.8、§5.8.1）：
+   - **追蹤單位**：單位列表（`useUnitStates`）＋追蹤／通知開關；動態牆（`useUnitFeed`）；單位頁（`getUnitFeed({unit_id})`）。詳見 §5.8.1。
+   - **通知設定**：總開關與提醒天數（`saveNotificationSettings`）、「傳送測試通知」（`sendTestNotification`）。
    - 公告詳情／追蹤頁：申請進度選單（`updateTracking`，狀態見 `LABELS.trackingStatus`）與備註；倒數用 `useCountdown`。
    - 個人中心「AI 設定」：啟用開關、API key 輸入（只顯示「已設定」，不可回顯）、模型；
      「分析我的需求」→ 先顯示 `previewAiPayload()` 的欄位與 `notice`（`blocked_reasons` 非空時停用送出）→ 確認後 `analyzeNeeds()` → 顯示 `explanation` 與標籤。

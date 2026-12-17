@@ -29,7 +29,13 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 BASE = "https://bulletin.dyu.edu.tw/"
-SITE_NAMES = {1: "大葉大學校園公告（一般行政）", 5100: "大葉大學資訊工程學系 最新消息"}
+SITE_NAMES = {
+    1: "大葉大學校園公告（一般行政）",
+    5100: "大葉大學資訊工程學系 最新消息",
+    5110: "大葉大學企業管理學系 最新消息",
+    5120: "大葉大學資訊管理學系 最新消息",
+    5140: "大葉大學會計資訊學系 最新消息",
+}
 SOURCE_CODE = "dyu-bulletin"
 REQUEST_INTERVAL = 3.0  # 秒
 MAX_ATTACHMENT_BYTES = 10 * 1024 * 1024
