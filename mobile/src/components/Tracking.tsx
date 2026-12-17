@@ -7,29 +7,30 @@ import { Button, Note, T, s } from './Kit';
 import { Failure } from './Opportunity';
 
 export function Tracking({ id }: { id: string }) {
-  const { data, error, reload } = useTracking(id);
+  const { data, loading, error, reload } = useTracking(id);
   const [editing, setEditing] = useState(false);
   const c = useColors();
   if (error) return <Failure message={error} retry={reload} />;
-  if (!data || data.announcement_id !== id) return null;
-  if (editing) return <Editor item={data} close={() => setEditing(false)} />;
+  if (data && data.announcement_id !== id) return null;
+  if (editing) return <Editor id={id} item={data} close={() => setEditing(false)} />;
+  if (!data && loading) return null;
   return <Pressable accessibilityRole="button" onPress={() => setEditing(true)}
     style={[s.row, { minHeight: 44, flexWrap: 'wrap', justifyContent: 'space-between' }]}>
-    <T size={13}>申請進度 · {LABELS.trackingStatus[data.status]}</T>
-    <T size={13} color={c.muted}>{data.note ? '編輯備註' : '新增備註'}  ›</T>
+    <T size={13}>申請進度 · {LABELS.trackingStatus[data?.status ?? 'saved']}</T>
+    <T size={13} color={c.muted}>{data?.note ? '編輯備註' : '新增備註'}  ›</T>
   </Pressable>;
 }
 
-function Editor({ item, close }: { item: TrackingItem; close: () => void }) {
+function Editor({ id, item, close }: { id: string; item: TrackingItem | null; close: () => void }) {
   const c = useColors();
-  const [status, select] = useState(item.status);
-  const [note, change] = useState(item.note);
+  const [status, select] = useState<TrackingStatus>(item?.status ?? 'saved');
+  const [note, change] = useState(item?.note ?? '');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(false);
   async function save() {
     setBusy(true);
     try {
-      await updateTracking(item.announcement_id, { status, note });
+      await updateTracking(id, { status, note });
       close();
     } catch {
       setError(true);
