@@ -48,10 +48,31 @@ export function resetFollowCache(): void {
 // ── 單位與貼文（內建資料；之後遠端更新會覆蓋，見 setRemoteUnits）─────────
 let feed: UnitsFeed = BUNDLED;
 
-/** 內部用：遠端單位資料下載成功後呼叫（規劃中，尚未接上下載） */
+/** 內部用：遠端單位資料（update.ts 下載成功後呼叫）。不寫入快取，由 saveUnitsFeed 負責。 */
 export function setUnitsFeed(next: UnitsFeed): void {
   feed = next;
   emitChange();
+}
+
+export function getUnitsFeedMeta(): { generated_at: string; posts: UnitPost[] } {
+  return { generated_at: feed.generated_at, posts: feed.posts };
+}
+
+export function isUnitsFeed(x: unknown): x is UnitsFeed {
+  const f = x as UnitsFeed | null;
+  return !!f && f.schema_version === '1.0' && Array.isArray(f.units) && Array.isArray(f.posts) && f.units.length > 0 && typeof f.generated_at === 'string';
+}
+
+/** 下載成功後存本機快取並套用 */
+export async function saveUnitsFeed(next: UnitsFeed): Promise<void> {
+  await writeJson(KEYS.unitsCache, next);
+  setUnitsFeed(next);
+}
+
+/** 啟動時載入單位快取（只在比內建資料新時使用） */
+export async function loadCachedUnits(): Promise<void> {
+  const cached = await readJson<unknown>(KEYS.unitsCache, null);
+  if (isUnitsFeed(cached) && cached.generated_at > BUNDLED.generated_at) feed = cached;
 }
 
 export function getUnits(): FollowableUnit[] {
@@ -165,7 +186,11 @@ export async function getUnnotifiedPosts(): Promise<{ post: UnitPost; unit: Foll
   const seen = new Set(store.notified);
   const units = new Map(getUnits().map((u) => [u.id, u]));
   return feed.posts
-    .filter((p) => store.followed[p.unit_id]?.notify && !seen.has(p.id))
+    .filter((p) => {
+      const rec = store.followed[p.unit_id];
+      // 追蹤日前一天以前發布的舊貼文（例如資料晚到）不通知
+      return rec?.notify && !seen.has(p.id) && p.published_at >= new Date(Date.parse(rec.followed_at) - 86400_000).toISOString().slice(0, 10);
+    })
     .sort(byNewest)
     .flatMap((post) => {
       const unit = units.get(post.unit_id);

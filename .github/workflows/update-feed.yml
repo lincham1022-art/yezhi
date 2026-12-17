@@ -1,0 +1,102 @@
+# 定時擷取公開公告 → AI 解析 → 產生靜態 JSON → 發布到 GitHub Pages
+#
+# 需要在 repo 設定：
+#   Settings → Secrets and variables → Actions → New repository secret：GEMINI_API_KEY（只放在這裡，不寫進程式碼，也不 commit .env）
+#   Settings → Pages → Build and deployment → Source 選「GitHub Actions」
+#
+# 一般公告只存標題／日期／連結（build_units.py），不送 AI；只有標題符合獎學金、競賽、實習、研究計畫等關鍵字的
+# 機會類公告才會送 Gemini 解析（parse_ai.py）。Gemini 暫時不可用時，已解析的公告照常發布，下次排程再補。
+name: update-feed
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # 每 6 小時（UTC）
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-feed
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Taipei
+  PYTHONIOENCODING: utf-8
+  # 資料範圍起點（學期開始）。新學期開始時改這裡
+  FEED_SINCE: "2026-08-01"
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - run: pip install -r requirements.txt
+
+      # 只抓公開頁面，scrape_dyu.py 內建請求間隔（3 秒）
+      - name: 擷取公告
+        run: |
+          python scrape_dyu.py --pool 1 --since "$FEED_SINCE" --limit 80
+          for pool in 5100 5110 5120 5140; do
+            python scrape_dyu.py --pool "$pool" --since "$FEED_SINCE" --limit 40
+          done
+
+      - name: AI 解析（只解析機會類公告）
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::warning::沒有設定 GEMINI_API_KEY secret，略過 AI 解析（只發布已解析的公告）"
+          else
+            python parse_ai.py || echo "::warning::部分公告解析失敗，下次排程會再試"
+          fi
+          python parse_ai.py --recheck
+
+      - name: 產生 feed
+        run: |
+          python build_feed.py --since "$FEED_SINCE"
+          python build_units.py --since "$FEED_SINCE"
+
+      # build_* 也會寫 App 內建資料；內建資料只在發版時更新，這裡還原
+      - name: 提交資料變更
+        working-directory: .
+        run: |
+          git checkout -- mobile
+          git config user.name "yezhi-feed-bot"
+          git config user.email "yezhi-feed-bot@users.noreply.github.com"
+          git add feed pipeline/data
+          if git diff --cached --quiet; then
+            echo "資料沒有變動"
+          else
+            git commit -m "自動更新公告資料 $(date +%F' '%R)"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: feed
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

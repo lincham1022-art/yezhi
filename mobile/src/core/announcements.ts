@@ -23,7 +23,9 @@ let savedCache: Set<string> | null = null;
 async function loadFeed() {
   if (!feedCache) {
     const remote = await readJson<AnnouncementFeed | null>(KEYS.feedCache, null);
-    feedCache = remote && remote.schema_version === '1.0' ? { feed: remote, source: 'remote' } : { feed: BUNDLED, source: 'bundled' };
+    // 快取只在比內建資料新的時候使用（安裝新版 App 時，內建資料可能比舊快取新）
+    const useRemote = remote && remote.schema_version === '1.0' && Array.isArray(remote.announcements) && remote.generated_at > BUNDLED.generated_at;
+    feedCache = useRemote ? { feed: remote, source: 'remote' } : { feed: BUNDLED, source: 'bundled' };
   }
   return feedCache;
 }
@@ -54,6 +56,11 @@ export async function getFeedInfo(): Promise<FeedInfo> {
     total: all.length,
     mock_count: all.filter((a) => a.is_mock).length,
   };
+}
+
+/** 內部用：目前使用中的公告資料（update.ts 比對新舊用） */
+export async function getCurrentFeed(): Promise<AnnouncementFeed> {
+  return (await loadFeed()).feed;
 }
 
 /** 內部用：refreshFeed 下載成功後寫入 */

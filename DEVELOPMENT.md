@@ -52,10 +52,10 @@ D:\Programer\APP_Games
 | 4 | 首頁、公告詳情、個人中心畫面串接 | Codex | ⬜ | `@/core` 唯讀函式與 hooks 已可用 |
 | 5 | 收藏與截止倒數 | Claude + Codex | 🟡 | 核心完成：收藏、申請進度與備註（updateTracking）、每分鐘更新的倒數 hook（useCountdown／useNow）；待畫面 |
 | 6 | 自帶 AI：需求分析 → 篩選條件 | Claude + Codex | 🟡 | 核心完成並以真實 Gemini 測試；待 AI 設定畫面（API_CONTRACT §5.6） |
-| 7 | 靜態 JSON 發布與 App 下載更新 | Claude | ⏸ | 使用者決定：主線完成後再做；目前用 App 內建資料 |
-| 8 | 本機通知 | Claude | 🟡 | **截止提醒（收藏的公告，截止前 3 天、1 天）核心完成並以模擬通知測試**；新公告通知依賴資料更新機制，**規劃中**；尚未在實機驗證（需 Codex 做設定畫面或用測試通知） |
+| 7 | 靜態 JSON 發布與 App 下載更新 | Claude + 使用者 | 🟡 | 程式、GitHub Actions workflow、設定說明（`docs/PUBLISH_GITHUB_PAGES.md`）完成並以模擬測試；**尚未實際發布**：等使用者建立 repo、放 `GEMINI_API_KEY` secret、開 Pages，再填 `app.json` 的 `extra.feedBaseUrl` 並重新打包 |
+| 8 | 本機通知 | Claude | 🟡 | 截止提醒與單位新公告通知核心完成，以模擬通知測試；新公告通知要等 #7 實際發布後才會有真實資料觸發；**尚未在實機驗證**（需 Codex 做設定畫面或用測試通知） |
 | 8b | 追蹤單位與動態牆 | Claude + Codex | 🟡 | 核心完成（8 個單位、155 則貼文、API_CONTRACT §5.8.1）；待 Codex 畫面 |
-| 9 | EAS Build 打包 APK | Claude + 使用者 | 🟡 | `mobile/eas.json`（preview、apk）已設定；**等使用者登入 Expo 帳號並送出打包**（指令見 §3 12/17） |
+| 9 | EAS Build 打包 APK | Claude + 使用者 | ✅ | 12/17 夜完成：第一次因 lockfile 不同步失敗，修好後成功（建置 7d5500f8，約 24 分鐘），使用者已在手機安裝。指令與網址見 §3 12/17 夜 |
 | 10 | 自動化爬蟲、多家 AI、本機 LLM | — | 規劃中 | 簡報標示「規劃中」 |
 
 Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究所、對 AI 有興趣）→ 首頁推薦 →
@@ -119,6 +119,20 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
   與 react 19.3.0 版本衝突；App 在 Android 不使用 react-dom，只是對齊版本讓 npm 能解析），用不加旗標的方式重新產生完整 `package-lock.json`。
   驗證：乾淨資料夾 `npm ci --include=dev` 通過（有無 `legacy-peer-deps` 設定都通過）、`tsc`、`expo lint`、`expo export --platform android` 全部通過。
   `mobile/app.json` 多了 `eas init` 寫入的 `extra.eas.projectId`（正常）。
+- **待辦 #7 公告資料更新**（`core/update.ts`、`.github/workflows/update-feed.yml`、`docs/PUBLISH_GITHUB_PAGES.md`）：
+  - `refreshFeed()`：App 啟動時背景下載 `announcements.json`、`units.json`（網址 = `app.json` 的 `extra.feedBaseUrl`），15 秒逾時；格式驗證失敗、網路失敗、404、資料比目前舊 → 一律沿用目前資料；成功 → 存本機快取（只在比內建資料新時使用，安裝新版 App 時內建資料較新就用內建）。
+  - 下載後比對新公告（以 `content_hash` 判斷新增與變動），追蹤單位且開了通知的新貼文發本機通知；沒追蹤或沒開通知的單位不發。
+  - 模擬測試 13 項全過（失敗沿用內建、格式錯誤忽略、成功套用、通知內容、重複下載不重複通知、舊資料不覆蓋、未設定網址不連網、請求網址不含個人資料）。
+  - GitHub Actions：每 6 小時擷取（pool 1 + 4 個系所，內建 3 秒間隔）→ 只解析新的機會類公告（Gemini key 讀 repo secret，沒設定就略過解析）→ build_feed／build_units → 資料變動 commit 回 repo → 部署 `feed/` 到 Pages。YAML 已用 js-yaml 解析檢查，**尚未在 GitHub 上實際執行**。
+  - **尚未實際發布**：使用者要建 repo、放 secret、開 Pages（步驟見 `docs/PUBLISH_GITHUB_PAGES.md`）。完成前 App 只用內建資料；完成後要把 Pages 網址填進 `app.json` 並重新打包。
+  - 風險（如實）：自動解析的新公告沒有人工逐則核對；`scrape_dyu.py` 的關鍵字漏掉的機會不會進來；GitHub 排程可能延遲。
+- **EAS 打包成功**：
+  - 指令（在 `mobile/`）：`npx eas-cli build -p android --profile preview --no-wait`；查詢：`npx eas-cli build:list --platform android --limit 1`。
+  - EAS 專案：https://expo.dev/accounts/charlemagne1022/projects/yezhi（`app.json` 的 `extra.eas.projectId`）。
+  - 成功的建置：https://expo.dev/accounts/charlemagne1022/projects/yezhi/builds/7d5500f8-a1fc-4199-b438-0476a9f3d779（commit d95e364，2026/12/17 22:51–23:15）。
+  - 第一次失敗的建置 1d067885（commit f03f14c）：Install dependencies 階段 `npm ci` 不同步。
+  - 注意：這個 APK 是 commit d95e364 的版本，**不含**之後的功能（下載更新等）；功能凍結後要再打包一次最終版。
+  - 更正：先前說加 `mobile/.npmrc`，最後**沒有加**——用 `overrides` 讓不加旗標的 `npm ci` 就能通過，本機與雲端行為一致。
 - **追蹤單位**（pipeline `build_units.py` → `feed/units.json`、App 內建 `bundled-units.json`）：
   - 行政單位都在一般行政公告（pool_ID=1），用每則的 `org_ID` 區分：學務處 2700（84 則）、教務處 2400（30）、研發處 2900（4）、國際暨兩岸交流處 2950（6）。
   - 系所各有自己的 pool_ID（掃描 51xx 得到）：資工 5100（18 則）、企管 5110（7）、資管 5120（3）、會計資訊 5140（3）。
@@ -258,6 +272,12 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
 ---
 
 ## 8. Codex 進度
+
+- [2026-12-17] ③ 追蹤 → 動態牆／單位與單位詳情完成。一般公告外連，機會公告可看比對、收藏與詳情。含追蹤、各單位通知、通知總開關、提醒天數和測試通知。已補舊收藏無紀錄時的進度入口。tsc、Expo lint、Android JS 匯出通過。替身測試涵蓋舊收藏、155 筆內建貼文分流、追蹤、權限被拒與測試通知排程回應。手機通知送達、實際 Gemini 分析、重啟後儲存仍待實機驗證，已安裝舊 APK 需重新建置才會包含本次 UI。
+
+- [2026-12-17] ② 個人中心 → AI 設定與需求分析。支援開關、模型、遮蔽 key 輸入與更換／刪除、逐欄預覽與 notice、阻擋原因、確認前重驗、分析結果與清除。一般條件可編輯需求描述。tsc、Expo lint 與替身測試（阻擋、空欄、取消、資料變動、重複確認）通過，未使用實際 key 或連線分析。
+
+- [2026-12-17] ① 追蹤與已收藏詳情可展開進度選單和本機備註（useTracking、updateTracking），取消收藏前提示刪除紀錄。公告列與詳情用 useCountdown。tsc、Expo lint 通過，待手機確認儲存後重啟。
 
 格式：`- [日期] 完成的畫面／元件，已知問題`
 

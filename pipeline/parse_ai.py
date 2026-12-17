@@ -194,7 +194,7 @@ def build_parts(rec: dict, types):
     attached = []
     for att in rec.get("attachments", []):
         lp = att.get("local_path")
-        if not lp or att["type"] not in {"pdf", "image"}:
+        if not lp or not (ROOT / lp).exists() or att["type"] not in {"pdf", "image"}:
             continue
         mime = att.get("mime") or ("application/pdf" if att["type"] == "pdf" else "image/png")
         parts.append(types.Part.from_bytes(data=(ROOT / lp).read_bytes(), mime_type=mime))

@@ -10,7 +10,8 @@ import { API_KEY_STORE_KEY } from './config';
 import { removeAllOwnKeys } from './storage';
 import { cancelAllReminders, initNotifications } from './notifications';
 import { resetTrackingCache } from './tracking';
-import { resetFollowCache } from './units';
+import { loadCachedUnits, resetFollowCache } from './units';
+import { refreshFeed } from './update';
 import { MOCK_PROFILE } from '../mock/demo.mock';
 
 export * from './types';
@@ -49,6 +50,7 @@ export {
   type AsyncState,
 } from './hooks';
 export { getTracking, updateTracking } from './tracking';
+export { refreshFeed } from './update';
 export { getUnits, getUnitStates, isFollowing, followUnit, unfollowUnit, getUnitFeed, markUnitPostsSeen, setUnitsFeed } from './units';
 export {
   getNotificationSettings,
@@ -67,9 +69,11 @@ export { subscribe } from './events';
 
 /** 由根 _layout.tsx 呼叫：預先載入本機資料 */
 export async function initCore(): Promise<void> {
-  await Promise.all([getAnnouncements(), getProfile()]);
+  await Promise.all([getAnnouncements(), getProfile(), loadCachedUnits()]);
   // 通知失敗（例如沒有權限）不應該影響 App 其他功能
   await initNotifications().catch((e) => console.warn('[core] 通知初始化失敗', e));
+  // 背景下載最新公告（不等待；失敗就繼續用本機資料）
+  refreshFeed().catch((e) => console.warn('[core] 更新失敗', e));
 }
 
 /** 一鍵清除本機所有資料（個人資料、收藏、快取、API key） */

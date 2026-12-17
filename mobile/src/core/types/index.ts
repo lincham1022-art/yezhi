@@ -357,6 +357,10 @@ export interface RefreshResult {
   changed: string[];
   /** 失敗原因（ok=false 時） */
   error: string | null;
+  /** 追蹤單位的新貼文數（已依通知開關發出通知者另計） */
+  new_posts?: number;
+  /** 本次是否真的有套用新資料（false = 內容沒有比目前新） */
+  updated?: boolean;
 }
 
 export type AiProvider = 'gemini';

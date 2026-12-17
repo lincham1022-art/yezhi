@@ -231,7 +231,7 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 | `getAnnouncement(id)` | `id: string` | `Promise<Announcement \| null>` | 單則 | ✅ |
 | `searchAnnouncements(query, filters?)` | `query: string`, `filters?: SearchFilters` | `Promise<Recommendation[]>` | 標題、摘要、標籤全文搜尋 | ✅ |
 | `getFeedInfo()` | — | `Promise<FeedInfo>` | 資料來源、更新時間、筆數、模擬筆數 | ✅ |
-| `refreshFeed()` | — | `Promise<RefreshResult>` | 下載最新靜態 JSON；失敗時沿用本機資料，`ok=false`（GitHub Pages 暫不做，先只用內建資料） | ⬜ |
+| `refreshFeed()` | — | `Promise<RefreshResult>` | 下載 `announcements.json` 與 `units.json`（網址在 `app.json` 的 `extra.feedBaseUrl`），驗證格式後存本機快取；失敗或未設定網址時沿用目前資料，`ok=false` 並附 `error`（可直接顯示）。App 啟動時 `initCore` 已自動背景呼叫一次，畫面可做「下拉更新」再呼叫。比目前舊的資料不會覆蓋；下載後比對新貼文，追蹤單位且開了通知者發本機通知。`RefreshResult` 另有 `new_posts`、`updated` | ✅（程式與模擬測試完成；等 Pages 網址設定後才會真的連網） |
 
 ### 5.3 推薦與媒合
 
@@ -380,3 +380,4 @@ Demo 操作入口：個人中心 → 載入模擬人物 → 回首頁看推薦�
 | 2026-12-16 | 1.0 | 唯讀函式、hooks、收藏、個人資料儲存完成；新增 `isSaved`、`loadDemoProfile`；移除手寫 `MOCK_MATCHES`；補充推薦原因規則 |
 | 2026-12-16 | 1.1 | 收藏與追蹤：`getTracking`／`updateTracking` 完成、`getSaved` 排序改為未截止 → 無截止日 → 已截止；新增 `useTracking`、`useNow`、`useCountdown`。自帶 AI §5.6 全部完成；`AiPayloadPreview` 新增 `blocked_reasons`、`AiDerivedFilters` 新增選填 `stale`；新增 `clearAiFilters`、`DEFAULT_AI_MODEL`、`AI_PRIVACY_NOTICE` |
 | 2026-12-17 | 1.2 | 追蹤單位與動態牆（§5.8.1）：`getUnits`、`getUnitStates`、`followUnit`、`unfollowUnit`、`setUnitNotify`、`getUnitFeed`、`markUnitPostsSeen`、`useUnitStates`、`useUnitFeed`；本機通知（§5.7）：`getNotificationSettings`、`saveNotificationSettings` 完成，新增 `sendTestNotification`、`getScheduledReminders`、`onNotificationTap`、`useNotificationSettings`；新增型別 `FollowableUnit`、`UnitPost`、`UnitState`、`UnitFeedItem`、`UnitFeedOptions` |
+| 2026-12-17 | 1.3 | `refreshFeed()` 完成；`RefreshResult` 新增選填 `new_posts`、`updated`；下載後的新貼文會觸發追蹤單位通知 |
