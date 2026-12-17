@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T23:51:28+08:00",
+  "generated_at": "2026-12-18T05:47:16+08:00",
   "range": {
     "since": "2026-08-01",
-    "until": "2026-12-17"
+    "until": "2026-12-18"
   },
   "note": "只收錄標題、日期、連結；一般公告不做 AI 解析。announcement_id 不為 null 者為已解析的機會公告。",
   "units": [
