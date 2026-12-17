@@ -1,7 +1,7 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Alert, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
-import { LABELS, toggleSaved } from '@/core';
+import { LABELS, toggleSaved, useCountdown } from '@/core';
 import type { Recommendation } from '@/core/types';
 import { useColors } from '@/theme';
 import { Glyph } from './Glyph';
@@ -27,12 +27,19 @@ export function Save({ item }: { item: Recommendation }) {
   const c = useColors();
   const [busy, setBusy] = useState(false);
   const label = item.saved ? '取消收藏' : '收藏';
+  async function toggle() {
+    setBusy(true);
+    try { await toggleSaved(item.announcement.id); }
+    catch { Alert.alert('無法更新收藏', '請稍後再試。'); }
+    finally { setBusy(false); }
+  }
   return <Pressable disabled={busy} accessibilityRole="button" accessibilityLabel={label + item.announcement.title}
-    accessibilityState={{ selected: item.saved }} onPress={async () => {
-      setBusy(true);
-      try { await toggleSaved(item.announcement.id); }
-      catch { Alert.alert('無法更新收藏', '請稍後再試。'); }
-      finally { setBusy(false); }
+    accessibilityState={{ selected: item.saved }} onPress={() => {
+      if (!item.saved) return void toggle();
+      Alert.alert('取消收藏？', '這則公告的申請進度與備註也會刪除。', [
+        { text: '保留', style: 'cancel' },
+        { text: '取消收藏', style: 'destructive', onPress: toggle },
+      ]);
     }} style={({ pressed }) => ({ alignItems: 'center', justifyContent: 'center', width: 44, height: 44,
       opacity: pressed || busy ? 0.5 : 1 })}>
     <Glyph name="saved" color={item.saved ? c.green : c.muted} filled={item.saved} />
@@ -41,18 +48,20 @@ export function Save({ item }: { item: Recommendation }) {
 
 export function Meta({ item }: { item: Recommendation }) {
   const c = useColors();
-  const { announcement: a, match: { countdown } } = item;
+  const a = item.announcement;
+  const countdown = useCountdown(a.deadline_at);
   return <View style={s.wrap}>
     <T size={13} color={c.muted}>{LABELS.category[a.category]}{a.is_mock && ' · 模擬'}</T>
     <T bold size={13} color={countdown.urgency === 'urgent' || countdown.urgency === 'soon' ? c.warm : c.muted}>{countdown.label}</T>
   </View>;
 }
 
-export function Opportunity({ item }: { item: Recommendation }) {
+export function Opportunity({ item, children }: { item: Recommendation; children?: React.ReactNode }) {
   const c = useColors();
   const { announcement: a, match: m } = item;
   const { fontScale } = useWindowDimensions();
-  const { verdict, countdown } = m;
+  const { verdict } = m;
+  const countdown = useCountdown(a.deadline_at);
   const status = verdict === 'eligible' ? c.green : verdict === 'ineligible' ? c.dim : c.muted;
   const expiring = countdown.urgency === 'urgent' || countdown.urgency === 'soon';
   const amount = a.benefit.amount_twd;
@@ -82,5 +91,6 @@ export function Opportunity({ item }: { item: Recommendation }) {
         <T size={12} color={c.muted} numberOfLines={2} ellipsizeMode="tail">{m.reason_summary}</T>}
     </Pressable>
     <View style={{ position: 'absolute', top: 4, right: 0 }}><Save item={item} /></View>
+    {children}
   </View>;
 }

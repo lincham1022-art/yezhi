@@ -4,6 +4,7 @@ import { Alert, Linking, View } from 'react-native';
 import { LABELS, markChangesSeen, useRecommendation } from '@/core';
 import { Button, Note, Page, Panel, T, s } from '@/components/Kit';
 import { Failure, Meta, Save, useDeadlineRefresh } from '@/components/Opportunity';
+import { Tracking } from '@/components/Tracking';
 import { useColors } from '@/theme';
 
 function timestamp(iso: string) {
@@ -39,6 +40,7 @@ export default function Detail() {
     {bar}
     <Meta item={item} />
     <T bold size={21}>{a.title.replace(/^\[模擬\]\s*/, '')}</T>
+    {item.saved && <Tracking key={a.id} id={a.id} />}
     <T color={c.muted}>{source.publisher || source.site}  ·  {source.published_at?.slice(0, 10) || '發布日未提供'}</T>
     <Panel>
       <T bold color={m.countdown.urgency === 'urgent' || m.countdown.urgency === 'soon' ? c.warm : c.ink} size={16}>{a.deadline_at ? timestamp(a.deadline_at) + ' 截止' : '公告未列明截止時間'}</T>
