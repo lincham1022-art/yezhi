@@ -65,6 +65,8 @@ function General({ initial, save }: { initial: NonSensitiveProfile; save: (p: No
     <View style={s.wrap}>{([['any', '不限'], ['solo', '個人'], ['team', '組隊']] as const).map(([team, label]) =>
       <Button key={team} label={label} active={prefs.team === team}
         onPress={() => set({ ...p, preferences: { ...prefs, team } })} />)}</View>
+    <Field label="AI 需求描述（選填）" value={p.free_text} change={free_text => set({ ...p, free_text })} />
+    <T size={13}>只填興趣與目標。請勿填寫姓名、學號、成績、身分、家庭狀況或申請紀錄。</T>
     <Button primary disabled={invalid} label="儲存一般條件" onPress={() => save({
       ...p, college: p.college?.trim() || null, department: p.department?.trim() || null, grade: grade ? Number(grade) : null,
     })} />
@@ -148,8 +150,9 @@ export default function ProfileScreen() {
       <Button label="編輯敏感條件" onPress={() => edit('sensitive')} />
     </Panel>
     <Panel>
-      <T bold size={17}>自帶 AI · 尚未開放</T>
-      <T color={c.muted}>目前使用本機規則比對。未來需先確認送出的非敏感欄位。免費 AI 服務可能將輸入用於模型改進或人工審查。</T>
+      <T bold size={17}>AI 設定</T>
+      <T color={c.muted}>選用自己的 Gemini API key 分析一般條件。送出前可逐項確認。</T>
+      <Button label="AI 設定與需求分析" onPress={() => router.push('/ai')} />
     </Panel>
     <Panel>
       <T bold size={17}>示範與隱私管理</T>
