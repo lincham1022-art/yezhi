@@ -114,6 +114,11 @@ Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究
 - **EAS Build 設定**：`mobile/eas.json` 的 `preview` profile（`distribution: internal`、`buildType: apk`）。`expo-doctor` 19/20 通過，
   唯一未過是 3 個套件小版本落後（expo 58.1.3→58.1.4、expo-notifications、expo-router），不影響打包，打包後再決定要不要升級。
   Android 通知權限 `POST_NOTIFICATIONS` 已加入 `app.json`。**尚未打包**：需要使用者登入 Expo 帳號（`npx eas-cli login` → `npx eas-cli init` → `npx eas-cli build -p android --profile preview --no-wait`）。
+- **EAS 第一次打包失敗（Install dependencies）**：`npm ci` 報 package.json 與 package-lock.json 不同步。原因：先前用 `--legacy-peer-deps` 裝 ESLint，
+  鎖定檔沒有 peer 套件，而雲端 `npm ci` 會檢查 peer。修正：`package.json` 加 `overrides: { "react-dom": "19.3.0" }`（expo-router 的 web 相依套件要求 react-dom，
+  與 react 19.3.0 版本衝突；App 在 Android 不使用 react-dom，只是對齊版本讓 npm 能解析），用不加旗標的方式重新產生完整 `package-lock.json`。
+  驗證：乾淨資料夾 `npm ci --include=dev` 通過（有無 `legacy-peer-deps` 設定都通過）、`tsc`、`expo lint`、`expo export --platform android` 全部通過。
+  `mobile/app.json` 多了 `eas init` 寫入的 `extra.eas.projectId`（正常）。
 - **追蹤單位**（pipeline `build_units.py` → `feed/units.json`、App 內建 `bundled-units.json`）：
   - 行政單位都在一般行政公告（pool_ID=1），用每則的 `org_ID` 區分：學務處 2700（84 則）、教務處 2400（30）、研發處 2900（4）、國際暨兩岸交流處 2950（6）。
   - 系所各有自己的 pool_ID（掃描 51xx 得到）：資工 5100（18 則）、企管 5110（7）、資管 5120（3）、會計資訊 5140（3）。
