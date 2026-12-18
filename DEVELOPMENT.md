@@ -56,7 +56,7 @@ D:\Programer\APP_Games
 | 7 | 靜態 JSON 發布、App 下載更新、GitHub Actions 每 6 小時更新 | ✅ | ⚠️ App 內下載更新未在手機驗證 | Pages 與 Actions 已實際運作（使用者操作成功） |
 | 8 | 本機通知（截止提醒、單位新公告） | ✅ | ⚠️ 未驗證 | 手機是否真的收到通知**未確認**；Expo Go 不支援推播（本功能只用本機通知） |
 | 8b | 追蹤單位與動態牆（8 個單位、156 則貼文） | ✅ | ⚠️ 未驗證 | |
-| 9 | EAS Build 打包 APK | ✅ | 📱 舊版 APK（d95e364）已安裝 | **最終版 APK 尚未打包**，舊版不含 7、8、8b、6b 與 12/18 的修正 |
+| 9 | EAS Build 打包 APK | ✅ | 📱 舊版 APK（d95e364）已安裝 | **v1.0 競賽版 APK 已發布**：[GitHub Release v1.0](https://github.com/lincham1022-art/yezhi/releases/tag/v1.0)（[下載 APK](https://github.com/lincham1022-art/yezhi/releases/download/v1.0/Yezhi_APK.apk)，EAS 建置 commit `5010f81`，12/18 18:13）；此版內建公告為資料品質修正之前的版本（手機連網更新後取得 Pages 上的新資料），發布後未再重新打包 |
 | 10 | 全自動爬蟲（不經 GitHub Actions 手動維護來源）、多家 AI、本機 LLM、背景自動檢查更新 | 📝 規劃中 | — | 簡報標示「規劃中」；目前更新只在 App 開啟時檢查 |
 
 Demo 主線（最優先穩定）：設定條件（資工系大三、想讀研究所、對 AI 有興趣）→ 首頁推薦 →
