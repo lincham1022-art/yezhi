@@ -284,6 +284,12 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 `AiDerivedFilters.stale === true` 代表分析後使用者又改了非敏感需求，UI 可提示「建議重新分析」。
 自帶 AI 需要網路，Expo Go 可測試。
 
+**AI 呼叫的重試與備用模型（`analyzeNeeds`、`askAboutAnnouncement` 共用）**：429、500、502、503、504、逾時（30 秒）、網路失敗 →
+同一模型自動重試 2 次（間隔 2、4 秒）；仍失敗 → 自動改用備用模型 `gemini-3.5-flash-lite`（主模型就是它時改用 `gemini-3.8-flash`），再試最多 3 次。
+401／403／400（key 問題）不重試、不換模型，直接提示更換 key。兩個函式都多一個選項 `{ onProgress?: (p: AiProgress) => void }`，
+重試或換模型前會呼叫 `onProgress`（`p.kind` = `'retrying'` | `'fallback'`，`p.message` 是可直接顯示的「AI 忙碌中，重試中…」／「AI 忙碌中，改用備用模型重試…」）。
+逾時（「AI 回應太久（超過 30 秒）」）與網路失敗（「網路連線失敗，請確認手機網路後再試」）訊息不同。`analyzeNeeds` 結果的 `model` 欄位是實際成功的模型。
+
 ### 5.6.1 問 AI：這則公告適合我嗎？（公告詳情頁，Codex 做按鈕與結果畫面）
 
 隱私（硬性）：送出的只有「這則公告的公開內容」＋「你的興趣、目標、偏好」。**不送**成績、經濟條件、特殊身分、姓名、學號、申請紀錄，
@@ -414,3 +420,4 @@ Demo 操作入口：個人中心 → 載入示範條件 → 回首頁看推薦�
 | 2026-12-18 | 1.4 | 移除模擬公告（App 只用真實公告）；`loadDemoProfile` 畫面名稱改為「載入示範條件」，需說明為示範條件、非真人資料 |
 | 2026-12-18 | 1.5 | 未設定任何資格條件時 verdict 一律 `unknown`、推薦原因改為中性文字；新增同步函式 `isProfileEmpty(profile)` |
 | 2026-12-18 | 1.6 | 新增「問 AI：這則公告適合我嗎？」§5.6.1：`getAiStatus`、`previewAdvicePayload`、`askAboutAnnouncement`、`getAnnouncementAdvice`、`clearAnnouncementAdvice`、`useAnnouncementAdvice`、`useAiStatus`、`ADVICE_REMINDER`、`LABELS.adviceFit`；型別 `AnnouncementAdvice`、`AdviceFit`、`AiStatus` |
+| 2026-12-18 | 1.7 | AI 呼叫自動重試 2 次＋備用模型；`analyzeNeeds`／`askAboutAnnouncement` 新增選項 `onProgress`；型別 `AiProgress` |

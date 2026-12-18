@@ -138,7 +138,70 @@ export function validateFilters(raw: unknown, model: string, now = new Date()): 
   };
 }
 
-/** 呼叫 Gemini（REST）。暫時性錯誤（逾時、網路、429、5xx）重試 1 次；失敗時丟出繁體中文錯誤訊息。 */
+/** 備用模型：主要模型重試仍失敗時自動改用（主要模型就是它時，改用 FALLBACK_MODEL_ALT） */
+export const FALLBACK_MODEL = 'gemini-3.5-flash-lite';
+export const FALLBACK_MODEL_ALT = 'gemini-3.8-flash';
+/** 單次請求逾時：30 秒（手機網路慢時 10 秒太短） */
+export const REQUEST_TIMEOUT_MS = 30_000;
+/** 第 1、2 次重試前的等待時間 */
+export const RETRY_DELAYS_MS = [2000, 4000];
+
+export type AiProgress = { kind: 'retrying'; message: string } | { kind: 'fallback'; message: string; model: string };
+
+type Failure = { retryable: boolean; fatal: boolean; message: string };
+
+const RETRYABLE_STATUS = new Set([429, 500, 502, 503, 504]);
+
+function isTimeout(e: unknown): boolean {
+  return e instanceof Error && (e.name === 'AbortError' || /abort|timed? ?out/i.test(e.message));
+}
+
+/** 單次請求；成功回傳解析後的 JSON，失敗丟出 Failure */
+async function once(doFetch: typeof fetch, apiKey: string, model: string, body: string, timeoutMs: number): Promise<unknown> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  let res: Response;
+  try {
+    res = await doFetch(`${ENDPOINT}/${encodeURIComponent(model)}:generateContent`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
+      body,
+      signal: controller.signal,
+    });
+  } catch (e) {
+    // 逾時（我們自己 abort）與網路中斷是兩種狀況，訊息分開
+    throw (isTimeout(e)
+      ? { retryable: true, fatal: false, message: `AI 回應太久（超過 ${Math.round(timeoutMs / 1000)} 秒），請稍後再試` }
+      : { retryable: true, fatal: false, message: '網路連線失敗，請確認手機網路後再試' }) satisfies Failure;
+  } finally {
+    clearTimeout(timer);
+  }
+  if (res.ok) {
+    const json = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
+    const text = json.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
+    try {
+      return JSON.parse(text);
+    } catch {
+      throw { retryable: true, fatal: false, message: 'AI 回傳的格式無法解讀，請稍後再試' } satisfies Failure;
+    }
+  }
+  // key 錯誤：不重試，也不換模型（換了也一樣）
+  if (res.status === 400 || res.status === 401 || res.status === 403) {
+    throw { retryable: false, fatal: true, message: 'API key 無效或沒有權限，請到 AI 設定更換 key' } satisfies Failure;
+  }
+  if (res.status === 404) throw { retryable: false, fatal: false, message: `找不到模型「${model}」` } satisfies Failure;
+  if (res.status === 429) throw { retryable: true, fatal: false, message: '已超過 API 使用額度或請求太頻繁，請稍後再試' } satisfies Failure;
+  if (RETRYABLE_STATUS.has(res.status)) throw { retryable: true, fatal: false, message: `AI 服務忙碌中（${res.status}），請稍後再試` } satisfies Failure;
+  throw { retryable: false, fatal: true, message: `AI 服務回傳錯誤（${res.status}）` } satisfies Failure;
+}
+
+/**
+ * 呼叫 Gemini（REST）。
+ *  - 429、5xx、逾時、網路失敗：同一個模型自動重試 2 次（等 2 秒、4 秒），每次重試前呼叫 onProgress（畫面顯示「AI 忙碌中，重試中…」）。
+ *  - 重試仍失敗：自動改用備用模型（再試最多 3 次），使用者不用手動換。
+ *  - 401／403／400（key 問題）：不重試，直接提示更換 key。
+ *  - 失敗時丟出繁體中文錯誤訊息；逾時與網路失敗訊息不同。
+ */
 export async function callGemini(opts: {
   apiKey: string;
   model: string;
@@ -147,46 +210,38 @@ export async function callGemini(opts: {
   timeoutMs?: number;
   /** 結構化輸出的 JSON schema；省略 = 需求分析用的 schema */
   schema?: object;
-}): Promise<unknown> {
+  onProgress?: (p: AiProgress) => void;
+  /** 測試用：取代 setTimeout 等待 */
+  sleep?: (ms: number) => Promise<void>;
+}): Promise<{ data: unknown; model: string; usedFallback: boolean }> {
   const doFetch = opts.fetchImpl ?? fetch;
+  const sleep = opts.sleep ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms)));
+  const timeoutMs = opts.timeoutMs ?? REQUEST_TIMEOUT_MS;
   const body = JSON.stringify({
     contents: [{ role: 'user', parts: [{ text: opts.prompt }] }],
     generationConfig: { temperature: 0.2, responseMimeType: 'application/json', responseJsonSchema: opts.schema ?? RESPONSE_SCHEMA },
   });
-  let lastError = 'AI 服務暫時無法使用，請稍後再試';
-  for (let attempt = 0; attempt < 2; attempt++) {
-    if (attempt > 0) await new Promise((r) => setTimeout(r, 3000));
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), opts.timeoutMs ?? 30_000);
-    let res: Response;
-    try {
-      res = await doFetch(`${ENDPOINT}/${encodeURIComponent(opts.model)}:generateContent`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': opts.apiKey },
-        body,
-        signal: controller.signal,
-      });
-    } catch (e) {
-      lastError = e instanceof Error && e.name === 'AbortError' ? '連線逾時，請確認網路後再試' : '網路連線失敗，請確認網路後再試';
-      continue;
-    } finally {
-      clearTimeout(timer);
-    }
+  const fallback = opts.model === FALLBACK_MODEL ? FALLBACK_MODEL_ALT : FALLBACK_MODEL;
+  const models = [opts.model, fallback];
+  let lastMessage = 'AI 服務暫時無法使用，請稍後再試';
 
-    if (res.ok) {
-      const json = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
-      const text = json.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
+  for (let m = 0; m < models.length; m++) {
+    if (m > 0) opts.onProgress?.({ kind: 'fallback', model: models[m], message: 'AI 忙碌中，改用備用模型重試…' });
+    for (let attempt = 0; attempt <= RETRY_DELAYS_MS.length; attempt++) {
+      if (attempt > 0) {
+        opts.onProgress?.({ kind: 'retrying', message: 'AI 忙碌中，重試中…' });
+        await sleep(RETRY_DELAYS_MS[attempt - 1]);
+      }
       try {
-        return JSON.parse(text);
-      } catch {
-        throw new Error('AI 回傳的格式無法解讀，請稍後再試');
+        return { data: await once(doFetch, opts.apiKey, models[m], body, timeoutMs), model: models[m], usedFallback: m > 0 };
+      } catch (e) {
+        const f = e as Failure;
+        if (typeof f?.message !== 'string') throw e;
+        lastMessage = f.message;
+        if (f.fatal) throw new Error(f.message);
+        if (!f.retryable) break; // 例如找不到模型：直接換下一個模型
       }
     }
-    if (res.status === 400 || res.status === 401 || res.status === 403) throw new Error('API key 無效或沒有權限，請確認 key 是否正確');
-    if (res.status === 404) throw new Error(`找不到模型「${opts.model}」，請在 AI 設定改用其他模型`);
-    if (res.status === 429) lastError = '已超過 API 使用額度，請稍後再試';
-    else if (res.status >= 500) lastError = `AI 服務暫時無法使用（${res.status}），請稍後再試`;
-    else throw new Error(`AI 服務回傳錯誤（${res.status}）`);
   }
-  throw new Error(lastError);
+  throw new Error(lastMessage);
 }

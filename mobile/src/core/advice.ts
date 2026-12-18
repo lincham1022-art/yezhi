@@ -5,7 +5,7 @@
 import * as SecureStore from 'expo-secure-store';
 import { getAiSettings } from './ai';
 import { ADVICE_SCHEMA, adviceDigest, buildAdvicePayload, buildAdvicePreview, buildAdvicePrompt, validateAdvice } from './advice-gemini';
-import { callGemini, DEFAULT_AI_MODEL } from './ai-gemini';
+import { callGemini, DEFAULT_AI_MODEL, type AiProgress } from './ai-gemini';
 import { getAnnouncement } from './announcements';
 import { API_KEY_STORE_KEY } from './config';
 import { emitChange } from './events';
@@ -41,7 +41,7 @@ export async function getAnnouncementAdvice(announcementId: string): Promise<Ann
  * 問 AI 這則公告適不適合我。已問過且沒過期（或沒要求 refresh）就直接回傳本機的回答，不再呼叫。
  * 呼叫前 UI 必須先顯示 previewAdvicePayload() 並取得使用者確認。失敗時丟出繁體中文錯誤訊息（可直接顯示）。
  */
-export async function askAboutAnnouncement(announcementId: string, options: { refresh?: boolean } = {}): Promise<AnnouncementAdvice> {
+export async function askAboutAnnouncement(announcementId: string, options: { refresh?: boolean; onProgress?: (p: AiProgress) => void } = {}): Promise<AnnouncementAdvice> {
   const cached = await getAnnouncementAdvice(announcementId);
   if (cached && !options.refresh) return cached;
 
@@ -56,8 +56,8 @@ export async function askAboutAnnouncement(announcementId: string, options: { re
   const apiKey = (await SecureStore.getItemAsync(API_KEY_STORE_KEY)) as string;
   const model = settings.model || DEFAULT_AI_MODEL;
   const today = new Date().toLocaleDateString('sv');
-  const raw = await callGemini({ apiKey, model, prompt: buildAdvicePrompt(buildAdvicePayload(a, p.nonSensitive), today), schema: ADVICE_SCHEMA });
-  const advice = validateAdvice(raw, announcementId, model, adviceDigest(a, p.nonSensitive));
+  const res = await callGemini({ apiKey, model, prompt: buildAdvicePrompt(buildAdvicePayload(a, p.nonSensitive), today), schema: ADVICE_SCHEMA, onProgress: options.onProgress });
+  const advice = validateAdvice(res.data, announcementId, res.model, adviceDigest(a, p.nonSensitive));
 
   const all = await readJson<AdviceMap>(KEYS.advice, {});
   await writeJson(KEYS.advice, { ...all, [announcementId]: advice });

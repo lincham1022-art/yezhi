@@ -6,6 +6,7 @@
  * - 只送出非敏感需求白名單（見 ai-gemini.ts buildPayload）；分析結果存回本機 profile.aiFilters。
  */
 import * as SecureStore from 'expo-secure-store';
+import type { AiProgress } from './ai-gemini';
 import { buildPayload, buildPreview, buildPrompt, callGemini, DEFAULT_AI_MODEL, validateFilters } from './ai-gemini';
 import { getOptions } from './announcements';
 import { API_KEY_STORE_KEY } from './config';
@@ -48,7 +49,7 @@ export async function previewAiPayload(): Promise<AiPayloadPreview> {
 }
 
 /** 分析非敏感需求 → 篩選條件，存回本機並回傳 */
-export async function analyzeNeeds(): Promise<AiDerivedFilters> {
+export async function analyzeNeeds(options: { onProgress?: (p: AiProgress) => void } = {}): Promise<AiDerivedFilters> {
   const settings = await getAiSettings();
   if (!settings.enabled) throw new Error('請先在 AI 設定中啟用自帶 AI');
   const apiKey = await SecureStore.getItemAsync(API_KEY_STORE_KEY);
@@ -61,8 +62,8 @@ export async function analyzeNeeds(): Promise<AiDerivedFilters> {
 
   // 只把非敏感白名單與公開的公告標籤放進 prompt
   const prompt = buildPrompt(buildPayload(profile.nonSensitive), getOptions().interests);
-  const raw = await callGemini({ apiKey, model: settings.model, prompt });
-  const filters = validateFilters(raw, settings.model);
+  const res = await callGemini({ apiKey, model: settings.model, prompt, onProgress: options.onProgress });
+  const filters = validateFilters(res.data, res.model);
 
   const latest = await getProfile();
   await replaceProfile({ ...latest, aiFilters: filters });
