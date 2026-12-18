@@ -39,7 +39,7 @@ export function Advice({ announcement, openSource }: { announcement: Announcemen
   const c = useColors();
   const saved = useAnnouncementAdvice(id);
   const [preview, setPreview] = useState<AiPayloadPreview | null>(null);
-  const [phase, setPhase] = useState<'preview' | 'sending' | null>(null);
+  const [progress, setProgress] = useState('');
   const [error, setError] = useState('');
   const lock = useRef(false);
   const focused = useRef(false);
@@ -57,7 +57,7 @@ export function Advice({ announcement, openSource }: { announcement: Announcemen
     if (lock.current || !focused.current || (confirm && (!preview || blocked))) return;
     lock.current = true;
     setError('');
-    setPhase('preview');
+    setProgress('正在檢查設定與送出內容…');
     try {
       const status = await getAiStatus();
       if (!focused.current) return;
@@ -84,19 +84,22 @@ export function Advice({ announcement, openSource }: { announcement: Announcemen
         return;
       }
       setPreview(null);
-      setPhase('sending');
-      await askAboutAnnouncement(id, { refresh: !!saved.data });
+      setProgress('正在詢問 Gemini…');
+      await askAboutAnnouncement(id, {
+        refresh: !!saved.data,
+        onProgress: ({ message }) => setProgress(message),
+      });
       saved.reload();
     } catch (e) {
       setError(e instanceof Error ? e.message : '無法取得 AI 建議，請稍後再試。');
     } finally {
       lock.current = false;
-      setPhase(null);
+      setProgress('');
     }
   }
 
   if (saved.error) return <Failure message={saved.error} retry={saved.reload} />;
-  if (saved.loading && !saved.data && !phase) return <T color={c.muted}>讀取本機 AI 回答中…</T>;
+  if (saved.loading && !saved.data && !progress) return <T color={c.muted}>讀取本機 AI 回答中…</T>;
   function cancel() {
     if (lock.current) return;
     setPreview(null);
@@ -106,21 +109,21 @@ export function Advice({ announcement, openSource }: { announcement: Announcemen
   return <View style={s.stack}>
     {saved.data && <Answer advice={saved.data} openSource={openSource} />}
     {!!error && !preview && <Note warning>{error}</Note>}
-    {phase && !preview && <View style={s.row}>
+    {!!progress && !preview && <View style={s.row}>
       <ActivityIndicator />
-      <T style={s.fill}>{phase === 'sending' ? '正在詢問 Gemini，約需 1–10 秒…' : '正在檢查設定與送出內容…'}</T>
+      <T accessibilityLiveRegion="polite" style={s.fill}>{progress}</T>
     </View>}
-    <Button primary={!saved.data} disabled={!!phase}
+    <Button primary={!saved.data} disabled={!!progress}
       label={saved.data ? '重新詢問' : '問 AI：這個適合我嗎？'} onPress={() => request(false)} />
     {preview && <Modal visible animationType="slide" onRequestClose={cancel}>
       <Page detail>
         <View style={[s.row, { flexWrap: 'wrap', justifyContent: 'space-between' }]}>
           <Heading>確認送往 Gemini 的資料</Heading>
-          <Button label="取消" onPress={cancel} disabled={!!phase} />
+          <Button label="取消" onPress={cancel} disabled={!!progress} />
         </View>
         {blocked && <>
           {preview.blocked_reasons.map((reason, i) => <Note warning key={i}>{reason}</Note>)}
-          <Button label="前往個人中心填寫興趣、目標或偏好" disabled={!!phase} onPress={() => {
+          <Button label="前往個人中心填寫興趣、目標或偏好" disabled={!!progress} onPress={() => {
             cancel();
             editNeeds();
           }} />
@@ -133,9 +136,9 @@ export function Advice({ announcement, openSource }: { announcement: Announcemen
           <View><T size={13} color={c.muted}>公告開始時間</T><T>{starts_at}</T></View>}
         <Note>{preview.notice}</Note>
         {!!error && <Note warning>{error}</Note>}
-        <Button primary label={phase ? '重新核對中…' : '確認送出並詢問'} disabled={blocked || !!phase}
+        <Button primary label={progress ? '重新核對中…' : '確認送出並詢問'} disabled={blocked || !!progress}
           onPress={() => request(true)} />
-        <Button label="取消" disabled={!!phase} onPress={cancel} />
+        <Button label="取消" disabled={!!progress} onPress={cancel} />
       </Page>
     </Modal>}
   </View>;

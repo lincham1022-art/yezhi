@@ -20,6 +20,7 @@ export default function AiSettingsScreen() {
   const [secret, setSecret] = useState('');
   const [preview, setPreview] = useState<AiPayloadPreview | null>(null);
   const [busy, setBusy] = useState(false);
+  const [progress, setProgress] = useState('');
   const [failed, setFailed] = useState(false);
   const focused = useRef(false);
   const pending = useRef(false);
@@ -30,7 +31,7 @@ export default function AiSettingsScreen() {
     Promise.all([getAiSettings(), hasApiKey()]).then(([current, present]) => {
       if (!active) return;
       setSettings(current);
-      setModel(current.model);
+      setModel(current.model === DEFAULT_AI_MODEL ? '' : current.model);
       setConfigured(present);
       setFailed(false);
     }).catch(() => { if (active) setFailed(true); });
@@ -51,6 +52,7 @@ export default function AiSettingsScreen() {
       if (focused.current) Alert.alert('操作失敗', safeMessage ?? (e instanceof Error ? e.message : '請稍後再試。'));
     } finally {
       pending.current = false;
+      setProgress('');
       setBusy(false);
     }
   }
@@ -59,10 +61,11 @@ export default function AiSettingsScreen() {
     await saveAiSettings(next);
     const current = await getAiSettings();
     setSettings(current);
-    setModel(current.model);
+    setModel(current.model === DEFAULT_AI_MODEL ? '' : current.model);
   }
 
-  const ready = settings?.enabled && configured && !secret && model === settings.model;
+  const modelChanged = (model.trim() || DEFAULT_AI_MODEL) !== (settings?.model || DEFAULT_AI_MODEL);
+  const ready = settings?.enabled && configured && !secret && !modelChanged;
   if (preview) {
     const blocked = preview.blocked_reasons.length > 0 || !preview.fields.length;
     async function confirm() {
@@ -74,7 +77,8 @@ export default function AiSettingsScreen() {
         Alert.alert('需求已更新', '請重新核對送出內容。');
         return;
       }
-      await analyzeNeeds();
+      setProgress('正在分析需求…');
+      await analyzeNeeds({ onProgress: ({ message }) => setProgress(message) });
       setPreview(null);
       if (focused.current) Alert.alert('分析完成', '篩選條件已儲存在這支手機。');
     }
@@ -86,7 +90,10 @@ export default function AiSettingsScreen() {
       <Note>{preview.notice}</Note>
       {!preview.fields.length && <Note warning>請先在個人中心填寫一般條件。</Note>}
       {preview.blocked_reasons.map(reason => <Note warning key={reason}>{reason}</Note>)}
-      {busy && <View style={s.row}><ActivityIndicator /><T style={s.fill}>分析中，約需 5–30 秒…</T></View>}
+      {busy && <View style={s.row}>
+        <ActivityIndicator />
+        <T accessibilityLiveRegion="polite" style={s.fill}>{progress || '正在核對送出內容…'}</T>
+      </View>}
       <Button primary label="確認送出並分析" disabled={blocked || busy || !ready} onPress={() => run(confirm)} />
       <Button label="取消，回到設定" disabled={busy} onPress={() => setPreview(null)} />
     </Page>;
@@ -119,10 +126,10 @@ export default function AiSettingsScreen() {
           }, '無法刪除 key，請稍後再試。') },
         ])} />}
       </View>
-      <T bold>模型</T>
+      <T bold>模型（留白使用預設值）</T>
       <TextInput accessibilityLabel="Gemini 模型" autoCapitalize="none" autoCorrect={false} editable={!busy}
         style={input} value={model} onChangeText={setModel} placeholder={DEFAULT_AI_MODEL} placeholderTextColor={c.muted} />
-      {model !== settings.model && <Button label="儲存模型" disabled={busy}
+      {modelChanged && <Button label="儲存模型" disabled={busy}
         onPress={() => run(() => save({ ...settings, model }))} />}
       <T size={13} color={c.muted}>先啟用分析並儲存 key 和模型。下一步會列出一般條件，供你確認。</T>
       <Button primary disabled={busy || !ready} label="分析我的需求" onPress={() => run(async () => {
