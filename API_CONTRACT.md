@@ -284,6 +284,31 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 `AiDerivedFilters.stale === true` 代表分析後使用者又改了非敏感需求，UI 可提示「建議重新分析」。
 自帶 AI 需要網路，Expo Go 可測試。
 
+### 5.6.1 問 AI：這則公告適合我嗎？（公告詳情頁，Codex 做按鈕與結果畫面）
+
+隱私（硬性）：送出的只有「這則公告的公開內容」＋「你的興趣、目標、偏好」。**不送**成績、經濟條件、特殊身分、姓名、學號、申請紀錄，
+也**不送**本機資格比對結果（`verdict`、推薦原因、`checks`，因為那是由敏感資料推出來的）。回答只存在本機。
+
+| 函式 | 參數 | 回傳 | 說明 |
+|---|---|---|---|
+| `getAiStatus()` | — | `Promise<AiStatus>` `{ enabled, has_key, ready }` | `ready=false` → 按鈕點下去先導向 AI 設定（`/ai`），不要直接呼叫 |
+| `previewAdvicePayload(announcementId)` | `string` | `Promise<AiPayloadPreview>` | **送出前必須先顯示**：`fields`（公告標題、摘要、截止、獎金、需繳文件、公告的申請條件；你的興趣、目標、偏好）與 `notice`。`blocked_reasons` 非空（沒填興趣／目標／偏好，或內容疑似含敏感字詞）時要顯示原因、停用送出，並引導到個人中心 |
+| `askAboutAnnouncement(id, { refresh? })` | `string`, `{refresh?: boolean}` | `Promise<AnnouncementAdvice>` | 使用者確認後才呼叫。已問過就直接回傳本機的回答，**不會再呼叫 AI**（含已過期的，`stale=true`）；`refresh:true` 才重新問。約 1–10 秒，需顯示載入中。失敗丟出繁中錯誤訊息（key 無效／額度用完／逾時／服務暫時無法使用，可直接顯示） |
+| `getAnnouncementAdvice(id)` | `string` | `Promise<AnnouncementAdvice \| null>` | 讀取已存的回答（沒問過 = null）。`stale=true` = 公告內容或你的興趣／目標／偏好改過了，要提示「資料已更新，建議重新詢問」（不會自動呼叫） |
+| `clearAnnouncementAdvice(id?)` | `string?` | `Promise<void>` | 刪除某則或全部回答（清除全部資料時會一併刪除） |
+
+Hooks：`useAnnouncementAdvice(id)`、`useAiStatus()`（`{ data, loading, error, reload }`）。常數：`ADVICE_REMINDER`、`LABELS.adviceFit`。
+
+`AnnouncementAdvice`（固定欄位）：
+- `fit`: `'good' | 'maybe' | 'poor'`，顯示用 `LABELS.adviceFit[fit]`（適合／可能適合／不太適合）＋ `fit_reason`（一句理由）。**這不是資格判定**，只看興趣、目標、偏好與公告性質，畫面上請與「資格比對」分開呈現。
+- `goal_relevance`：跟你目標的關聯。
+- `preparation`：`documents`（要準備的文件）、`steps`（申請步驟）、`deadline_note`；都只整理公告寫明的內容，沒寫就是空陣列。
+- `reminder`：固定提醒文字（不是 AI 產生）：資格請以本機比對結果和原始公告為準——**畫面必須顯示**。
+- `generated_at`、`model`、`stale`。
+
+建議流程：詳情頁按鈕「問 AI：這個適合我嗎？」→ `getAiStatus()`（未就緒 → AI 設定）→ 顯示 `previewAdvicePayload` 預覽並確認 → `askAboutAnnouncement` → 顯示結果；之後進詳情頁用 `useAnnouncementAdvice` 直接顯示已存的回答與「重新詢問」。
+Gemini 免費方案的輸入可能被用於改進產品，`notice` 已包含，需完整顯示。
+
 ### 5.7 通知與常數
 
 | 函式 | 參數 | 回傳 | 說明 | 狀態 |
@@ -388,3 +413,4 @@ Demo 操作入口：個人中心 → 載入示範條件 → 回首頁看推薦�
 | 2026-12-17 | 1.3 | `refreshFeed()` 完成；`RefreshResult` 新增選填 `new_posts`、`updated`；下載後的新貼文會觸發追蹤單位通知 |
 | 2026-12-18 | 1.4 | 移除模擬公告（App 只用真實公告）；`loadDemoProfile` 畫面名稱改為「載入示範條件」，需說明為示範條件、非真人資料 |
 | 2026-12-18 | 1.5 | 未設定任何資格條件時 verdict 一律 `unknown`、推薦原因改為中性文字；新增同步函式 `isProfileEmpty(profile)` |
+| 2026-12-18 | 1.6 | 新增「問 AI：這則公告適合我嗎？」§5.6.1：`getAiStatus`、`previewAdvicePayload`、`askAboutAnnouncement`、`getAnnouncementAdvice`、`clearAnnouncementAdvice`、`useAnnouncementAdvice`、`useAiStatus`、`ADVICE_REMINDER`、`LABELS.adviceFit`；型別 `AnnouncementAdvice`、`AdviceFit`、`AiStatus` |

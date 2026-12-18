@@ -15,6 +15,7 @@ export const KEYS = {
   tracking: 'tracking',
   follows: 'follows',
   unitsCache: 'units_cache',
+  advice: 'announcement_advice',
   aiSettings: 'ai_settings',
   notificationSettings: 'notification_settings',
 } as const;

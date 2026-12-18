@@ -46,6 +46,8 @@ export {
   useUnitStates,
   useUnitFeed,
   useNotificationSettings,
+  useAnnouncementAdvice,
+  useAiStatus,
   useNow,
   useCountdown,
   type AsyncState,
@@ -65,6 +67,8 @@ export {
 } from './notifications';
 export { getAiSettings, saveAiSettings, setApiKey, hasApiKey, deleteApiKey, previewAiPayload, analyzeNeeds, clearAiFilters } from './ai';
 export { DEFAULT_AI_MODEL, AI_PRIVACY_NOTICE } from './ai-gemini';
+export { getAiStatus, previewAdvicePayload, askAboutAnnouncement, getAnnouncementAdvice, clearAnnouncementAdvice } from './advice';
+export { ADVICE_REMINDER } from './advice-gemini';
 export { subscribe } from './events';
 
 

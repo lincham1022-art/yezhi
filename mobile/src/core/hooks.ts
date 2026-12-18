@@ -6,10 +6,11 @@ import { getFeedInfo, getRecommendation, getRecommendations, getSaved, getUpcomi
 import { subscribe } from './events';
 import { getCountdown } from './countdown';
 import { getProfile } from './profile';
+import { getAiStatus, getAnnouncementAdvice } from './advice';
 import { getNotificationSettings } from './notifications';
 import { getTracking } from './tracking';
 import { getUnitFeed, getUnitStates } from './units';
-import type { Countdown, FeedInfo, NotificationSettings, Profile, Recommendation, TrackingItem, UnitFeedItem, UnitFeedOptions, UnitState } from './types';
+import type { AiStatus, AnnouncementAdvice, Countdown, FeedInfo, NotificationSettings, Profile, Recommendation, TrackingItem, UnitFeedItem, UnitFeedOptions, UnitState } from './types';
 
 export interface AsyncState<T> {
   data: T;
@@ -122,4 +123,13 @@ export function useUnitFeed(options: UnitFeedOptions = {}): AsyncState<UnitFeedI
 
 export function useNotificationSettings(): AsyncState<NotificationSettings | null> {
   return useCoreQuery<NotificationSettings | null>(getNotificationSettings, null, []);
+}
+
+/** 這則公告的 AI 建議（沒問過 = null；`stale` = 公告或需求改過） */
+export function useAnnouncementAdvice(id: string): AsyncState<AnnouncementAdvice | null> {
+  return useCoreQuery<AnnouncementAdvice | null>(() => getAnnouncementAdvice(id), null, [id]);
+}
+
+export function useAiStatus(): AsyncState<AiStatus | null> {
+  return useCoreQuery<AiStatus | null>(getAiStatus, null, []);
 }

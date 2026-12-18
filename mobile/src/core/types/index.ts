@@ -465,3 +465,43 @@ export interface UnitsFeed {
   units: (FollowableUnit & { source: { pool_ID: number; org_ID: string | null } })[];
   posts: UnitPost[];
 }
+
+// ─────────────────────────────────────────────
+// 7. 問 AI：這則公告適合我嗎？（選用，自帶 AI key）
+// ─────────────────────────────────────────────
+
+export type AdviceFit = 'good' | 'maybe' | 'poor';
+
+/** AI 對單一公告的建議。只根據公告公開內容與使用者的非敏感需求（興趣、目標、偏好），存在本機。 */
+export interface AnnouncementAdvice {
+  announcement_id: string;
+  /** 適合度（只看興趣、目標、偏好與公告性質，不是資格判定） */
+  fit: AdviceFit;
+  /** 一句話理由 */
+  fit_reason: string;
+  /** 跟你目標的關聯，例如「可以當研究所推甄的作品」 */
+  goal_relevance: string;
+  preparation: {
+    /** 需要準備的文件（來自公告） */
+    documents: string[];
+    /** 申請步驟（來自公告） */
+    steps: string[];
+    /** 截止日提醒，例如「12/18 23:00 前要繳交」 */
+    deadline_note: string;
+  };
+  /** 固定提醒文字（不是 AI 產生）：資格請以本機比對結果和原始公告為準 */
+  reminder: string;
+  generated_at: string;
+  model: string;
+  /** 產生時的輸入指紋（公告內容＋使用者非敏感需求），用來判斷是否過期 */
+  input_digest: string;
+  /** true = 公告內容或你的需求改過了，這份建議可能不準，建議重新詢問 */
+  stale: boolean;
+}
+
+export interface AiStatus {
+  enabled: boolean;
+  has_key: boolean;
+  /** enabled && has_key；false 時 UI 引導使用者到 AI 設定 */
+  ready: boolean;
+}

@@ -145,11 +145,13 @@ export async function callGemini(opts: {
   prompt: string;
   fetchImpl?: typeof fetch;
   timeoutMs?: number;
+  /** 結構化輸出的 JSON schema；省略 = 需求分析用的 schema */
+  schema?: object;
 }): Promise<unknown> {
   const doFetch = opts.fetchImpl ?? fetch;
   const body = JSON.stringify({
     contents: [{ role: 'user', parts: [{ text: opts.prompt }] }],
-    generationConfig: { temperature: 0.2, responseMimeType: 'application/json', responseJsonSchema: RESPONSE_SCHEMA },
+    generationConfig: { temperature: 0.2, responseMimeType: 'application/json', responseJsonSchema: opts.schema ?? RESPONSE_SCHEMA },
   });
   let lastError = 'AI 服務暫時無法使用，請稍後再試';
   for (let attempt = 0; attempt < 2; attempt++) {

@@ -56,6 +56,12 @@ export const LABELS = {
     normal: '尚有時間',
     none: '無截止日',
   } satisfies Record<Urgency, string>,
+  /** 「問 AI」的適合度 */
+  adviceFit: {
+    good: '適合',
+    maybe: '可能適合',
+    poor: '不太適合',
+  } satisfies Record<'good' | 'maybe' | 'poor', string>,
   verdict: {
     eligible: '符合資格',
     likely: '可能符合',
