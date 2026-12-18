@@ -184,6 +184,10 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 - 否則有 `manual`（`other_conditions`）→ `likely`。
 - 否則 → `eligible`。
 - `CriterionCheck.sensitive = true` 的項目（成績、經濟、身分），UI 可標示「🔒 僅在本機比對」。
+- **還沒填任何判斷資格需要的條件**（學院、科系、學制、年級、成績、經濟條件、特殊身分全是空的；興趣、目標、偏好不算）時，
+  `isProfileEmpty(profile)` 為 true：`verdict` 一律 `unknown`（顯示「資料不足」，**不得顯示「符合」或「可能符合」**），
+  `reason_summary` = 「尚未設定條件，無法判斷是否符合」，分數 20。已填部分條件時，維持「你符合：…（另有 N 項需自行確認，M 項資料未填）」。
+- UI：`isProfileEmpty(profile)`（`@/core`，同步）為 true 時，首頁最上方顯示「設定你的條件，才能看到適合你的機會」，點了進個人中心。
 
 ### 4.2 分數（score）
 
@@ -383,3 +387,4 @@ Demo 操作入口：個人中心 → 載入示範條件 → 回首頁看推薦�
 | 2026-12-17 | 1.2 | 追蹤單位與動態牆（§5.8.1）：`getUnits`、`getUnitStates`、`followUnit`、`unfollowUnit`、`setUnitNotify`、`getUnitFeed`、`markUnitPostsSeen`、`useUnitStates`、`useUnitFeed`；本機通知（§5.7）：`getNotificationSettings`、`saveNotificationSettings` 完成，新增 `sendTestNotification`、`getScheduledReminders`、`onNotificationTap`、`useNotificationSettings`；新增型別 `FollowableUnit`、`UnitPost`、`UnitState`、`UnitFeedItem`、`UnitFeedOptions` |
 | 2026-12-17 | 1.3 | `refreshFeed()` 完成；`RefreshResult` 新增選填 `new_posts`、`updated`；下載後的新貼文會觸發追蹤單位通知 |
 | 2026-12-18 | 1.4 | 移除模擬公告（App 只用真實公告）；`loadDemoProfile` 畫面名稱改為「載入示範條件」，需說明為示範條件、非真人資料 |
+| 2026-12-18 | 1.5 | 未設定任何資格條件時 verdict 一律 `unknown`、推薦原因改為中性文字；新增同步函式 `isProfileEmpty(profile)` |

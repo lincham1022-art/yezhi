@@ -141,6 +141,16 @@ function eligibilityChecks(a: Announcement, p: Profile): CriterionCheck[] {
   return checks;
 }
 
+/**
+ * 還沒填任何「判斷資格需要的條件」（學院、科系、學制、年級、成績、經濟條件、特殊身分）。
+ * 這時不能說「符合」或「可能符合」，只能說資料不足。興趣、目標、偏好不影響資格判定，所以不算。
+ */
+export function isProfileEmpty(p: Profile | null | undefined): boolean {
+  if (!p) return true;
+  const n = p.nonSensitive, s = p.sensitive;
+  return !n.college && !n.department && !n.degree && n.grade == null && s.avg_score == null && s.economic_status == null && s.identities == null;
+}
+
 function verdictOf(checks: CriterionCheck[]): EligibilityVerdict {
   if (checks.some((c) => c.status === 'not_met')) return 'ineligible';
   if (checks.some((c) => c.status === 'unknown')) return 'unknown';
@@ -153,7 +163,9 @@ const BASE_SCORE: Record<Exclude<EligibilityVerdict, 'ineligible'>, number> = { 
 // ── 主函式 ────────────────────────────────────
 export function matchAnnouncement(a: Announcement, p: Profile, now: Date = new Date()): MatchResult {
   const checks = eligibilityChecks(a, p);
-  const verdict = verdictOf(checks);
+  const noCriteria = isProfileEmpty(p);
+  const base = verdictOf(checks);
+  const verdict: EligibilityVerdict = noCriteria && base !== 'ineligible' ? 'unknown' : base;
   const countdown = getCountdown(a.deadline_at, now);
   const ns = p.nonSensitive;
 
@@ -256,6 +268,8 @@ export function matchAnnouncement(a: Announcement, p: Profile, now: Date = new D
     reason_summary = `不符合：${failed.join('、')}`;
   } else if (countdown.urgency === 'expired') {
     reason_summary = '已截止';
+  } else if (noCriteria) {
+    reason_summary = '尚未設定條件，無法判斷是否符合';
   } else {
     const top = reasons.filter((r) => r.type !== 'preference').slice(0, 4);
     if (top.length < 4) top.push(...preferenceReasons.slice(0, 4 - top.length));

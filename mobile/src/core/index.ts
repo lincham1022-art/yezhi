@@ -17,6 +17,7 @@ import { MOCK_PROFILE } from '../mock/demo.mock';
 export * from './types';
 export { LABELS, gradeLabel } from './labels';
 export { getCountdown } from './countdown';
+export { isProfileEmpty } from './matching';
 export {
   getAnnouncements,
   getAnnouncement,

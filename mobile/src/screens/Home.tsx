@@ -1,7 +1,7 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Pressable, View } from 'react-native';
-import { getImportantChanges, useProfile, useRecommendations, useUpcomingDeadlines } from '@/core';
+import { getImportantChanges, isProfileEmpty, useProfile, useRecommendations, useUpcomingDeadlines } from '@/core';
 import type { Recommendation } from '@/core/types';
 import { Heading, Note, Page, T, s } from '@/components/Kit';
 import { Failure, Opportunity, openDetail, useDeadlineRefresh } from '@/components/Opportunity';
@@ -42,6 +42,10 @@ export default function Home() {
         <T size={13} color={c.muted}>{profile.data?.updated_at ? '調整條件' : '設定條件'}  ›</T>
       </Pressable>
     </View>
+    {profile.data && isProfileEmpty(profile.data) && <Pressable accessibilityRole="button" onPress={() => router.navigate('/profile')}
+      style={{ minHeight: 44, justifyContent: 'center' }}>
+      <T size={14} bold color={c.green}>設定你的條件，才能看到適合你的機會  ›</T>
+    </Pressable>}
     <T size={13} color={c.muted} style={{ marginBottom: 4 }}>
       {recommended.error || upcoming.error ? '部分公告讀取失敗' :
         recommended.loading && !recommended.data.length ? '讀取中…' :
