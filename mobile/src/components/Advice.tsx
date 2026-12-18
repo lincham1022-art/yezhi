@@ -1,12 +1,13 @@
 import { router, useFocusEffect } from 'expo-router';
-import { useCallback, useRef, useState } from 'react';
+import { useCallback, useEffect, useEffectEvent, useRef, useState } from 'react';
 import { ActivityIndicator, Modal, View } from 'react-native';
 import {
   ADVICE_REMINDER, askAboutAnnouncement, getAiStatus, getProfile, LABELS, previewAdvicePayload, useAnnouncementAdvice,
 } from '@/core';
 import type { AiPayloadPreview, Announcement, AnnouncementAdvice } from '@/core/types';
 import { useColors } from '@/theme';
-import { Button, Heading, Note, Page, Panel, T, s } from './Kit';
+import { Button, Heading, Note, Page, T, s } from './Kit';
+import { PostActions } from './Post';
 import { Failure } from './Opportunity';
 
 function editNeeds() {
@@ -16,7 +17,7 @@ function editNeeds() {
 function Answer({ advice, openSource }: { advice: AnnouncementAdvice; openSource: () => void }) {
   const c = useColors();
   const { documents, steps, deadline_note } = advice.preparation;
-  return <Panel>
+  return <View style={[s.stack, { paddingTop: 12, borderTopWidth: 1, borderColor: c.line }]}>
     <T bold size={17}>AI 適合度建議 · {LABELS.adviceFit[advice.fit]}</T>
     <T color={c.muted} size={12}>本機回答 · {advice.generated_at.slice(0, 10)} · {advice.model}</T>
     {advice.stale && <Note warning>過期 · 資料已更新，建議重新詢問</Note>}
@@ -31,10 +32,13 @@ function Answer({ advice, openSource }: { advice: AnnouncementAdvice; openSource
     <T>{deadline_note || '公告未列明截止時間，請核對原文。'}</T>
     <Note>{ADVICE_REMINDER}</Note>
     <Button label="查看原始公告  ↗" onPress={openSource} />
-  </Panel>;
+  </View>;
 }
 
-export function Advice({ announcement, openSource }: { announcement: Announcement; openSource: () => void }) {
+export function Advice({ announcement, openSource, autoPreview, bookmarked }: {
+  announcement: Announcement; openSource: () => void; autoPreview: boolean;
+  bookmarked: boolean;
+}) {
   const { id, starts_at } = announcement;
   const c = useColors();
   const saved = useAnnouncementAdvice(id);
@@ -98,8 +102,19 @@ export function Advice({ announcement, openSource }: { announcement: Announcemen
     }
   }
 
-  if (saved.error) return <Failure message={saved.error} retry={saved.reload} />;
-  if (saved.loading && !saved.data && !progress) return <T color={c.muted}>讀取本機 AI 回答中…</T>;
+  // 貼文上的詢問圖示只開預覽，已存的答案直接顯示，永不自動送出。
+  const handled = useRef(false);
+  const startPreview = useEffectEvent(() => {
+    if (handled.current || !focused.current) return;
+    handled.current = true;
+    if (!saved.data) void request(false);
+  });
+  useEffect(() => {
+    if (!autoPreview || saved.loading || saved.error) return;
+    const frame = requestAnimationFrame(() => startPreview());
+    return () => cancelAnimationFrame(frame);
+  }, [autoPreview, saved.loading, saved.error]);
+
   function cancel() {
     if (lock.current) return;
     setPreview(null);
@@ -107,14 +122,17 @@ export function Advice({ announcement, openSource }: { announcement: Announcemen
   }
 
   return <View style={s.stack}>
+    <PostActions id={id} title={announcement.title} url={announcement.source.url} saved={bookmarked}
+      busy={saved.loading || !!saved.error || !!progress} ask={() => request(false)} />
+    {saved.error && <Failure message={saved.error} retry={saved.reload} />}
+    {saved.loading && !saved.data && !progress && <T color={c.muted}>讀取本機 AI 回答中…</T>}
     {saved.data && <Answer advice={saved.data} openSource={openSource} />}
     {!!error && !preview && <Note warning>{error}</Note>}
     {!!progress && !preview && <View style={s.row}>
       <ActivityIndicator />
       <T accessibilityLiveRegion="polite" style={s.fill}>{progress}</T>
     </View>}
-    <Button primary={!saved.data} disabled={!!progress}
-      label={saved.data ? '重新詢問' : '問 AI：這個適合我嗎？'} onPress={() => request(false)} />
+    {saved.data && <Button disabled={!!progress || saved.loading} label="重新詢問" onPress={() => request(false)} />}
     {preview && <Modal visible animationType="slide" onRequestClose={cancel}>
       <Page detail>
         <View style={[s.row, { flexWrap: 'wrap', justifyContent: 'space-between' }]}>
