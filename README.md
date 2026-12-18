@@ -1,4 +1,4 @@
-最新 APK（EAS 雲端建置，2026-12-18 建置，連結 2027-01-01 前有效）：https://expo.dev/artifacts/eas/mWAOnUtjk9Gp4FiYzvxKkyMU5Aa0sKamM8cl07TdhrU.apk
+最新 APK（GitHub Release v1.0，91 MB）：https://github.com/lincham1022-art/yezhi/releases/download/v1.0/Yezhi_APK.apk
 
 # 葉知（暫定）— AI 校園機會媒合 App
 
