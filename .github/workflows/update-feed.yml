@@ -31,7 +31,7 @@ env:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     defaults:
       run:
         working-directory: pipeline
@@ -50,7 +50,8 @@ jobs:
       - name: 擷取公告
         run: |
           python scrape_dyu.py --pool 1 --since "$FEED_SINCE" --limit 80
-          for pool in 5100 5110 5120 5140; do
+          # 系所與公告分類的 pool_ID 由 list_pools.py 提供（pipeline/inputs/department_pools.json）
+          for pool in $(python list_pools.py); do
             python scrape_dyu.py --pool "$pool" --since "$FEED_SINCE" --limit 40
           done
 
@@ -68,7 +69,7 @@ jobs:
       - name: 產生 feed
         run: |
           python build_feed.py --since "$FEED_SINCE"
-          python build_units.py --since "$FEED_SINCE"
+          python build_units.py --since "$FEED_SINCE" --feed-only
 
       # build_* 也會寫 App 內建資料；內建資料只在發版時更新，這裡還原
       - name: 提交資料變更

@@ -38,13 +38,22 @@ OFFICES = [
     ("dyu-office-2900", "研究發展處", "研發處", "2900"),
     ("dyu-office-2950", "國際暨兩岸交流處", "國際處", "2950"),
 ]
-DEPARTMENTS = [
-    # (id, 名稱, 簡稱, pool_ID)
-    ("dyu-dept-5100", "資訊工程學系", "資工系", 5100),
-    ("dyu-dept-5110", "企業管理學系", "企管系", 5110),
-    ("dyu-dept-5120", "資訊管理學系", "資管系", 5120),
-    ("dyu-dept-5140", "會計資訊學系", "會計資訊系", 5140),
+# 公告分類（不是單位，但同樣是公開的公告池，學生會想追蹤）：(id, 名稱, 簡稱, pool_ID)
+BOARDS = [
+    ("dyu-board-4", "徵才／工讀公告", "徵才工讀", 4),
+    ("dyu-board-21", "新生獎學金訊息", "新生獎學金", 21),
 ]
+# 系所清單：pipeline/inputs/department_pools.json（由 pool_ID 探測得到，只含實際存在的 pool）
+DEPT_FILE = ROOT / "inputs" / "department_pools.json"
+
+
+def short_name(name: str) -> str:
+    return name.replace("學士學位學程", "學程").replace("學系", "系")
+
+
+def load_departments() -> list[tuple[str, str, str, int]]:
+    rows = json.loads(DEPT_FILE.read_text(encoding="utf-8"))
+    return [(f"dyu-dept-{r['pool']}", r["name"], short_name(r["name"]), int(r["pool"])) for r in rows]
 
 
 def post_url(msg_id: int, pool: int) -> str:
@@ -68,6 +77,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--since", default="2026-08-01")
     ap.add_argument("--until", default=str(date.today()))
+    ap.add_argument("--feed-only", action="store_true", help="只寫 feed/units.json，不動 App 內建資料")
     args = ap.parse_args()
     since, until = date.fromisoformat(args.since), date.fromisoformat(args.until)
 
@@ -84,12 +94,22 @@ def main() -> None:
         posts += [to_post(i, uid, 1, opportunity_ids) for i in mine]
         print(f"  {name}：{len(mine)} 則")
 
-    for uid, name, short, pool in DEPARTMENTS:
-        units.append({"id": uid, "name": name, "short_name": short, "kind": "department", "source": {"pool_ID": pool, "org_ID": None}})
-        items = S.fetch_list(since, until, pool)
+    skipped = []
+    for uid, name, short, pool, kind in [*[(*d, "department") for d in load_departments()], *[(*b, "office") for b in BOARDS]]:
+        try:
+            items = S.fetch_list(since, until, pool)
+        except Exception as e:  # noqa: BLE001  單一單位失敗不影響其他單位
+            print(f"  ✗ {name}（pool {pool}）擷取失敗：{e}")
+            skipped.append(name)
+            continue
         mine = [i for i in items if args.since.replace("-", "/") <= i["update"][:10] <= str(until).replace("-", "/")]
-        posts += [to_post(i, uid, pool, opportunity_ids) for i in mine]
         print(f"  {name}（pool {pool}）：{len(mine)} 則")
+        if not mine:
+            continue  # 這個學期沒有任何公告的單位不列入（有公告後下次更新會自動出現）
+        units.append({"id": uid, "name": name, "short_name": short, "kind": kind, "source": {"pool_ID": pool, "org_ID": None}})
+        posts += [to_post(i, uid, pool, opportunity_ids) for i in mine]
+    if skipped:
+        print("失敗而略過的單位：", "、".join(skipped))
 
     # 同一則公告可能同時發布在多個單位（例如兩個系所聯合公告）：每個單位各保留一筆，
     # App 的動態牆合併顯示時會依貼文 id 去重
@@ -109,7 +129,7 @@ def main() -> None:
         "units": units,
         "posts": uniq,
     }
-    for path in OUT_PATHS:
+    for path in OUT_PATHS[:1] if args.feed_only else OUT_PATHS:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     linked = sum(1 for p in uniq if p["announcement_id"])
