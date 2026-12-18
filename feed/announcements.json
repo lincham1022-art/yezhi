@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T16:31:30+08:00",
+  "generated_at": "2026-12-18T17:40:22+08:00",
   "is_mock": false,
   "note": "真實公告：擷取自大葉大學公開公告頁面與使用者提供的公告檔案，由 AI（Gemini）解析成結構化資料。AI 解析可能有誤，請以原始公告為準。",
   "announcements": [
@@ -4029,7 +4029,9 @@
       "eligibility": {
         "departments": null,
         "colleges": null,
-        "grades": null,
+        "grades": [
+          1
+        ],
         "degrees": [
           "bachelor",
           "master"
@@ -4977,7 +4979,6 @@
         "departments": null,
         "colleges": null,
         "grades": [
-          3,
           4
         ],
         "degrees": [
