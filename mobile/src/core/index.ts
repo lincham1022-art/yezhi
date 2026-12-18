@@ -93,7 +93,8 @@ export async function clearAllData(): Promise<void> {
 }
 
 /**
- * 【開發／Demo 用】載入模擬的 Demo 人物（資工系大三、想讀研究所、對 AI 有興趣、不想面試）。
+ * 【Demo 用】載入「示範條件」（資工系大三、想讀研究所、對 AI 有興趣、不想面試、平均 85 分）。
+ * 這是示範用的條件，不是真人資料。
  * 會覆寫目前的個人資料。正式畫面請勿預設呼叫。
  */
 export async function loadDemoProfile(): Promise<void> {

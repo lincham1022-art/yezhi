@@ -2,11 +2,9 @@
  * 公告資料、推薦、收藏（App 內部的公告資料庫）。負責人：Claude Code
  *
  * 資料來源優先順序：遠端快取（refreshFeed 下載過的）＞ 內建真實資料（data/bundled-feed.json）
- * 模擬資料（mock/announcements.mock.json）依 INCLUDE_MOCK_DEFAULT 混入，且一律 is_mock=true。
+ * 只使用真實公告（12/18 起移除模擬公告）；is_mock 欄位保留為格式相容，目前一律為 false。
  */
-import { INCLUDE_MOCK_DEFAULT } from './config';
 import bundledJson from './data/bundled-feed.json';
-import mockJson from '../mock/announcements.mock.json';
 import { emitChange } from './events';
 import { matchAnnouncement } from './matching';
 import { getProfile } from './profile';
@@ -15,7 +13,6 @@ import { ensureTracking, removeTracking } from './tracking';
 import type { Announcement, AnnouncementFeed, FeedInfo, Recommendation, SearchFilters } from './types';
 
 const BUNDLED = bundledJson as unknown as AnnouncementFeed;
-const MOCK = mockJson as unknown as AnnouncementFeed;
 
 let feedCache: { feed: AnnouncementFeed; source: FeedInfo['source'] } | null = null;
 let savedCache: Set<string> | null = null;
@@ -36,10 +33,7 @@ function byPublishedDesc(a: Announcement, b: Announcement) {
 
 export async function getAnnouncements(): Promise<Announcement[]> {
   const { feed } = await loadFeed();
-  const real = feed.announcements;
-  const ids = new Set(real.map((a) => a.id));
-  const mock = INCLUDE_MOCK_DEFAULT ? MOCK.announcements.filter((a) => !ids.has(a.id)) : [];
-  return [...real, ...mock].sort(byPublishedDesc);
+  return [...feed.announcements].sort(byPublishedDesc);
 }
 
 export async function getAnnouncement(id: string): Promise<Announcement | null> {
@@ -185,7 +179,7 @@ export async function searchAnnouncements(query: string, filters: SearchFilters 
 
 // ── 表單選項 ──────────────────────────────────
 export function getOptions(): { colleges: string[]; departments: { college: string | null; name: string }[]; interests: string[] } {
-  const all = [...BUNDLED.announcements, ...(INCLUDE_MOCK_DEFAULT ? MOCK.announcements : [])];
+  const all = BUNDLED.announcements;
   const colleges = new Set<string>();
   const departments = new Set<string>();
   const tagCount = new Map<string, number>();

@@ -1,18 +1,15 @@
 /**
- * 【模擬資料】Demo 用的模擬公告與模擬個人檔案
+ * 【示範資料】Demo 用的示範條件（不是真人資料）。模擬公告已於 12/18 移除，App 只使用真實公告。
  *
  * 負責人：Claude Code
- * 媒合結果請用 @/core 的 getRecommendations() 等函式即時計算（已移除手寫的 MOCK_MATCHES）。
- * Demo 人物可用 @/core 的 loadDemoProfile() 載入到本機。
+ * 媒合結果請用 @/core 的 getRecommendations() 等函式即時計算。
+ * 示範條件可用 @/core 的 loadDemoProfile() 載入到本機（畫面上顯示為「載入示範條件」）。
  */
-import type { AnnouncementFeed, Profile } from '@/core/types';
-import feedJson from './announcements.mock.json';
+import type { Profile } from '@/core/types';
 
 export const IS_MOCK = true as const;
 
-export const MOCK_FEED = feedJson as AnnouncementFeed;
-
-/** Demo 主線人物（模擬）：資工系大三、想讀研究所、對 AI 有興趣、不想面試 */
+/** 示範條件（模擬，非真人）：資工系大三、想讀研究所、對 AI 有興趣、不想面試 */
 export const MOCK_PROFILE: Profile = {
   sensitive: {
     name: null,

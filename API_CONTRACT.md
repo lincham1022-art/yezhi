@@ -345,16 +345,17 @@ Android 13 以上要使用者同意通知權限；不同意就不提醒。
 **新公告通知的限制（如實標示）**：通知是在「公告資料更新後發現新貼文」時發出。目前 App 使用內建資料，**更新機制（靜態 JSON 下載）尚未做**，
 所以現在只有發布新版 App 或之後接上下載更新時，才會有新公告通知；截止提醒不受影響。簡報請標示「新公告通知：規劃中（資料更新機制完成後啟用）」。
 
-### 5.9 模擬資料與 Demo 人物
+### 5.9 示範條件（Demo）
 
-唯讀函式與 hooks 已可使用（12/16）。目前資料 = 內建真實公告（尚未放入）＋ 8 則模擬公告
-（`src/mock/announcements.mock.json`，涵蓋各類別、已截止、無截止日、有異動、各種資格）。
+**12/18 起 App 只使用真實公告**：內建資料 = 真實公告（`core/data/bundled-feed.json`），已移除模擬公告（`announcements.mock.json` 已刪除），
+`FeedInfo.mock_count` 恆為 0、`Announcement.is_mock` 恆為 false（欄位保留為格式相容，UI 的「模擬」標示不會再出現）。
+真實開放中的機會只有 3 則左右，各畫面需要有合理的空狀態文字。
 
 | 函式 | 說明 | 狀態 |
 |---|---|---|
-| `loadDemoProfile()` | 【開發／Demo 用】把模擬 Demo 人物（資訊學院資工系大三、平均 85、想讀研究所、對 AI 與程式設計有興趣、不想面試）寫入本機個人資料 | ✅ |
+| `loadDemoProfile()` | 【Demo 用】把「示範條件」（資訊學院資工系大三、平均 85、想讀研究所、對 AI 與程式設計有興趣、不想面試）寫入本機個人資料。這是示範用的條件，不是真人資料，畫面上要說明；會覆寫目前的個人資料 | ✅ |
 
-Demo 操作入口：個人中心 → 載入模擬人物 → 回首頁看推薦（原 `src/app/index.tsx` 驗證頁已由 Codex 的分頁路由取代）。
+Demo 操作入口：個人中心 → 載入示範條件 → 回首頁看推薦（原 `src/app/index.tsx` 驗證頁已由 Codex 的分頁路由取代）。
 
 ---
 
@@ -381,3 +382,4 @@ Demo 操作入口：個人中心 → 載入模擬人物 → 回首頁看推薦�
 | 2026-12-16 | 1.1 | 收藏與追蹤：`getTracking`／`updateTracking` 完成、`getSaved` 排序改為未截止 → 無截止日 → 已截止；新增 `useTracking`、`useNow`、`useCountdown`。自帶 AI §5.6 全部完成；`AiPayloadPreview` 新增 `blocked_reasons`、`AiDerivedFilters` 新增選填 `stale`；新增 `clearAiFilters`、`DEFAULT_AI_MODEL`、`AI_PRIVACY_NOTICE` |
 | 2026-12-17 | 1.2 | 追蹤單位與動態牆（§5.8.1）：`getUnits`、`getUnitStates`、`followUnit`、`unfollowUnit`、`setUnitNotify`、`getUnitFeed`、`markUnitPostsSeen`、`useUnitStates`、`useUnitFeed`；本機通知（§5.7）：`getNotificationSettings`、`saveNotificationSettings` 完成，新增 `sendTestNotification`、`getScheduledReminders`、`onNotificationTap`、`useNotificationSettings`；新增型別 `FollowableUnit`、`UnitPost`、`UnitState`、`UnitFeedItem`、`UnitFeedOptions` |
 | 2026-12-17 | 1.3 | `refreshFeed()` 完成；`RefreshResult` 新增選填 `new_posts`、`updated`；下載後的新貼文會觸發追蹤單位通知 |
+| 2026-12-18 | 1.4 | 移除模擬公告（App 只用真實公告）；`loadDemoProfile` 畫面名稱改為「載入示範條件」，需說明為示範條件、非真人資料 |

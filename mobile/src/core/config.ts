@@ -3,9 +3,6 @@
  */
 import Constants from 'expo-constants';
 
-/** 是否把模擬公告混入資料（真實公告足夠後改為 false，或由設定頁切換） */
-export const INCLUDE_MOCK_DEFAULT = true;
-
 /**
  * 靜態 JSON 發布網址（GitHub Pages）。寫在 app.json 的 expo.extra.feedBaseUrl，
  * 例如 "https://<帳號>.github.io/<repo>"（結尾不加斜線）。未設定 = 只用內建資料，不連網下載。

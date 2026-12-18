@@ -156,13 +156,13 @@ export default function ProfileScreen() {
     </Panel>
     <Panel>
       <T bold size={17}>示範與隱私管理</T>
-      <T>模擬人物為資工系大三，對 AI 有興趣，目標是升學。</T>
-      <Button disabled={busy} label="載入模擬人物" onPress={() => Alert.alert('載入模擬人物？',
-        '將覆寫本機的一般與敏感條件，包含模擬成績 85 分。', [
-          { text: '取消', style: 'cancel' }, { text: '確認覆寫', onPress: () => apply(loadDemoProfile, '已載入模擬人物，可回首頁查看推薦。') },
+      <T>示範條件：資工系大三、對 AI 有興趣、目標是升學、平均 85 分。這是示範用的條件，不是真人資料，用來快速看到推薦效果（例如錄製展示）。</T>
+      <Button disabled={busy} label="載入示範條件" onPress={() => Alert.alert('載入示範條件？',
+        '這是示範用的條件，不是真人資料。將覆寫本機的一般與敏感條件（包含示範成績 85 分）。', [
+          { text: '取消', style: 'cancel' }, { text: '確認覆寫', onPress: () => apply(loadDemoProfile, '已載入示範條件，可回首頁查看推薦。') },
         ])} />
       <Button disabled={busy} label="清除全部本機資料" onPress={() => Alert.alert('確定清除全部本機資料？',
-        '個人條件、收藏、設定與快取將被移除，無法復原。內建模擬公告仍會顯示。', [
+        '個人條件、收藏、設定與快取將被移除，無法復原。', [
           { text: '取消', style: 'cancel' }, { text: '清除', style: 'destructive', onPress: () => apply(clearAllData, '已清除本機資料。') },
         ])} />
     </Panel>

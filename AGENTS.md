@@ -11,8 +11,8 @@
 
 - Codex 負責：`mobile/src/screens/`、`mobile/src/components/`、`mobile/src/theme/`、
   `mobile/assets/ui/`、`mobile/src/app/` 中 `_layout.tsx`（根）以外的路由檔。
-- UI 只能從 `@/core` 匯入函式與 hooks、從 `@/core/types` 匯入型別（唯讀函式已可用，資料含 8 則模擬公告）。
-  Demo 人物用 `loadDemoProfile()` 載入；各函式實作狀態見 API_CONTRACT.md §5。
+- UI 只能從 `@/core` 匯入函式與 hooks、從 `@/core/types` 匯入型別（唯讀函式已可用，資料為真實公告，已沒有模擬公告）。
+  示範條件（非真人資料）用 `loadDemoProfile()` 載入，畫面上叫「載入示範條件」；各函式實作狀態見 API_CONTRACT.md §5。
 - 不修改 `mobile/src/core/`、`mobile/src/mock/`、`pipeline/`、`feed/`、`package.json`、`app.json`、`tsconfig.json`。
   需要新套件或改共用檔，寫在 DEVELOPMENT.md「變更請求」。
 - `design/` 是舊版參考（v0.1），不屬於正式專案。

@@ -68,7 +68,7 @@ export default function Home() {
     </View>
     {list.error ? <Failure message={list.error} retry={list.reload} /> :
       list.data.length ? list.data.map(item => <Opportunity key={item.announcement.id} item={item} />) :
-      <Note>{list.loading ? '讀取中…' : soon ? '近期沒有即將截止的公告。' : '目前沒有推薦，試試調整條件或到探索查看所有公告。'}</Note>}
+      <Note>{list.loading ? '讀取中…' : soon ? '近期沒有即將截止的公告。' : profile.data?.updated_at ? '目前沒有符合條件且尚未截止的機會，到探索可以查看所有公告，或追蹤處室與系所，有新公告時才不會錯過。' : '還沒有設定條件，到個人中心填寫後會列出適合你的機會；也可以先到探索查看所有公告。'}</Note>}
     <Pressable accessibilityRole="button" onPress={() => router.navigate('/explore')} style={{ paddingVertical: 14 }}>
       <T color={c.muted} style={{ textAlign: 'center' }}>探索全部公告  ›</T>
     </Pressable>
