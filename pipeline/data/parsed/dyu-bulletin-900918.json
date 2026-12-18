@@ -1,0 +1,169 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-900918",
+    "is_mock": false,
+    "title": "徵件：2027縫隙計畫KMFA：IN-BETWEEN",
+    "category": "competition",
+    "summary": "高雄市立美術館舉辦「2027縫隙計畫KMFA：IN-BETWEEN」園區空間藝術徵件，邀請具中華民國國籍、年滿18至40歲之大專院校學生或個人/團隊投件，徵求回應場域特質之環境藝術創作，每組展出作品經費為新台幣40萬元，線上報名及紙本寄送截止日期至2027年4月30日17時止。",
+    "highlights": [
+      "每組展出作品經費新台幣40萬元",
+      "徵求空間藝術與環境藝術創作",
+      "對象限年滿18至40歲之大專院校學生或個人",
+      "截止日為2027年4月30日17:00"
+    ],
+    "tags": [
+      "空間藝術",
+      "環境藝術",
+      "藝術創作",
+      "設計",
+      "高美館"
+    ],
+    "deadline_at": "2027-04-30T17:00:00+08:00",
+    "deadline_text": "即日起至2027年4月30日（星期五）17時00分止，以完成線上報名程序及郵寄紙本資料至高雄市立美術館時間為準",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": 400000,
+      "text": "每組展出作品經費為新台幣 40 萬元（含稅）"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "具中華民國國籍",
+        "年滿18歲以上、40歲以下（1987年後出生者）",
+        "具大專院校學生身分，或符合上述條件成員所組成之公司組織",
+        "個人名義報名，或 2 人以上（含）、6 人以內（含）組隊參加"
+      ],
+      "source_text": "具中華民國國籍，年滿18歲以上、40歲以下之個人、就讀大專院校學生身分，或符合上述條件成員所組成之公司組織。"
+    },
+    "requirements": {
+      "interview": true,
+      "online": true,
+      "team_size": {
+        "min": 1,
+        "max": 6
+      },
+      "documents": [
+        "報名表（附件1）",
+        "計畫書電子檔一式（包含藝術主題及創意表現、經費預算表、執行進度表、管理維護計畫、提案者簡歷）",
+        "指導老師聲明書（附件3，若為在校學生且有指導者須繳交）",
+        "授權代表同意書（附件4）",
+        "入選作品切結書（附件5）",
+        "授權代表人身分證正反影印本一式"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "attachments": [
+      {
+        "type": "pdf",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDA2OC8xNjUzNDYucGRm",
+        "name": "高雄市立美術館函",
+        "parsed": true
+      },
+      {
+        "type": "pdf",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDA2OC8xNjUzNDcucGRm",
+        "name": "《2027 縫隙計畫 KMFA : In-Between》徵件簡章",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900918&pool_ID=5070&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 5070）",
+      "publisher": "AI創新設計學士學位學程",
+      "published_at": "2026-12-15",
+      "fetched_at": "2026-12-18T14:10:53+08:00"
+    },
+    "contact": "聯絡人：彭惠苓\neMail：\namy@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 5131, 5141",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:25:49+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "徵件：2027縫隙計畫KMFA：IN-BETWEEN\n\n高雄市立美術館舉辦「2027縫隙計畫KMFA：IN-BETWEEN」園區空間藝術徵件活動，\r\n惠請協助公告並轉知學生踴躍參與。\n\n【附件：高雄市立美術館函】\n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n裝 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n訂 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n線 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n第 1 頁，共 2 頁\n高雄市立美術館 函\n地址：高雄市鼓山區美術館路80號\n承辦單位：高雄市立美術館公共藝術專案\n小組\n承辦人：王學翎\n電話：07-5550331 分機348\n電子信箱：wcelinexx@kmfa.gov.tw\n受文者：大葉大學造形藝術系\n發文日期：中華民國115年12月14日\n發文字號：高市美典字第11570353600號\n速別：普通件\n密等及解密條件或保密期限：\n附件：2027縫隙計畫KMFA：IN-BETWEEN徵件文宣、簡章及附件各乙份 \n(2582020_11570353600_1_ATTACH1.pdf、2582020_11570353600_1_ATTACH2.\npdf、2582020_11570353600_1_ATTACH3.jpg)\n主旨：本館舉辦「2027縫隙計畫KMFA：IN-BETWEEN」園區空間藝\n術徵件活動，惠請貴系協助公告並轉知學生踴躍參與，請\n查照。\n說明：\n一、為活化美術館園區空間、推動城市美學，鼓勵藝術創作者\n以創新思維回應場域特質，特舉辦「2027縫隙計畫KMFA：\nIN-BETWEEN」園區空間藝術徵件活動。為擴大徵件參與，\n特函請貴系協助公告，並惠予轉知符合資格之在學學生踴\n躍報名。\n二、徵件內容說明如下：\n(一)活動名稱：高雄市立美術館園區空間藝術徵件「2027縫\n隙計畫KMFA：IN-BETWEEN」。\n(二)徵件時間：即日起至116年4月30日（星期五）17時00分\n止。\n(三)徵件對象：具中華民國國籍，年滿18歲以上、40歲以下\n檔　　號:\n保存年限:\n7\n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n裝 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n訂 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n線 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n第 2 頁，共 2 頁\n之個人、就讀大專院校學生身分，或符合上述條件成員\n所組成之公司組織。貴系在學學生符合參加資格，歡迎\n踴躍投件。\n(四)收件方式：請於截止日前完成線上報名程序\n（https://forms.gle/SihCJp88ThVhdLgJ9），逾期恕不\n受理。\n(五)作品位置場勘說明會：116年2月19日（星期五）上午10\n時，於本館行政區入口集合，有意參加者敬請準時出\n席。\n三、詳細活動辦法及報名表單請參閱活動簡章（如附件），或 \n至高雄市立美術館官方網站查詢。\n四、如有疑問，請洽公共藝術專案小組王小姐，電話：07-\n5550331轉分機348，電子郵件：wcelinexx@kmfa.gov.tw\n正本：國立清華大學藝術與設計學系、國立清華大學藝術學院學士班、國立清華大學科\n技藝術研究所、國立臺灣師範大學美術學系、國立成功大學藝術研究所、國立成\n功大學科技藝術碩士學位學程、國立陽明交通大學應用藝術研究所、國立高雄師\n範大學美術學系、國立高雄師範大學跨領域藝術研究所、國立彰化師範大學美術\n學系、國立嘉義大學視覺藝術學系、國立東華大學藝術與設計學系、國立臺北藝\n術大學新媒體藝術學系、國立臺北藝術大學美術學系、國立臺北藝術大學藝術跨\n域研究所、國立臺灣藝術大學雕塑學系、國立臺灣藝術大學美術學系、國立臺東\n大學美術產業學系、國立臺南藝術大學建築藝術研究所、國立臺南藝術大學應用\n藝術研究所、國立臺南藝術大學造形藝術研究所、國立臺南大學視覺藝術與設計\n學系、國立臺北教育大學藝術與造形設計學系、國立臺中教育大學美術學系、國\n立屏東大學視覺藝術學系、國立屏東大學新媒體創意應用碩士學位學程、東海大\n學美術學系、輔仁大學學校財團法人輔仁大學應用美術學系、輔仁大學學校財團\n法人輔仁大學藝術與文化創意學士學位學程、中國文化大學美術學系、元智大學\n藝術與設計學系、大葉大學造形藝術系、大葉大學設計暨藝術學院碩士班、華梵\n學校財團法人華梵大學美術與文創學系、義守大學視覺藝術與設計學系、龍華科\n技大學文化創意與數位媒體設計系、長榮大學美術學系、玄奘大學藝術與創意設\n計學系、玄奘大學藝術設計學院碩士班、台南家專學校財團法人台南應用科技大\n學美術系、臺北市立大學視覺藝術學系\n副本：本館公共藝術專案小組38\n\n【附件：《2027 縫隙計畫 KMFA : In-Between》徵件簡章】\n高雄市立美術館 \n1 \n \n高雄市立美術館園區空間藝術徵件 \n《2027 縫隙計畫 KMFA : In-Between》 \n壹、 徵件理念 \n「縫隙」於藝術語境中隱喻著：邊緣、滲透、呼吸空間、連結、未定義的場域或打破僵局\n的可能性。高雄市立美術館以推動當代藝術發展及鏈結在地文化場域美學，並建構藝術\n教育實驗場為核心使命，逐步擴大展演形式與公共空間實踐。 \n高美館藝術＋生態文化園區是城市的呼吸毛孔，作為館方拓展藝術實踐場域的新嘗試，\n辦理之「2027 縫隙計畫 KMFA : In-Between」徵件，將視野延伸至館體周邊公共空間，\n鼓勵年輕藝術家以實驗性、探索性環境藝術創作，以「重新觀看的方式」開啟美術館隱\n匿場域的「邊界空間」對話，將「縫隙」轉化為光線進入館園區「環境美學」的通道，暗\n示藝術的「中介」啟動「藝術介入城市」，銜接一座城市美術館成為觀看世界的一個開\n口。 \n本徵件計畫以高美館建築周邊及園區內外的公共空間為主要場域，徵求全國藝術與設計\n相關領域之創作者，鼓勵新銳世代以「縫隙」作為創作概念，回應美術館建築、環境與空\n間身體的中介經驗，甚至呼應高雄城市環境氣候特質的關係，發展具場域意識與空間持\n續生成關係網絡的藝術實踐。 \n「縫隙計畫」關注作品與空間之間的關係生成，將藝術視為一種回應場域的行動對話。\n作品不僅作為被觀看的對象，而是在特定空間條件中回應日夜光線、環境氛圍與觀者行\n走狀態的變化，與建築尺度、環境紋理與人的移動路徑形成對話，進而開啟新的視角與\n感知經驗。透過細微而具實驗性的創作行為，縫隙轉化為促發偶遇、引導詮釋與延展公\n共想像的場所。\n                                                                    高雄市立美術館 \n2 \n \n貳、 展出地點及說明 \n本徵件計畫係以高美館館體周邊為本次整體展出範圍；惟主辦單位得視整體規劃及徵件\n狀況調整。 \n \n①行政區入口左側 ②行政區左側小丘（一組多件） \n  \n\n                                                                    高雄市立美術館 \n3 \n \n③本館入口右側河岸步道 \n \n④河邊步道及階梯兩側草皮 \n \n⑤本館 B1 右側戶外空間樓梯下口 \n  \n\n                                                                    高雄市立美術館 \n4 \n \n⑥本館 B1 右側中庭綠廊 \n  \n⑦三秌茶屋入口廣場區 \n  \n\n                                                                    高雄市立美術館 \n5 \n \n參、 徵件說明： \n一、 徵件時程 \n徵件期間 即日起至 2027 年 4 月 30 日（五）17:00 止，以完成線上報名程\n序及郵寄紙本資料至高雄市立美術館時間為準，逾期恕不受理。 \n線上報名網址：https://forms.gle/SihCJp88ThVhdLgJ9 \n場勘 作品位置場勘說明 暫定 2 月 19 日上午 10 點於高美館行政區入\n口（時間若異動，以主辦單位最新公告為準） \n審查 初審公告 6 月底（暫定） \n決選公告 7 月底前（暫定） \n簽約 議價簽約 8 月初（暫定） \n作品安裝完成 開展 3 日前完成 \n驗收 開展 3 日前 \n展出期間 預計展期為 2027 年 11 月 5 日至 2028 年 4 月 4 日。實際展出\n期間會依主辦單位視狀況進行調整並通知。 \n二、 徵件類別及計畫執行經費 \n1. 每組展出作品經費為新台幣 40 萬元（含稅），詳見建議展出地點說明①~⑦。 \n2. 本提案經費以新台幣為計算基準，實際核定金額將依評選結果及議價程序決定，調\n整幅度以不超過原提案金額為限。主辦單位視個別提案之可發展性與創意性，調整\n作品量體或件數之權利。 \n3. 徵件類別：創作形式、內容、媒材不拘，例如大型藝術裝置、科技藝術創作、互動\n裝置等。 \n4. 每位（組）提案者可同時提出不同多區點提案計畫，唯每區需提供個別裝訂獨立單\n案提案計畫書。\n                                                                    高雄市立美術館 \n6 \n \n三、 提案計畫書 \n1. 初審僅受理線上投件，須將報名表（附件 1）、計畫書（附件 2）電子檔一式及相\n關報名資料電子檔，上傳至「報名資料上傳表單」並填寫相關表單資訊，表單會自\n動傳送回條，確認是否上傳與報名成功。 \n2. 繳交內容 （請參考附件製作計畫書所需內容，並將資料合成一份 PDF 電子檔，以\n一份檔案上傳），附件相關資料內容如下： \n(1)、 報名表（附件 1）。 \n(2)、 計畫書電子檔一式。（請依據附件 2 所提供之計畫書範本進行參考與撰\n寫。）內容須包含： \nI. 藝術主題及創意表現：作品主題構想及理念、選擇設置地點、設計圖說\n及安裝說明、夜間照明計畫與景觀配合計畫、作品說明牌文字…等。 \nII. 經費預算表 \nIII. 執行進度表 \nIV. 管理維護計畫 \nV. 提案者簡歷 \n(3)、 申請單位若為在校學生且有指導老師者，報名時須繳交指導老師聲明書\n（附件 3），無則免提供。 \n(4)、 作品如係共同創作，需推舉 1 名授權代表人（作品入選後以授權代表人跟\n機關進行議價簽約），惟需填寫授權代表同意書（附件 4）。 ※此表個人\n或團隊為單位報名皆須檢附。 \n(5)、 入選作品切結書（附件 5）。 \n(6)、 授權代表人身分證正反影印本一式。 \n四、 投件資格 \n1. 個人：具中華民國國籍、大專院校學生身份、年滿 18 歲以上、40 歲以下（1987\n年後出生者），得以個人名義報名；或 2 人以上（含）、6 人以內（含）組隊參加。 \n2. 公司組織：負責人需為 40 歲以下（1987 年後出生者）之政府核准登記或立案之公\n司、法人、社團組織、學校系所、獨資或合夥事業。\n                                                                    高雄市立美術館 \n7 \n \n五、 評選說明 \n1. 初審 \n由委員合議選出若干提案組進入決選。 \n2. 決選評分指標 \n項\n次 評選項目 評選說明 比 重 \n1 \n創作理念與規劃構想 \n創意性、空間特質、藝術表現、實驗性、\n公共性、可參與對話性 \n \n35% \n2 \n施作可行性評估 \n製作說明及公共安全性:含 1.技術工法、2.\n材料、3.照明需求、4 .其他  \n25% \n3 維護管理計畫及經費\n分配 \n安全維護管理說明、經費預估與分配合理\n性 \n20% \n4 \n創作實績 \n計畫主要成員、相關創作實績、學歷、經\n歷 \n10% \n5 簡報答詢 答詢內容完整性與合理性 10% \n1. 審查方式 \n本計畫採兩階段審查制度，由主辦單位組成審查委員會進行評選，實際創作經費評審團\n得視投件件數和提案作品情形酌予增減。 \n(1)、 初審：針對提案者提交之報名表、計畫書及相關附件進行評選。評選結果公\n告後入選進入第二階段之提案者，需依據評審委員建議意見調整修正計畫內\n容，於決選會議時簡報修正計畫。 \n(2)、 決選：通過第一階段審查之提案者，需配合主辦單位安排之審查會議，親自\n出席進行提案簡報與現場答詢。若因不可抗力因素無法親自到場，應於審查\n會議五個工作日前提出申請，經主辦單位同意後，得委由代理人出席參與審\n查。\n                                                                    高雄市立美術館 \n8 \n \n2. 評審公告 \n評審結果預定於決選會議後一周內公告於活動網站，由專人通知後續事宜。入選者需於\n主辦單位指定日期前完成契約用印，並寄回主辦單位（以郵戳為憑），逾期視同放棄。若\n無法執行、或任何其他原因棄權，由備取遞補。※註：時間若有異動，以主辦單位最新公\n告為準。 \n3. 計畫執行經費給付方式 \n預計採三期撥款（實際撥款時程及比例以雙方合約內容為準）。 \n 第一期：雙方完成簽約且入選者提交評審團要求之補充文件及執行期程後，撥付 55%。 \n 第二期：入選者於開展 3 日（俟主辦單位通知）前完成作品，並於開展前通過主辦\n單位驗收後，撥付 40%。 \n 第三期：作品撤場完成後提供成果報告書且無待解決事項後，撥付 5%。 \n肆、 入選作品展出完畢撤展程序 \n一、 展後需由提案者（單位）自行拆卸撤除。  \n二、 撤展日期：「縫隙計畫」展出結束日次日起 7 日內。  \n三、 作品應於期限內撤展，逾時未撤除者視同放棄，後續相關處理作品所產生之費用\n及罰鍰（廢棄物），須由入選者（單位）自行負擔，並不得提出異議。 \n伍、 提案要求 \n一、 作品須為原創性創作，內容需呼應本計畫徵件理念。創作者可依據概念發展，自由\n決定創作形式、媒材組合與作品件數。鼓勵運用創新材料、在地特色媒材或環境友\n善科技材質進行創作。照明計畫應採用節能光源，禁止使用蠟燭、電池供電，並避\n免採用鹵素燈具。 \n二、 依據展出位置特性，作品可採地面放置、懸掛或其他合適方式呈現。電力供應由主\n辦單位統籌提供電源（交流電 220V），創作者需提供作品總耗電瓦數，並預留電\n源線材至指定接電點。若作品需使用非 220V 電壓，請自備變壓設備。使用交流轉\n直流電時，直流端須加裝保險絲或保護裝置。 \n三、 考量戶外開放場域的視覺效果，建議作品具備一定規模以利辨識。創作者可依實際\n設計需求彈性調整尺寸比例，並參照附件各基地環境說明，作品可為單件或多件組\n合形式。 \n                                                                    高雄市立美術館 \n9 \n \n四、 提案作品應同步考量結構安全，構造形式及固定方式應考量場地現況，必要時應由\n結構技師簽證，並視作品尺寸依規定申請臨時展演建物許可，電路整理、防水、防\n漏電處理等必要時，應請專業人員協助，以維用電安全，前述相關費用皆由提案者\n支應。 \n五、 本計畫為戶外展示，材質選用應考量高雄地區氣候條件，包括日曬、降雨、強風及\n濕度變化等因素。作品應具備堅固耐用、不易損壞，並預先規劃維護管理方式。 \n六、 避免影響基地現有設施結構、外觀。佈卸展過程中如有破壞，應無條件儘速修復，\n該費用應包含於計畫執行費用內，不另支付。 \n七、 應配合活動場地原有設備管線系統。 \n八、 如作品損壞，請於 72 小時內至現場進行作品檢查，評估作品狀況。 \n \n                                                                    高雄市立美術館 \n10 \n \n陸、 重要注意事項 \n一、 提案計畫須為原創並符合著作財產權、著作人格權之相關規定，無抄襲、仿冒、\n涉及政黨政治、損及善良風俗及損害主辦單位名譽等情事；如有違反，經查證屬\n實，將取消資格並追回已撥付之經費。若造成第三者之權益損失，入選者應自負\n相關法律責任。 \n二、 提案者不得以虛偽不實之文件、資料報名參加。 \n三、 提案者（單位）應依主辦單位所通知日期完成相關程序，若無故不依時限辦理\n者，則以棄權論。 \n四、 提本活動不受理有販售行為之提案作品。 \n五、 本徵件所含稅務自然人、團體、各類事業稅率皆有不同，獲選團隊須自行評估\n之。獲選團隊不得以分包廠商就其分包部份具有者替代簽約。 \n六、 基於公共安全考量，本館與評選委員對於獲選提案保留修改權，並需經「細部規\n劃設計審議會議」通過後執行。 \n七、 提案者應仔細研讀並充分遵守本活動各項規定。 \n八、 入選提案者（單位）所提成果報告之著作所有權屬主辦單位所有。 \n九、 主辦單位對於入選作品送件內容之相關資料，擁有非營利性研究、攝影、宣傳、\n印刷、圖片刊登、公開展覽及播送之權利。 \n十、 主辦單位保留異動本提案徵件辦法之權力；相關事項如有疑義或其他未盡事宜，\n依其他相關法令或由主辦單位解釋之。 \n十一、 如有任何問題，請聯繫：07-5550331 ext. 348，wcelinexx@kmfa.gov.tw，王\n小姐。 \n柒、 附件 \n附件 1、徵選報名表 \n附件 2、計畫書範本格式 \n附件 3、指導老師聲明書 \n附件 4、授權代表同意書 \n附件 5、入選作品切結書  \n                                                                    高雄市立美術館 \n11 \n \n高雄市立美術館園區空間藝術徵件計畫 \n2027 KMFA Spatial Art Open Call: In-Between \n \nI. Curatorial Concept (徵件理念) \nIn the context of contemporary art, the \"Gap\" (or Interstice) serves as a \nmetaphor for margins, osmosis, breathing spaces, connections, undefined \nterritories, or the potential to break through a deadlock. The Kaohsiung \nMuseum of Fine Arts (KMFA) is dedicated to fostering the development of \ncontemporary art and weaving the aesthetics of local cultural sites. With a \ncore mission to construct an experimental field for art education, KMFA \ncontinuously expands the possibilities of exhibition forms and public space \npractices. \nThe KMFA Art & Ecology Park acts as the \"breathing pores\" of the city. As a \nnew endeavor to expand the realm of artistic practice, the \"2027 KMFA In-\nBetween Project\" extends its vision to the peripheral public spaces \nsurrounding the museum. We invite emerging artists to engage in \nexperimental and exploratory environmental art creation. By proposing \n\"ways of re-seeing,\" the project seeks to initiate dialogues within the \n\"border spaces\" of the museum's hidden areas. It aims to transform these \n\"gaps\" into channels for light to enter the \"environmental aesthetics\" of the \npark, suggesting art as a medium to activate \"artistic intervention in the \ncity,\" and bridging the urban museum as an aperture for viewing the world. \nThis open call focuses on the public spaces surrounding the KMFA \narchitecture and within the park/campus. We invite creators from art and \ndesign fields nationwide to utilize the concept of the \"Gap/In-Between\" as \na creative point of departure. Artists are encouraged to respond to the \nintermediary experiences of the museum architecture, the environment, \nand the spatial body. furthermore, proposals should resonate with the \nclimatic characteristics of Kaohsiung, developing artistic practices that \npossess site-consciousness and generate continuous spatial networks. \nThe \"In-Between Project\" focuses on the generative relationship between \nthe artwork and the space, viewing art as an active dialogue responding to \nthe site. The work is not merely an object to be gazed upon; rather, it \n                                                                    高雄市立美術館 \n12 \n \nresponds to specific spatial conditions—changes in sunlight and \nmoonlight, environmental atmosphere, and the walking state of the viewer. \nIt forms a dialogue with architectural scales, environmental textures, and \nhuman movement paths, thereby opening up new perspectives and \nperceptual experiences. Through subtle and experimental creative acts, the \n\"gap\" is transformed into a locus that triggers serendipitous encounters, \nguides interpretation, and extends public imagination.",
+    "content_hash": "9ec0dc79aa196774",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "competition",
+    "summary": "高雄市立美術館舉辦「2027縫隙計畫KMFA：IN-BETWEEN」園區空間藝術徵件，邀請具中華民國國籍、年滿18至40歲之大專院校學生或個人/團隊投件，徵求回應場域特質之環境藝術創作，每組展出作品經費為新台幣40萬元，線上報名及紙本寄送截止日期至2027年4月30日17時止。",
+    "highlights": [
+      "每組展出作品經費新台幣40萬元",
+      "徵求空間藝術與環境藝術創作",
+      "對象限年滿18至40歲之大專院校學生或個人",
+      "截止日為2027年4月30日17:00"
+    ],
+    "tags": [
+      "空間藝術",
+      "環境藝術",
+      "藝術創作",
+      "設計",
+      "高美館"
+    ],
+    "deadline_at": "2027-04-30T17:00:00+08:00",
+    "deadline_text": "即日起至2027年4月30日（星期五）17時00分止，以完成線上報名程序及郵寄紙本資料至高雄市立美術館時間為準",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": 400000,
+      "text": "每組展出作品經費為新台幣 40 萬元（含稅）"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "具中華民國國籍",
+        "年滿18歲以上、40歲以下（1987年後出生者）",
+        "具大專院校學生身分，或符合上述條件成員所組成之公司組織",
+        "個人名義報名，或 2 人以上（含）、6 人以內（含）組隊參加"
+      ],
+      "source_text": "具中華民國國籍，年滿18歲以上、40歲以下之個人、就讀大專院校學生身分，或符合上述條件成員所組成之公司組織。"
+    },
+    "requirements": {
+      "interview": true,
+      "online": true,
+      "team_size": {
+        "min": 1,
+        "max": 6
+      },
+      "documents": [
+        "報名表（附件1）",
+        "計畫書電子檔一式（包含藝術主題及創意表現、經費預算表、執行進度表、管理維護計畫、提案者簡歷）",
+        "指導老師聲明書（附件3，若為在校學生且有指導者須繳交）",
+        "授權代表同意書（附件4）",
+        "入選作品切結書（附件5）",
+        "授權代表人身分證正反影印本一式"
+      ]
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

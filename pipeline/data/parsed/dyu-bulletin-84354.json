@@ -1,0 +1,153 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84354",
+    "is_mock": false,
+    "title": "《實習機會》國立海洋生物博物館訂於116年1月4日至116年1月29日辦理寒假實習活 動",
+    "category": "internship",
+    "summary": "國立海洋生物博物館辦理116年寒假實習活動，實習期間自116年1月4日至1月29日，提供36名實習名額，不提供薪資及保險。校內申請截止日為115年10月30日止。",
+    "highlights": [
+      "實習期間：116年1月4日至1月29日",
+      "提供36名實習名額，可申請館內住宿",
+      "實習為無薪實務學習課程須自備保險",
+      "校內申請截止日為115年10月30日"
+    ],
+    "tags": [
+      "實習",
+      "海洋生物",
+      "博物館",
+      "寒假實習"
+    ],
+    "deadline_at": "2025-10-30T23:59:00+08:00",
+    "deadline_text": "115年10月30日（星期五）前以紙本公文函復本館（以郵戳為憑）",
+    "starts_at": "2027-01-04T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "提供館內住宿選項（住宿費1,800元及押金500元）及寶貴的實務學習經驗"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "本館將依錄取條件、實習組室志願序、自傳內容及相關學經歷等條件審核",
+        "錄取學生須由學校提供保險證明"
+      ],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": false,
+      "team_size": null,
+      "documents": [
+        "申請暨自傳履歷表",
+        "學校保險證明（錄取後繳交）"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "study_abroad"
+    ],
+    "attachments": [
+      {
+        "type": "doc",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMDYzMi8xNjE3NjIub2R0",
+        "name": "116寒假實習生需求調查表",
+        "parsed": false
+      },
+      {
+        "type": "doc",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMDYzMi8xNjE3NjMub2R0",
+        "name": "受理大專院校學生申請寒假實習作業須知",
+        "parsed": false
+      },
+      {
+        "type": "doc",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMDYzMi8xNjE3NjQub2R0",
+        "name": "寒假實習生申請暨自傳履歷表",
+        "parsed": false
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84354&pool_ID=4&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 4）",
+      "publisher": "學生事務處",
+      "published_at": "2026-09-18",
+      "fetched_at": "2026-12-18T14:15:32+08:00"
+    },
+    "contact": "聯絡人：陳美伶\neMail：\nlynnchen@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1241",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:21:30+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫截止時刻，預設為當日 23:59"
+      ]
+    },
+    "raw_text": "《實習機會》國立海洋生物博物館訂於116年1月4日至116年1月29日辦理寒假實習活 動\n\n一、實習期間：116年1月4日至1月29日，共20日（160小時，扣除例假日）。實習期間事假超過3日者，視同實習成績不合格，並函知學校處理。\r\n二、申請方式：請貴校彙整學生「申請暨自傳履歷表」，於115年10月30日（星期五）前以紙本公文函復本館（以郵戳為憑，逾期不受理）。\r\n三、實習名額：共36名，提供館內住宿，住宿費1,800元及押金500元，亦可選擇住宿自理。\r\n四、實習性質：本實習為實務經驗學習課程，不提供薪資、津貼及實習期間保險；錄取學生須由學校提供保險證明。\r\n五、錄取方式：本館將依錄取條件、實習組室志願序、自傳內容及相關學經歷等條件審核，預計於115年11月27日（星期五）前於本館官網公告錄取名單，未錄取者不另行通知。\r\n六、實習體驗營：訂於115年10月17日（星期六）上午10時辦理，內容包含組室工作介紹及實習場域導覽。有意申請實習者請於115年9月30日（二）前完成線上報名；錄取後未出席者，將斟酌影響後續實習錄取資格。\r\n七、檢附「受理大專院校學生申請寒暑假實習作業須知」、「寒假實習生申請暨自傳履歷表」及「116年寒假實習生需求一覽表」各1份。",
+    "content_hash": "2101499437f2906f",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "internship",
+    "summary": "國立海洋生物博物館辦理116年寒假實習活動，實習期間自116年1月4日至1月29日，提供36名實習名額，不提供薪資及保險。校內申請截止日為115年10月30日止。",
+    "highlights": [
+      "實習期間：116年1月4日至1月29日",
+      "提供36名實習名額，可申請館內住宿",
+      "實習為無薪實務學習課程須自備保險",
+      "校內申請截止日為115年10月30日"
+    ],
+    "tags": [
+      "實習",
+      "海洋生物",
+      "博物館",
+      "寒假實習"
+    ],
+    "deadline_at": "2025-10-30T23:59:00+08:00",
+    "deadline_text": "115年10月30日（星期五）前以紙本公文函復本館（以郵戳為憑）",
+    "starts_at": "2027-01-04T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "提供館內住宿選項（住宿費1,800元及押金500元）及寶貴的實務學習經驗"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "本館將依錄取條件、實習組室志願序、自傳內容及相關學經歷等條件審核",
+        "錄取學生須由學校提供保險證明"
+      ],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": false,
+      "team_size": null,
+      "documents": [
+        "申請暨自傳履歷表",
+        "學校保險證明（錄取後繳交）"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "study_abroad"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫截止時刻，預設為當日 23:59"
+    ]
+  }
+}

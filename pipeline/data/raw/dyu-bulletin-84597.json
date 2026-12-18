@@ -1,0 +1,38 @@
+{
+  "id": "dyu-bulletin-84597",
+  "source": {
+    "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84597&pool_ID=5011&isHidden=1&goBack=1",
+    "site": "大葉大學校園公告（pool 5011）",
+    "publisher": "機械與自動化工程學系",
+    "published_at": "2026-10-02",
+    "fetched_at": "2026-12-18T14:09:14+08:00"
+  },
+  "list_title": "賀榮獲「2026 台灣創新技術博覽會發明競賽」銀獎",
+  "guessed_category": "competition",
+  "title": "賀榮獲「2026 台灣創新技術博覽會發明競賽」銀獎",
+  "valid_from": "2026-10-02",
+  "valid_to": "2027-10-31",
+  "body": "查看原圖\n大葉大學機械與自動化工程學系師生榮獲2026 台灣創新技術博覽會發明競賽銀獎\r\nTeachers and students from the Department of Mechanical and Automation Engineering, Da-Yeh University won the Silver Medal Award in the invention competition at the 2026 Taiwan Innotech Expo.",
+  "contact": "聯絡人：林淑紛\neMail：\nme5010@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 2101",
+  "attachments": [
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=84597&pool_ID=5011&isHidden=1&img=file/A0240/162344.jpg",
+      "name": "查看原圖",
+      "parsed": false,
+      "local_path": "cache/attachments/84597_0.html",
+      "mime": "text/html"
+    },
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/file/A0240/162344.jpg",
+      "name": "內文圖片",
+      "parsed": false,
+      "local_path": "cache/attachments/84597_1.jpeg",
+      "mime": "image/jpeg"
+    }
+  ],
+  "raw_text": "賀榮獲「2026 台灣創新技術博覽會發明競賽」銀獎\n\n查看原圖\n大葉大學機械與自動化工程學系師生榮獲2026 台灣創新技術博覽會發明競賽銀獎\r\nTeachers and students from the Department of Mechanical and Automation Engineering, Da-Yeh University won the Silver Medal Award in the invention competition at the 2026 Taiwan Innotech Expo.",
+  "content_hash": "8985acca922e28f2",
+  "scrape_issues": []
+}

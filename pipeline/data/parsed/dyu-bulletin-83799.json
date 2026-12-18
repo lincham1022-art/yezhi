@@ -1,0 +1,137 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-83799",
+    "is_mock": false,
+    "title": "徵件：受理116年度展覽申請徵件計畫",
+    "category": "competition",
+    "summary": "淡水古蹟博物館舉辦116年度展覽申請徵件計畫，提供滬尾礮臺、前清淡水關稅務司官邸等四處場地供藝術相關領域申請展出。受理申請時間為115年9月1日至115年11月6日止，展出檔期為116年3月至10月上旬。",
+    "highlights": [
+      "受理申請時間至115年11月6日止",
+      "展出檔期為116年3月至10月上旬",
+      "提供四處淡水歷史場地供展覽申請",
+      "每檔期以1至2.5個月為原則"
+    ],
+    "tags": [
+      "展覽",
+      "藝術",
+      "設計",
+      "文化"
+    ],
+    "deadline_at": "2026-11-06T23:59:00+08:00",
+    "deadline_text": "115年11月6日止",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "提供淡水古蹟博物館轄下展覽場地（滬尾礮臺、前清淡水關稅務司官邸、淡水崎仔頂施家古厝、淡水木下靜涯舊居）進行展出檔期。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "對象包含各大專院校藝術相關科系"
+      ],
+      "source_text": "各大專院校藝術相關科系"
+    },
+    "requirements": {
+      "interview": null,
+      "online": false,
+      "team_size": null,
+      "documents": [
+        "申請表格"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "startup"
+    ],
+    "attachments": [
+      {
+        "type": "pdf",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDA2OC8xNjA0MzYucGRm",
+        "name": "新北市立淡水古蹟博物館函",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83799&pool_ID=5070&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 5070）",
+      "publisher": "AI創新設計學士學位學程",
+      "published_at": "2026-08-06",
+      "fetched_at": "2026-12-18T14:12:04+08:00"
+    },
+    "contact": "聯絡人：彭惠苓\neMail：\namy@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 5131",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:18:36+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫截止時刻"
+      ]
+    },
+    "raw_text": "徵件：受理116年度展覽申請徵件計畫\n\n新北市立淡水古蹟博物館「受理116年度展覽申請徵件計畫」，敬請協助轉知並鼓勵\r\n踴躍申請。\n\n【附件：新北市立淡水古蹟博物館函】\n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n裝 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n訂 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n線 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n第 1 頁，共 2 頁\n新北市立淡水古蹟博物館 函\n地址：251015新北市淡水區中正路一段6巷\n32-2號\n承辦人：陳凱恩\n電話：(02)26212830 分機222\n傳真：(02)26212831\n電子信箱：AM9043@ntpc.gov.tw\n受文者：大葉大學\n發文日期：中華民國115年8月5日\n發文字號：新北淡古教字第11524730031號\n速別：普通件\n密等及解密條件或保密期限：\n附件：如說明二（請至附件下載區 https://doc2-attach.ntpc.gov.tw/ntpc_sodatt/ \n下載檔案，驗證碼：21685FMAU）\n主旨：有關本館「受理116年度展覽申請徵件計畫」，敬請協助\n轉知並鼓勵踴躍申請，請查照。\n說明：\n一、旨揭展覽申請徵件時間、檔期及空間說明如下：\n(一)受理申請時間：115年9月1日至115年11月6日止。\n(二)受理申請檔期：116年3月至10月上旬，每檔期以1至2.5\n個月為原則。\n(三)受理申請場地（均位於新北市淡水區）：\n１、滬尾礮臺（中正路一段6巷34-1號）。\n２、前清淡水關稅務司官邸（真理街15號）。\n３、淡水崎仔頂施家古厝（中正路8巷9號）。\n４、淡水木下靜涯舊居（三民街2巷2號）。\n(四)詳細資訊及申請表格請至本館官網活動公告頁面下載使\n用（https://www.tshs.ntpc.gov.tw/）。\n二、檢附本館「受理116年度展覽申請徵件計畫」1份。\n檔　　號:\n保存年限:\n0\n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n裝 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n訂 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n線 \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n. \n第 2 頁，共 2 頁\n正本：各縣市政府文化局(處)(除新北市政府文化局外)、各大專院校藝術相關科系、各\n藝術相關職業工會及協會\n副本：\n19",
+    "content_hash": "476546c0ac084bd8",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "competition",
+    "summary": "淡水古蹟博物館舉辦116年度展覽申請徵件計畫，提供滬尾礮臺、前清淡水關稅務司官邸等四處場地供藝術相關領域申請展出。受理申請時間為115年9月1日至115年11月6日止，展出檔期為116年3月至10月上旬。",
+    "highlights": [
+      "受理申請時間至115年11月6日止",
+      "展出檔期為116年3月至10月上旬",
+      "提供四處淡水歷史場地供展覽申請",
+      "每檔期以1至2.5個月為原則"
+    ],
+    "tags": [
+      "展覽",
+      "藝術",
+      "設計",
+      "文化"
+    ],
+    "deadline_at": "2026-11-06T23:59:00+08:00",
+    "deadline_text": "115年11月6日止",
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "提供淡水古蹟博物館轄下展覽場地（滬尾礮臺、前清淡水關稅務司官邸、淡水崎仔頂施家古厝、淡水木下靜涯舊居）進行展出檔期。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "對象包含各大專院校藝術相關科系"
+      ],
+      "source_text": "各大專院校藝術相關科系"
+    },
+    "requirements": {
+      "interview": null,
+      "online": false,
+      "team_size": null,
+      "documents": [
+        "申請表格"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "startup"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫截止時刻"
+    ]
+  }
+}

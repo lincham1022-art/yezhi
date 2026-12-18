@@ -1,0 +1,149 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84249",
+    "is_mock": false,
+    "title": "《實習機會》2027玉山實習計畫即日起開放申請至2026年10月5日截止。 歡迎碩二及大四在校生加入，實習結束後，將提供轉任正職機會！",
+    "category": "internship",
+    "summary": "2027玉山實習計畫開放申請，提供分行營運、理財、法金與證券實習生四大職務。歡迎碩二及大四在校生報名，實習表現優秀者可轉任正職。報名截止日至2026年10月5日。",
+    "highlights": [
+      "四大職務供選填，爭取面談機會",
+      "實習結束後提供轉任正職機會",
+      "實習期間自2027年2月起",
+      "履歷採隨到隨審制"
+    ],
+    "tags": [
+      "實習",
+      "金融",
+      "玉山",
+      "就業",
+      "正職"
+    ],
+    "deadline_at": "2026-10-05T23:59:00+08:00",
+    "deadline_text": "2026/10/05（一）",
+    "starts_at": "2027-02-17T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "實習結束後將提供轉任正職機會"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": [
+        4
+      ],
+      "degrees": [
+        "bachelor",
+        "master"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "限碩二及大四之在校生"
+      ],
+      "source_text": "報名資格：碩二及大四之在校生"
+    },
+    "requirements": {
+      "interview": true,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "個人履歷"
+      ]
+    },
+    "goal_tags": [
+      "employment"
+    ],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=84249&pool_ID=4&isHidden=1&img=file/F0068/161531.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/F0068/161531.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84249&pool_ID=4&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 4）",
+      "publisher": "學生事務處",
+      "published_at": "2026-09-10",
+      "fetched_at": "2026-12-18T14:15:43+08:00"
+    },
+    "contact": "聯絡人：柯惠娟\neMail：\nhueyian@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1247",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:20:34+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "《實習機會》2027玉山實習計畫即日起開放申請至2026年10月5日截止。 歡迎碩二及大四在校生加入，實習結束後，將提供轉任正職機會！\n\n查看原圖\n四大職務：分行營運、理財、法金、證券實習生\r\n報名時間：即日起至2026/10/05（一）\r\n實習期間：2027/02/17～2027/06/30\r\n報名資格：碩二及大四之在校生\r\n實習地點：全台各分行/據點\r\n報名方式：請登入玉山甄選網站(https://recruit.esunbank.com.tw/Recruit/EliteDetail?eliteItemID=45)，選擇「實習計畫/ＯＯ實習生」職缺，並送出個人履歷\r\n＊履歷採隨到隨審，10月下旬將安排面談\r\n? 選填兩個應徵職位，爭取更多面談機會！\r\n了解更多職缺細節：點選連結或附件EDM\r\n?立即報名：https://esun.co/nd0tN\r\n?了解更多：https://esun.co/AIDPB",
+    "content_hash": "dc68f962af0443f4",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "internship",
+    "summary": "2027玉山實習計畫開放申請，提供分行營運、理財、法金與證券實習生四大職務。歡迎碩二及大四在校生報名，實習表現優秀者可轉任正職。報名截止日至2026年10月5日。",
+    "highlights": [
+      "四大職務供選填，爭取面談機會",
+      "實習結束後提供轉任正職機會",
+      "實習期間自2027年2月起",
+      "履歷採隨到隨審制"
+    ],
+    "tags": [
+      "實習",
+      "金融",
+      "玉山",
+      "就業",
+      "正職"
+    ],
+    "deadline_at": "2026-10-05T23:59:00+08:00",
+    "deadline_text": "2026/10/05（一）",
+    "starts_at": "2027-02-17T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "實習結束後將提供轉任正職機會"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": [
+        4
+      ],
+      "degrees": [
+        "bachelor",
+        "master"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "限碩二及大四之在校生"
+      ],
+      "source_text": "報名資格：碩二及大四之在校生"
+    },
+    "requirements": {
+      "interview": true,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "個人履歷"
+      ]
+    },
+    "goal_tags": [
+      "employment"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

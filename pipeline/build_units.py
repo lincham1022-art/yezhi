@@ -47,8 +47,23 @@ BOARDS = [
 DEPT_FILE = ROOT / "inputs" / "department_pools.json"
 
 
+# 既有單位的簡稱（id 與簡稱已發布，不改）；其餘系所直接用全名，避免縮寫出錯（例如「生物醫學系」）
+LEGACY_SHORT = {"資訊工程學系": "資工系", "企業管理學系": "企管系", "資訊管理學系": "資管系", "會計資訊學系": "會計資訊系"}
+
+
 def short_name(name: str) -> str:
-    return name.replace("學士學位學程", "學程").replace("學系", "系")
+    return LEGACY_SHORT.get(name, name)
+
+
+def disambiguate(units: list[dict]) -> None:
+    """不同 pool 但名稱相同（例如兩個「資訊管理學系」）時，在名稱後標示 pool，避免使用者分不出來"""
+    from collections import Counter
+
+    count = Counter(u["name"] for u in units if u["kind"] == "department")
+    for u in units:
+        if u["kind"] == "department" and count[u["name"]] > 1 and u["source"]["pool_ID"] != 5120:
+            u["name"] = f"{u['name']}（pool {u['source']['pool_ID']}）"
+            u["short_name"] = u["name"]
 
 
 def load_departments() -> list[tuple[str, str, str, int]]:
@@ -110,6 +125,8 @@ def main() -> None:
         posts += [to_post(i, uid, pool, opportunity_ids) for i in mine]
     if skipped:
         print("失敗而略過的單位：", "、".join(skipped))
+
+    disambiguate(units)
 
     # 同一則公告可能同時發布在多個單位（例如兩個系所聯合公告）：每個單位各保留一筆，
     # App 的動態牆合併顯示時會依貼文 id 去重

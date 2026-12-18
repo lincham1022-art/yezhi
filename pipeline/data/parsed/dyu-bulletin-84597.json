@@ -1,0 +1,127 @@
+{
+  "is_opportunity": false,
+  "announcement": {
+    "id": "dyu-bulletin-84597",
+    "is_mock": false,
+    "title": "賀榮獲「2026 台灣創新技術博覽會發明競賽」銀獎",
+    "category": "other",
+    "summary": "大葉大學機械與自動化工程學系師生榮獲 2026 台灣創新技術博覽會發明競賽銀獎，展現卓越研發成果與創新實力。",
+    "highlights": [
+      "榮獲2026台灣創新技術博覽會發明競賽銀獎",
+      "參賽專利為非接觸式磁力齒輪傳動模組",
+      "機械與自動化工程學系師生團隊獲獎"
+    ],
+    "tags": [
+      "發明競賽",
+      "專利",
+      "機械工程",
+      "得獎公告"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": null
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=84597&pool_ID=5011&isHidden=1&img=file/A0240/162344.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/A0240/162344.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84597&pool_ID=5011&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 5011）",
+      "publisher": "機械與自動化工程學系",
+      "published_at": "2026-10-02",
+      "fetched_at": "2026-12-18T14:09:14+08:00"
+    },
+    "contact": "聯絡人：林淑紛\neMail：\nme5010@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 2101",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:22:27+08:00",
+      "confidence": "high",
+      "issues": [
+        "本篇公告為得獎祝賀通知，非學生可報名參加的機會"
+      ]
+    },
+    "raw_text": "賀榮獲「2026 台灣創新技術博覽會發明競賽」銀獎\n\n查看原圖\n大葉大學機械與自動化工程學系師生榮獲2026 台灣創新技術博覽會發明競賽銀獎\r\nTeachers and students from the Department of Mechanical and Automation Engineering, Da-Yeh University won the Silver Medal Award in the invention competition at the 2026 Taiwan Innotech Expo.",
+    "content_hash": "8985acca922e28f2",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": false,
+    "category": "other",
+    "summary": "大葉大學機械與自動化工程學系師生榮獲 2026 台灣創新技術博覽會發明競賽銀獎，展現卓越研發成果與創新實力。",
+    "highlights": [
+      "榮獲2026台灣創新技術博覽會發明競賽銀獎",
+      "參賽專利為非接觸式磁力齒輪傳動模組",
+      "機械與自動化工程學系師生團隊獲獎"
+    ],
+    "tags": [
+      "發明競賽",
+      "專利",
+      "機械工程",
+      "得獎公告"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": null
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [],
+    "confidence": "high",
+    "issues": [
+      "本篇公告為得獎祝賀通知，非學生可報名參加的機會"
+    ]
+  }
+}

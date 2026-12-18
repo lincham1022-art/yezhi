@@ -1,0 +1,165 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-900386",
+    "is_mock": false,
+    "title": "《實習機會》財團法人伊甸社會福利基金會提供115年下學期實習單位資訊",
+    "category": "internship",
+    "summary": "財團法人伊甸社會福利基金會提供115年下學期實習單位資訊，開放社工、長照、特教、醫護、心輔、機械等相關科系或對非營利組織有興趣的學生參考。如有實習需求可直接聯繫相關實習單位，詳情請見附件。",
+    "highlights": [
+      "提供115年下學期實習職缺",
+      "適合社工、長照、醫護、心輔等相關科系",
+      "對非營利組織有興趣者亦可參考",
+      "請直接聯繫相關實習單位"
+    ],
+    "tags": [
+      "實習",
+      "社會福利",
+      "非營利組織",
+      "社工",
+      "長照"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "提供實習機會與職缺"
+    },
+    "eligibility": {
+      "departments": [
+        "社工",
+        "老人服務",
+        "長期照顧",
+        "健康管理",
+        "特殊教育",
+        "幼保",
+        "照顧服務",
+        "護理",
+        "醫護",
+        "復健諮商",
+        "物理治療",
+        "心理",
+        "輔導",
+        "機械"
+      ],
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "限相關科系或對非營利組織有興趣者"
+      ],
+      "source_text": "如為「社工、老人服務、長期照顧、健康管理、特殊教育、幼保、照顧服務、護理、醫護、復健諮商、物理治療、心理、輔導、機械等相關科系」，或對非營利組織有興趣者，都歡迎參考附表本會實習名額"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "employment"
+    ],
+    "attachments": [
+      {
+        "type": "doc",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMDYzMi8xNjM5NTMueGxzeA%3D%3D",
+        "name": "115學年下學期伊甸實習生名額一覽表",
+        "parsed": false
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900386&pool_ID=4&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 4）",
+      "publisher": "學生事務處",
+      "published_at": "2026-11-16",
+      "fetched_at": "2026-12-18T14:14:37+08:00"
+    },
+    "contact": "聯絡人：陳美伶\neMail：\nlynnchen@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1241",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:24:41+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未提供明確截止日期",
+        "附件內容未包含在純文字中"
+      ]
+    },
+    "raw_text": "《實習機會》財團法人伊甸社會福利基金會提供115年下學期實習單位資訊\n\n一、115年下學期本會開放各類實習職缺，如為「社工、老人服務、長期照顧、健康管理、特殊教育、幼保、照顧服務、護理、醫護、復健諮商、物理治療、心理、輔導、機械等相關科系」，或對非營利組織有興趣者，都歡迎參考附表本會實習名額，如有實習需求可直接聯繫相關實習單位，詳參附件。\r\n二、每年3月、11月將更新實習單位資訊於本會實習名額官網，歡迎各校參考。\r\n三、伊甸實習名額網址如下:https://job.eden.org.tw/實習機會",
+    "content_hash": "efd1a97d1e051102",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "internship",
+    "summary": "財團法人伊甸社會福利基金會提供115年下學期實習單位資訊，開放社工、長照、特教、醫護、心輔、機械等相關科系或對非營利組織有興趣的學生參考。如有實習需求可直接聯繫相關實習單位，詳情請見附件。",
+    "highlights": [
+      "提供115年下學期實習職缺",
+      "適合社工、長照、醫護、心輔等相關科系",
+      "對非營利組織有興趣者亦可參考",
+      "請直接聯繫相關實習單位"
+    ],
+    "tags": [
+      "實習",
+      "社會福利",
+      "非營利組織",
+      "社工",
+      "長照"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": "提供實習機會與職缺"
+    },
+    "eligibility": {
+      "departments": [
+        "社工",
+        "老人服務",
+        "長期照顧",
+        "健康管理",
+        "特殊教育",
+        "幼保",
+        "照顧服務",
+        "護理",
+        "醫護",
+        "復健諮商",
+        "物理治療",
+        "心理",
+        "輔導",
+        "機械"
+      ],
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "限相關科系或對非營利組織有興趣者"
+      ],
+      "source_text": "如為「社工、老人服務、長期照顧、健康管理、特殊教育、幼保、照顧服務、護理、醫護、復健諮商、物理治療、心理、輔導、機械等相關科系」，或對非營利組織有興趣者，都歡迎參考附表本會實習名額"
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "employment"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未提供明確截止日期",
+      "附件內容未包含在純文字中"
+    ]
+  }
+}

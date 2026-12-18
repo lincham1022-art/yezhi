@@ -1,11 +1,11 @@
 {
   "since": "2026-08-01",
   "until": "2026-12-16",
-  "as_of": "2026-12-16T21:00+08:00",
+  "as_of": "2026-12-18T14:31+08:00",
   "pools": {
     "校園公告（一般行政）": {
       "list_total_including_pinned": 446,
-      "published_in_range": 229,
+      "published_in_range": 227,
       "keyword_matched": 27,
       "scraped": 27,
       "ai_parsed": 27,
@@ -13,7 +13,7 @@
       "open_as_of": 1
     },
     "資訊工程學系 最新消息": {
-      "list_total_including_pinned": 30,
+      "list_total_including_pinned": 31,
       "published_in_range": 17,
       "keyword_matched": 3,
       "scraped": 3,

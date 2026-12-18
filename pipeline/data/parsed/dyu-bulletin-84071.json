@@ -1,0 +1,128 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84071",
+    "is_mock": false,
+    "title": "2026「來大安奉茶趣」LINE貼圖設計競賽熱烈報名中",
+    "category": "competition",
+    "summary": "2026「來大安奉茶趣」LINE貼圖設計競賽邀請個人或團隊報名參賽，結合大安在地特色與永續理念創作。徵件至2026年10月15日23:59止，優勝者可獲得獎金。",
+    "highlights": [
+      "以大安特色農產品與永續理念設計LINE貼圖",
+      "不限年齡，個人或團隊皆可報名參加",
+      "徵件至2026年10月15日23:59止"
+    ],
+    "tags": [
+      "設計",
+      "LINE貼圖",
+      "競賽",
+      "永續",
+      "地方文化"
+    ],
+    "deadline_at": "2026-10-15T23:59:00+08:00",
+    "deadline_text": "115 年 10 月 15 日（星期四）23:59 止",
+    "starts_at": "2026-08-10T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "詳細獎金金額請參閱活動網站"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "參加者不限年齡，應具中華民國國籍",
+        "個人或團隊皆可參加，團隊須指定一人為代表人"
+      ],
+      "source_text": "參加者不限年齡，應具中華民國國籍。個人或團隊皆可參加，唯報名團隊須指定一人為代表人。"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": {
+        "min": 1,
+        "max": null
+      },
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "attachments": [],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84071&pool_ID=5060&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 5060）",
+      "publisher": "空間設計學系",
+      "published_at": "2026-08-27",
+      "fetched_at": "2026-12-18T14:10:27+08:00"
+    },
+    "contact": "聯絡人：江子瑋\neMail：\ntwei19@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 5191",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:19:34+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "2026「來大安奉茶趣」LINE貼圖設計競賽熱烈報名中\n\n活動主題\r\n以「來大安奉茶趣」為創作核心，設計以結合大安特色農產品（如安泉米、大安蔥、大安偶芋、飛天豬等）、地方文化、生活飲食及永續理念，兼具創意、美感及日常實用性的LINE貼圖。作品應展現臺中市大安在地特色，並融入關懷、分享、友善、在地、保育及永續等精神，使貼圖兼具文化傳承、品牌推廣及社群傳播功能。\r\n參賽資格\r\n參加者不限年齡，應具中華民國國籍。\r\n個人或團隊皆可參加，唯報名團隊須指定一人為代表人。\r\n活動時程\r\n徵件時間：115 年 8 月 10 日（星期一）至 115 年 10 月 15 日（星期四）23:59 止。\r\n決選名單公布時間：115年11月16日（星期一）18：00\r\n得獎名單經評選委員會決議後，將公告於臺中市大安區農會官方網站、中華鄉村發展學會官方網站及相關活動平台，並由主辦單位另行通知得獎者。\r\n得獎者應於主辦單位通知期限內，繳交領獎所需文件（如身分證明文件、領據暨匯款資料表及其他相關文件），逾期未完成者，視同放棄得獎資格。\r\n獎金將依中華民國相關稅法規定辦理，得獎者應配合提供相關資料；依法應扣繳稅款者，由主辦單位依法辦理。\r\n得獎作品如經查證有抄襲、侵害他人智慧財產權或違反本徵件辦法等情事，主辦單位得取消其得獎資格，並追回已頒發之獎金及獎狀；相關法律責任由參賽者自行負責。\r\n活動網站\r\nhttps://bhuntr.com/tw/competitions/j90lbs9oqmpr31hcb9\r\n線上報名表\r\nhttps://card.org.tw/daan-2026",
+    "content_hash": "93ee7c76a52c09fb",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "competition",
+    "summary": "2026「來大安奉茶趣」LINE貼圖設計競賽邀請個人或團隊報名參賽，結合大安在地特色與永續理念創作。徵件至2026年10月15日23:59止，優勝者可獲得獎金。",
+    "highlights": [
+      "以大安特色農產品與永續理念設計LINE貼圖",
+      "不限年齡，個人或團隊皆可報名參加",
+      "徵件至2026年10月15日23:59止"
+    ],
+    "tags": [
+      "設計",
+      "LINE貼圖",
+      "競賽",
+      "永續",
+      "地方文化"
+    ],
+    "deadline_at": "2026-10-15T23:59:00+08:00",
+    "deadline_text": "115 年 10 月 15 日（星期四）23:59 止",
+    "starts_at": "2026-08-10T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "詳細獎金金額請參閱活動網站"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "參加者不限年齡，應具中華民國國籍",
+        "個人或團隊皆可參加，團隊須指定一人為代表人"
+      ],
+      "source_text": "參加者不限年齡，應具中華民國國籍。個人或團隊皆可參加，唯報名團隊須指定一人為代表人。"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": {
+        "min": 1,
+        "max": null
+      },
+      "documents": []
+    },
+    "goal_tags": [
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

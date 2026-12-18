@@ -57,3 +57,42 @@
 {"at": "2026-12-17T22:26:22+08:00", "id": "dyu-bulletin-84186", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": []}
 {"at": "2026-12-17T22:26:55+08:00", "id": "dyu-bulletin-84199", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": []}
 {"at": "2026-12-17T22:27:22+08:00", "id": "dyu-bulletin-900139", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:18:07+08:00", "id": "dyu-bulletin-83716", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": false, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:18:16+08:00", "id": "dyu-bulletin-83767", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:18:28+08:00", "id": "dyu-bulletin-83792", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:18:36+08:00", "id": "dyu-bulletin-83799", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:18:57+08:00", "id": "dyu-bulletin-83912", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:19:09+08:00", "id": "dyu-bulletin-83940", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:19:26+08:00", "id": "dyu-bulletin-84033", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:19:34+08:00", "id": "dyu-bulletin-84071", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:19:43+08:00", "id": "dyu-bulletin-84084", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:19:52+08:00", "id": "dyu-bulletin-84098", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:20:02+08:00", "id": "dyu-bulletin-84114", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:20:11+08:00", "id": "dyu-bulletin-84123", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": false, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:20:25+08:00", "id": "dyu-bulletin-84124", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:20:34+08:00", "id": "dyu-bulletin-84249", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:20:47+08:00", "id": "dyu-bulletin-84265", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:20:58+08:00", "id": "dyu-bulletin-84279", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:21:08+08:00", "id": "dyu-bulletin-84328", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:21:30+08:00", "id": "dyu-bulletin-84354", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:21:39+08:00", "id": "dyu-bulletin-84377", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:21:52+08:00", "id": "dyu-bulletin-84469", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": ["原文找不到依據，已移除 identities：international"]}
+{"at": "2026-12-18T14:22:05+08:00", "id": "dyu-bulletin-84526", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:22:18+08:00", "id": "dyu-bulletin-84538", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:22:27+08:00", "id": "dyu-bulletin-84597", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": false, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:22:37+08:00", "id": "dyu-bulletin-84652", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:22:49+08:00", "id": "dyu-bulletin-84680", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:23:00+08:00", "id": "dyu-bulletin-84780", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:23:24+08:00", "id": "dyu-bulletin-84853", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:23:34+08:00", "id": "dyu-bulletin-84884", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:23:46+08:00", "id": "dyu-bulletin-900016", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:24:08+08:00", "id": "dyu-bulletin-900018", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:24:20+08:00", "id": "dyu-bulletin-900286", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:24:32+08:00", "id": "dyu-bulletin-900312", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:24:41+08:00", "id": "dyu-bulletin-900386", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:24:52+08:00", "id": "dyu-bulletin-900393", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:25:04+08:00", "id": "dyu-bulletin-900432", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:25:20+08:00", "id": "dyu-bulletin-900525", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:25:35+08:00", "id": "dyu-bulletin-900917", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:25:49+08:00", "id": "dyu-bulletin-900918", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}
+{"at": "2026-12-18T14:26:03+08:00", "id": "dyu-bulletin-900978", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}

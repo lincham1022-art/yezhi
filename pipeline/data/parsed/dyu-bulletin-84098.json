@@ -1,0 +1,163 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84098",
+    "is_mock": false,
+    "title": "《實習機會》 聯華電子 大四學期半導體設備實習生招募計畫，歡迎至UMC官網投遞履歷。",
+    "category": "internship",
+    "summary": "聯華電子舉辦大四學期半導體設備實習生招募計畫，提供理工相關科系大四或大三在學學生實習機會。實習期間可獲得薪資或時薪、享有勞健保與宿舍優惠，表現優異轉正另有獎金。報名截止日為2026年11月6日。",
+    "highlights": [
+      "聯華電子大四學期半導體設備實習生",
+      "提供竹科與南科工作地點選擇",
+      "實習薪資 40,000 元/月以上或時薪 231 元",
+      "實習表現優異有機會獲得轉正與獎金"
+    ],
+    "tags": [
+      "半導體",
+      "實習",
+      "工程師",
+      "職缺",
+      "科技業"
+    ],
+    "deadline_at": "2026-11-06T23:59:00+08:00",
+    "deadline_text": "2026/11/06(額滿為止)",
+    "starts_at": "2027-02-01T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": 40000,
+      "text": "實習薪資 40,000 元/月以上（外籍生時薪 231 元），享勞、團、健保及宿舍優惠與到職獎金機會。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": [
+        3,
+        4
+      ],
+      "degrees": [
+        "bachelor"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "限理工相關科系在學學生",
+        "外籍生需中文聽說讀寫流利",
+        "需配合每週工作時數20小時(約兩天半)"
+      ],
+      "source_text": "大四理工相關科系在學學生 / 大三/大四理工科系在學學生"
+    },
+    "requirements": {
+      "interview": true,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "成績單",
+        "學生證正反面",
+        "英日文檢定成績"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "earn_money"
+    ],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=84098&pool_ID=4&isHidden=1&img=file/F0068/161123.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/F0068/161123.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84098&pool_ID=4&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 4）",
+      "publisher": "學生事務處",
+      "published_at": "2026-08-31",
+      "fetched_at": "2026-12-18T14:15:56+08:00"
+    },
+    "contact": "聯絡人：柯惠娟\neMail：\nhueyian@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1247",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:19:52+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫截止時刻"
+      ]
+    },
+    "raw_text": "《實習機會》 聯華電子 大四學期半導體設備實習生招募計畫，歡迎至UMC官網投遞履歷。\n\n查看原圖\n【聯華電子】大四學期半導體設備實習生招募計畫\r\n一、實習公司：聯華電子股份有限公司\r\n二、產業類別：半導體製造業\r\n三、職缺內容：設備實習生 (大四理工相關科系在學學生)\r\n四、實習期間：大四學期實習(2027/2月~2027/6月)\r\n五、實習職務：\r\n(一)設備實習生\r\n(一)設備實習生(本籍生)\r\n工作地點：竹科/南科\r\n實習薪資：NTD 40,000/月以上\r\n工作內容：\r\n1. 協助/見習-機台與設備的日常保養與維護\r\n2. 協助/見習-機台與設備的故障排除\r\n3. 協助/見習-相關資料蒐集\r\n4. 其他主管交辦事項\r\n(二)設備實習生(外籍生)\r\n工作地點：南科\r\n實習薪資：NTD 231/小時\r\n語言能力：中文-聽/說/讀/寫流利\r\n工作內容：\r\n1. 協助/見習-機台與設備的日常保養與維護\r\n2. 協助/見習-機台與設備的故障排除\r\n3. 協助/見習-相關資料蒐集\r\n4. 其他主管交辦事項\r\n* 需配合每週工作時數20小時(約兩天半)\r\n六、福利/住宿：\r\n1. 所有實習同學比照一般員工享勞、團、健保\r\n2. 實習成績於標準之上，且畢業後第一份工作於聯電擔任設備工程師，給予1個月底薪之實習生到職獎金(獎金發放依公司相關規定辦理)\r\n3. 南科公司宿舍(限戶籍非台南方能申請)：租金費用4,300元/月(單人套房含水費，電費需另計)或6,000元/月(單人套房含水/電費)，報到入住享有第一個月免收租金\r\n4. 竹科公司宿舍(限戶籍非新竹方能申請)：租金費用2,500元/月(雙人套房含水/電費)，報到入住享有第一個月免收租金\r\n七、應徵方式 ：\r\n投遞履歷連結 (請上傳成績單+學生證正反面+英日文檢定成績)\r\n投遞連結：https://careers.umc.com/plan.php?mid=123\r\n報名截止日為2026/11/06(額滿為止)，預計10月陸續進行面試\r\n★更多設備實習計畫介紹說明：https://www.facebook.com/share/p/18GP2G5TzP/?mibextid=wwXIfr\r\n★更多女力設備工程師心得分享影片：https://www.facebook.com/share/v/17x7fRVX46/?mibextid=wwXIfr\r\n★更多設備實習轉正學長姐心得分享影片：https://www.facebook.com/share/v/1DJZhSJiWY/?mibextid=wwXIfr\r\n聯絡人資訊：\r\n竹科實習：劉小姐，電話：(03) 578-2258 分機 31945，電子信箱：Wan_Ling_Liu@umc.com\r\n南科實習：郭小姐，電話：(06) 505-4888 分機 11551，電子信箱：Shirley_SY_Kuo@umc.com",
+    "content_hash": "48fce698be8102a0",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "internship",
+    "summary": "聯華電子舉辦大四學期半導體設備實習生招募計畫，提供理工相關科系大四或大三在學學生實習機會。實習期間可獲得薪資或時薪、享有勞健保與宿舍優惠，表現優異轉正另有獎金。報名截止日為2026年11月6日。",
+    "highlights": [
+      "聯華電子大四學期半導體設備實習生",
+      "提供竹科與南科工作地點選擇",
+      "實習薪資 40,000 元/月以上或時薪 231 元",
+      "實習表現優異有機會獲得轉正與獎金"
+    ],
+    "tags": [
+      "半導體",
+      "實習",
+      "工程師",
+      "職缺",
+      "科技業"
+    ],
+    "deadline_at": "2026-11-06T23:59:00+08:00",
+    "deadline_text": "2026/11/06(額滿為止)",
+    "starts_at": "2027-02-01T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": 40000,
+      "text": "實習薪資 40,000 元/月以上（外籍生時薪 231 元），享勞、團、健保及宿舍優惠與到職獎金機會。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": [
+        3,
+        4
+      ],
+      "degrees": [
+        "bachelor"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "限理工相關科系在學學生",
+        "外籍生需中文聽說讀寫流利",
+        "需配合每週工作時數20小時(約兩天半)"
+      ],
+      "source_text": "大四理工相關科系在學學生 / 大三/大四理工科系在學學生"
+    },
+    "requirements": {
+      "interview": true,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "成績單",
+        "學生證正反面",
+        "英日文檢定成績"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫截止時刻"
+    ]
+  }
+}

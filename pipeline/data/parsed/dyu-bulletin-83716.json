@@ -1,0 +1,171 @@
+{
+  "is_opportunity": false,
+  "announcement": {
+    "id": "dyu-bulletin-83716",
+    "is_mock": false,
+    "title": "2026年第八屆綠點子國際發明暨設計競賽榮獲鈦金獎",
+    "category": "competition",
+    "summary": "電機工程學系學生團隊參加2026年第八屆綠點子國際發明暨設計競賽，以「金屬獵手－具備 YOLO 視覺辨識與語音感知之全方位智能自走平台」作品榮獲鈦金獎。本篇為獲獎成果報導，並非提供學生報名或申請的機會。",
+    "highlights": [
+      "電機系學生參加綠點子國際發明競賽",
+      "榮獲第八屆綠點子競賽鈦金獎",
+      "作品為具備YOLO視覺辨識與語音感知之自走平台"
+    ],
+    "tags": [
+      "AI",
+      "機器人",
+      "智能自走平台",
+      "發明競賽",
+      "跨領域系統整合"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": 7000,
+      "text": "獲得競賽鈦金獎與獎金新台幣 7,000 元整"
+    },
+    "eligibility": {
+      "departments": [
+        "電機工程學系"
+      ],
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "graduate_school",
+      "earn_money"
+    ],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=83716&pool_ID=5040&isHidden=1&img=file/A0061/160229.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=83716&pool_ID=5040&isHidden=1&img=file/A0061/160230.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=83716&pool_ID=5040&isHidden=1&img=file/A0061/160231.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=83716&pool_ID=5040&isHidden=1&img=file/A0061/160232.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/A0061/160229.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/A0061/160230.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/A0061/160231.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/A0061/160232.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83716&pool_ID=5040&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 5040）",
+      "publisher": "電機工程學系",
+      "published_at": "2026-08-03",
+      "fetched_at": "2026-12-18T14:09:56+08:00"
+    },
+    "contact": "聯絡人：柯秀玫\neMail：\nee5040@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 2161, 2163",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:18:07+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "2026年第八屆綠點子國際發明暨設計競賽榮獲鈦金獎\n\n查看原圖\n查看原圖\n查看原圖\n查看原圖\n2026/07/25本系由劉俊佑老師指導學生蘇楷文、巫翊嘉、楊成龍、林宣邑、魏子祺及王乃霖，以「金屬獵手－具備 YOLO 視覺辨識與語音感知之全方位智能自走平台」為主題參賽，參加2026年第八屆綠點子國際發明暨設計競賽，本次競賽匯聚全國大專院校學生共200組優秀隊伍參與，競爭激烈、實力堅強。\r\n本系學生在劉俊佑老師指導下，憑藉紮實的工程實力與創新應用能力成功整合機器控制與金屬感測技術，展現跨領域系統整合成果，充分展現本校學生在智慧機器人與感測技術領域之專業能力與創新能量。",
+    "content_hash": "9bb717286b06d384",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": false,
+    "category": "competition",
+    "summary": "電機工程學系學生團隊參加2026年第八屆綠點子國際發明暨設計競賽，以「金屬獵手－具備 YOLO 視覺辨識與語音感知之全方位智能自走平台」作品榮獲鈦金獎。本篇為獲獎成果報導，並非提供學生報名或申請的機會。",
+    "highlights": [
+      "電機系學生參加綠點子國際發明競賽",
+      "榮獲第八屆綠點子競賽鈦金獎",
+      "作品為具備YOLO視覺辨識與語音感知之自走平台"
+    ],
+    "tags": [
+      "AI",
+      "機器人",
+      "智能自走平台",
+      "發明競賽",
+      "跨領域系統整合"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": 7000,
+      "text": "獲得競賽鈦金獎與獎金新台幣 7,000 元整"
+    },
+    "eligibility": {
+      "departments": [
+        "電機工程學系"
+      ],
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "graduate_school",
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": []
+  }
+}

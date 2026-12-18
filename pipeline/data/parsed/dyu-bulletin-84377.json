@@ -1,0 +1,145 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-84377",
+    "is_mock": false,
+    "title": "（轉知）亞洲大學「第四屆亞 洲之星－國際生華語/台語歌唱比賽 2026 STAR OF ASIA」",
+    "category": "competition",
+    "summary": "亞洲大學舉辦第四屆亞洲之星國際生華語與台語歌唱比賽，邀請中部地區各大專校院修習華語課程或華語中心之外籍生及僑生參加。設有華語組與台語組，提供豐富獎金與獎狀，線上報名至115年10月16日下午17時止。",
+    "highlights": [
+      "分為華語組與台語組進行歌唱競賽",
+      "限中部地區大專校院外籍生及僑生參加",
+      "最高可獲得獎金3,000元及獎狀",
+      "線上報名至10月16日下午17時止"
+    ],
+    "tags": [
+      "歌唱比賽",
+      "語言",
+      "國際生",
+      "華語",
+      "台語"
+    ],
+    "deadline_at": "2026-10-16T17:00:00+08:00",
+    "deadline_text": "115年10月16日（五）下午17時止",
+    "starts_at": "2026-10-21T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": 3000,
+      "text": "第一名獎金3,000元及獎狀乙紙，第二名獎金2,000元及獎狀乙紙"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "international",
+        "overseas_chinese"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [
+        "中部地區各大專校院修習華語學分課程或註冊就讀華語中心之外籍學生（含華語生及僑生）",
+        "報名華語個人組之華語程度需在CEFR B2以下"
+      ],
+      "source_text": "敬邀中部地區各大專校院修習華語學分課程或註冊就讀華語中心之外籍學生（含華語生及僑生）踴躍參與。"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": {
+        "min": 1,
+        "max": null
+      },
+      "documents": []
+    },
+    "goal_tags": [],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=84377&pool_ID=4&isHidden=1&img=file/F1243/161810.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/F1243/161810.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84377&pool_ID=4&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 4）",
+      "publisher": "華語教學中心",
+      "published_at": "2026-09-19",
+      "fetched_at": "2026-12-18T14:15:29+08:00"
+    },
+    "contact": "聯絡人：馮雅涵\neMail：\nhannah99@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1867",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:21:39+08:00",
+      "confidence": "high",
+      "issues": []
+    },
+    "raw_text": "（轉知）亞洲大學「第四屆亞 洲之星－國際生華語/台語歌唱比賽 2026 STAR OF ASIA」\n\n查看原圖\n（轉知）亞洲大學國際事務處華語文中心辦理「第四屆亞洲之星－國際生華語/台語歌唱比賽 2026 STAR OF ASIA」\r\n一、為鼓勵學生活用華語與台語，本校華語文中心特舉辦「第四屆亞洲之星－國際生華語/台語歌唱比賽 2026 STAR OF ASIA INTERNATIONAL STUDENTS MANDARIN / TAIWANESE SINGING CONTEST」，敬邀中部地區各大專校院修習華語學分課程或註冊就讀華語中心之外籍學生（含華語生及僑生）踴躍參與。\r\n二、本活動相關資訊如下：\r\n(一)比賽時間：115年10月21日（三）。\r\n(二)比賽地點：亞洲大學A101國際會議中心。\r\n(三)報名時間：即日起線上報名至 115年10月16日（五）下午17時止。\r\n(四)報名組別：\r\n１、華語組：參賽者可自選曲目，限個人組25人、團體組15組（報名華語個人組之華語程度需在CEFR B2以下）。\r\n２、台語組：報名時請註明選擇演唱歌曲，僅開放個人組10人報名。\r\n三、檢附活動宣傳海報1份，活動詳情與報名請掃描海報上之QR Code。\r\n四、獎勵辦法及活動詳情，請參閱本校國際事務處華語文中心網站：https://reurl.cc/mY0GLA，或來電洽詢：(04)2332-3456分機6287。",
+    "content_hash": "482925c90db2c494",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "competition",
+    "summary": "亞洲大學舉辦第四屆亞洲之星國際生華語與台語歌唱比賽，邀請中部地區各大專校院修習華語課程或華語中心之外籍生及僑生參加。設有華語組與台語組，提供豐富獎金與獎狀，線上報名至115年10月16日下午17時止。",
+    "highlights": [
+      "分為華語組與台語組進行歌唱競賽",
+      "限中部地區大專校院外籍生及僑生參加",
+      "最高可獲得獎金3,000元及獎狀",
+      "線上報名至10月16日下午17時止"
+    ],
+    "tags": [
+      "歌唱比賽",
+      "語言",
+      "國際生",
+      "華語",
+      "台語"
+    ],
+    "deadline_at": "2026-10-16T17:00:00+08:00",
+    "deadline_text": "115年10月16日（五）下午17時止",
+    "starts_at": "2026-10-21T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": 3000,
+      "text": "第一名獎金3,000元及獎狀乙紙，第二名獎金2,000元及獎狀乙紙"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": [
+        "international",
+        "overseas_chinese"
+      ],
+      "economic_or_identity": false,
+      "other_conditions": [
+        "中部地區各大專校院修習華語學分課程或註冊就讀華語中心之外籍學生（含華語生及僑生）",
+        "報名華語個人組之華語程度需在CEFR B2以下"
+      ],
+      "source_text": "敬邀中部地區各大專校院修習華語學分課程或註冊就讀華語中心之外籍學生（含華語生及僑生）踴躍參與。"
+    },
+    "requirements": {
+      "interview": false,
+      "online": true,
+      "team_size": {
+        "min": 1,
+        "max": null
+      },
+      "documents": []
+    },
+    "goal_tags": [],
+    "confidence": "high",
+    "issues": []
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-900286",
+    "is_mock": false,
+    "title": "《實習機會》樹谷分公司生活科學館116年寒假實習活動",
+    "category": "internship",
+    "summary": "樹谷分公司生活科學館舉辦116年寒假實習活動，招募教育推廣組實習生4名。實習期間自116年1月14日至2月3日，須完成至少120小時。申請截止日為115年12月11日，採電子郵件方式申請。",
+    "highlights": [
+      "招募教育推廣組實習生4名",
+      "實習期間為116年1月14日至2月3日",
+      "須完成至少120小時實習工作",
+      "採電子郵件線上報名方式"
+    ],
+    "tags": [
+      "實習",
+      "博物館",
+      "科學教育",
+      "寒假實習"
+    ],
+    "deadline_at": "2026-12-11T23:59:00+08:00",
+    "deadline_text": "即日起至115年12月11日止，逾期不受理。",
+    "starts_at": "2027-01-14T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "提供實習機會與實務經驗，須完成至少120小時。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "與科學館實習需求業務相關系所之各縣、市大專院校在學學生",
+        "對博物館展示規劃及科學教育有興趣者"
+      ],
+      "source_text": "與科學館實習需求業務相關系所之各縣、市大專院校在學學生，對博物館展示規劃及科學教育有興趣者，均可提出申請。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "樹谷生活科學館實習申請表",
+        "實習計畫書"
+      ]
+    },
+    "goal_tags": [
+      "employment"
+    ],
+    "attachments": [
+      {
+        "type": "doc",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMDYzMi8xNjM3NDQuZG9jeA%3D%3D",
+        "name": "樹谷生活科學館 116年大專院校寒假實習生招募簡章",
+        "parsed": false
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900286&pool_ID=4&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 4）",
+      "publisher": "學生事務處",
+      "published_at": "2026-11-10",
+      "fetched_at": "2026-12-18T14:14:41+08:00"
+    },
+    "contact": "聯絡人：陳美伶\neMail：\nlynnchen@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1241",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:24:20+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫截止時刻，預設為當日 23:59"
+      ]
+    },
+    "raw_text": "《實習機會》樹谷分公司生活科學館116年寒假實習活動\n\n一、??實習對象：與科學館實習需求業務相關系所之各縣、市大專院校在學學生，對博物館展示規劃及科學教育有興趣者，均可提出申請。\r\n二、需求名額：教育推廣組4名。\r\n?三、??實習期間：116年1月14日至2月3日寒假期間，須完成至少120小時之實習工作。\r\n四、申請流程\r\n(一)招募時間：即日起至115年12月11日止，逾期不受理。\r\n(二)檢具下列資料於招募時間內向該館申請：\r\n1.填具「樹谷生活科學館實習申請表」，建檔名為「學校+科系+姓名」。\r\n2.實習計畫書(包含實習動機、實習目標、實習期待、預期成果等，不限格式)。\r\n(三)採電子化申請方式，將資料mail至a410213073@lianci.com.tw，主旨請註明「116年寒假實習生申請+姓名」\r\n五、聯絡方式：教育活動組趙小姐，電話：06-5894800#2001或2002，a410213073@lianci.com.tw。\r\n六、「樹谷生活科學館 116年大專院校寒假實習生招募簡章」如附件。",
+    "content_hash": "4b53d0cd92bf8625",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "internship",
+    "summary": "樹谷分公司生活科學館舉辦116年寒假實習活動，招募教育推廣組實習生4名。實習期間自116年1月14日至2月3日，須完成至少120小時。申請截止日為115年12月11日，採電子郵件方式申請。",
+    "highlights": [
+      "招募教育推廣組實習生4名",
+      "實習期間為116年1月14日至2月3日",
+      "須完成至少120小時實習工作",
+      "採電子郵件線上報名方式"
+    ],
+    "tags": [
+      "實習",
+      "博物館",
+      "科學教育",
+      "寒假實習"
+    ],
+    "deadline_at": "2026-12-11T23:59:00+08:00",
+    "deadline_text": "即日起至115年12月11日止，逾期不受理。",
+    "starts_at": "2027-01-14T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": null,
+      "text": "提供實習機會與實務經驗，須完成至少120小時。"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "與科學館實習需求業務相關系所之各縣、市大專院校在學學生",
+        "對博物館展示規劃及科學教育有興趣者"
+      ],
+      "source_text": "與科學館實習需求業務相關系所之各縣、市大專院校在學學生，對博物館展示規劃及科學教育有興趣者，均可提出申請。"
+    },
+    "requirements": {
+      "interview": null,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "樹谷生活科學館實習申請表",
+        "實習計畫書"
+      ]
+    },
+    "goal_tags": [
+      "employment"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫截止時刻，預設為當日 23:59"
+    ]
+  }
+}

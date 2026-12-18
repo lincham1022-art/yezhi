@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-18T14:32+08:00",
+  "range": {
+    "since": "2026-08-01",
+    "until": "2026-12-18"
+  },
+  "units": 45,
+  "units_by_kind": {
+    "office": 6,
+    "department": 39
+  },
+  "posts": 438,
+  "unique_posts": 382,
+  "opportunities": 68,
+  "opportunities_by_category": {
+    "competition": 26,
+    "activity": 7,
+    "scholarship": 19,
+    "internship": 15,
+    "other": 1
+  },
+  "opportunities_linked_to_unit_posts": 63,
+  "open_with_deadline": 9,
+  "no_deadline": 3,
+  "open_ids": [
+    "dyu-bulletin-900978",
+    "dyu-bulletin-900917",
+    "dyu-bulletin-900918",
+    "dyu-bulletin-900703",
+    "dyu-bulletin-900650",
+    "dyu-bulletin-900525",
+    "dyu-bulletin-30607",
+    "dyu-bulletin-84780",
+    "dyu-bulletin-84279"
+  ]
+}

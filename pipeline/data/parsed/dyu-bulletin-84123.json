@@ -1,0 +1,137 @@
+{
+  "is_opportunity": false,
+  "announcement": {
+    "id": "dyu-bulletin-84123",
+    "is_mock": false,
+    "title": "大葉大學視光系赴美臨床實習  深化國際視光教育交流",
+    "category": "other",
+    "summary": "大葉大學視光學系報導過去學生赴美國太平洋大學視光學院進行海外研修與臨床實習之成果。本公告為活動成果與經驗分享，並非當前可供學生申請之開放機會。",
+    "highlights": [
+      "視光系獲教育部學海築夢計畫補助",
+      "前往美國太平洋大學進行臨床實習",
+      "實際了解當地眼部檢查與病人照護",
+      "拓展國際視野並奠定未來職涯基礎"
+    ],
+    "tags": [
+      "視光",
+      "海外實習",
+      "學海築夢",
+      "國際交流"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": null
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "study_abroad",
+      "employment",
+      "graduate_school"
+    ],
+    "attachments": [
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=84123&pool_ID=5290&isHidden=1&img=file/F1013/161163.jpg",
+        "name": "查看原圖",
+        "parsed": true
+      },
+      {
+        "type": "image",
+        "url": "https://bulletin.dyu.edu.tw/file/F1013/161163.jpg",
+        "name": "內文圖片",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84123&pool_ID=5290&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 5290）",
+      "publisher": "視光學系",
+      "published_at": "2026-09-02",
+      "fetched_at": "2026-12-18T14:13:52+08:00"
+    },
+    "contact": "聯絡人：陳卜湄\neMail：\nopt@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 7231",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-18T14:20:11+08:00",
+      "confidence": "high",
+      "issues": [
+        "此公告為活動成果報導，非學生可申請之機會"
+      ]
+    },
+    "raw_text": "大葉大學視光系赴美臨床實習  深化國際視光教育交流\n\n查看原圖\n大葉大學視光學系持續推動視光教育國際化，並連續多年獲得教育部「學海築夢計畫」補助。2025年1月，由林淑媛老師帶領四名學生陳筱芹、蔡?璇、魏士昕及林鈺璇，前往美國太平洋大學視光學院（Pacific University College of Optometry, PUCO），展開為期一個月的海外研修與臨床實習。\r\n實習期間，學生除了與太平洋大學視光學院學生共同參與專業學習，也進入當地視光醫療場域進行臨床實務學習，實際了解眼部檢查流程、病人照護方式及臨床專業分工，進一步認識美國視光教育及臨床實務模式。透過不同醫療與教育環境的學習經驗，學生不僅能將課堂所學與臨床實務相互結合，也能比較台灣與美國視光專業發展及臨床照護模式的差異。\r\n透過教育部學海築夢海外實習計畫，不僅能提升學生的視光專業知識與臨床實務能力，也有助於培養國際溝通能力及跨文化學習經驗，進一步拓展國際視野。對於未來有意繼續攻讀碩博士學位，或朝海外視光專業領域發展的學生而言，更能藉由海外實習提早接觸不同國家的視光教育與醫療環境，為後續升學及職涯發展奠定基礎。\r\n大葉大學視光學系期望持續深化與海外視光教育機構的交流與合作，提供學生更多國際學習與臨床實習機會，讓學生從課堂走入不同國家的臨床場域，累積專業實務與跨文化學習經驗，培育兼具視光專業能力、臨床實務經驗與國際視野的人才。",
+    "content_hash": "f2dceb168d9c83ef",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": false,
+    "category": "other",
+    "summary": "大葉大學視光學系報導過去學生赴美國太平洋大學視光學院進行海外研修與臨床實習之成果。本公告為活動成果與經驗分享，並非當前可供學生申請之開放機會。",
+    "highlights": [
+      "視光系獲教育部學海築夢計畫補助",
+      "前往美國太平洋大學進行臨床實習",
+      "實際了解當地眼部檢查與病人照護",
+      "拓展國際視野並奠定未來職涯基礎"
+    ],
+    "tags": [
+      "視光",
+      "海外實習",
+      "學海築夢",
+      "國際交流"
+    ],
+    "deadline_at": null,
+    "deadline_text": null,
+    "starts_at": null,
+    "benefit": {
+      "amount_twd": null,
+      "text": null
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": null,
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [],
+      "source_text": null
+    },
+    "requirements": {
+      "interview": null,
+      "online": null,
+      "team_size": null,
+      "documents": []
+    },
+    "goal_tags": [
+      "study_abroad",
+      "employment",
+      "graduate_school"
+    ],
+    "confidence": "high",
+    "issues": [
+      "此公告為活動成果報導，非學生可申請之機會"
+    ]
+  }
+}

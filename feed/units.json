@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T11:55:57+08:00",
+  "generated_at": "2026-12-18T14:31:30+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-18"
@@ -48,6 +48,136 @@
       }
     },
     {
+      "id": "dyu-dept-5005",
+      "name": "多媒體數位內容學位學程",
+      "short_name": "多媒體數位內容學位學程",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5005,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5011",
+      "name": "機械與自動化工程學系",
+      "short_name": "機械與自動化工程學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5011,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5022",
+      "name": "工業工程與管理學系",
+      "short_name": "工業工程與管理學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5022,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5040",
+      "name": "電機工程學系",
+      "short_name": "電機工程學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5040,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5042",
+      "name": "半導體學士學位學程",
+      "short_name": "半導體學士學位學程",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5042,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5052",
+      "name": "食品暨應用生物科技學系",
+      "short_name": "食品暨應用生物科技學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5052,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5060",
+      "name": "空間設計學系",
+      "short_name": "空間設計學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5060,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5070",
+      "name": "造形藝術學系",
+      "short_name": "造形藝術學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5070,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5082",
+      "name": "消防安全學士學位學程",
+      "short_name": "消防安全學士學位學程",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5082,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5083",
+      "name": "環境與安全工程學系",
+      "short_name": "環境與安全工程學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5083,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5091",
+      "name": "傳播藝術學士學位學程",
+      "short_name": "傳播藝術學士學位學程",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5091,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5096",
+      "name": "多媒體數位內容學士學位學程",
+      "short_name": "多媒體數位內容學士學位學程",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5096,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5098",
+      "name": "AI創新設計學士學位學程",
+      "short_name": "AI創新設計學士學位學程",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5098,
+        "org_ID": null
+      }
+    },
+    {
       "id": "dyu-dept-5100",
       "name": "資訊工程學系",
       "short_name": "資工系",
@@ -78,6 +208,26 @@
       }
     },
     {
+      "id": "dyu-dept-5121",
+      "name": "會計與資訊管理學系",
+      "short_name": "會計與資訊管理學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5121,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5131",
+      "name": "人力資源暨公共關係學系",
+      "short_name": "人力資源暨公共關係學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5131,
+        "org_ID": null
+      }
+    },
+    {
       "id": "dyu-dept-5140",
       "name": "會計資訊學系",
       "short_name": "會計資訊系",
@@ -86,15 +236,251 @@
         "pool_ID": 5140,
         "org_ID": null
       }
+    },
+    {
+      "id": "dyu-dept-5164",
+      "name": "觀光休閒學系",
+      "short_name": "觀光休閒學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5164,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5171",
+      "name": "運動事業管理學系",
+      "short_name": "運動事業管理學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5171,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5172",
+      "name": "運動健康管理學系",
+      "short_name": "運動健康管理學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5172,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5180",
+      "name": "生物資源學系",
+      "short_name": "生物資源學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5180,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5190",
+      "name": "財務金融學系",
+      "short_name": "財務金融學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5190,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5212",
+      "name": "英語學系",
+      "short_name": "英語學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5212,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5220",
+      "name": "應用日語學系",
+      "short_name": "應用日語學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5220,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5232",
+      "name": "全校國際生大一不分系學士學位學程",
+      "short_name": "全校國際生大一不分系學士學位學程",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5232,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5240",
+      "name": "材料科學與工程學系",
+      "short_name": "材料科學與工程學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5240,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5250",
+      "name": "藥用植物與保健學系",
+      "short_name": "藥用植物與保健學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5250,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5251",
+      "name": "藥用植物與食品保健學系",
+      "short_name": "藥用植物與食品保健學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5251,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5270",
+      "name": "餐旅管理學系",
+      "short_name": "餐旅管理學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5270,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5280",
+      "name": "護理學系",
+      "short_name": "護理學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5280,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5285",
+      "name": "學士後護理學系",
+      "short_name": "學士後護理學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5285,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5286",
+      "name": "職能治療學系",
+      "short_name": "職能治療學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5286,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5290",
+      "name": "視光學系",
+      "short_name": "視光學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5290,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5511",
+      "name": "分子生物科技學系",
+      "short_name": "分子生物科技學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5511,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5512",
+      "name": "生物醫學系",
+      "short_name": "生物醫學系",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5512,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5602",
+      "name": "資訊管理學系（pool 5602）",
+      "short_name": "資訊管理學系（pool 5602）",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5602,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-dept-5659",
+      "name": "烘焙暨飲料調製學士學位學程",
+      "short_name": "烘焙暨飲料調製學士學位學程",
+      "kind": "department",
+      "source": {
+        "pool_ID": 5659,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-board-4",
+      "name": "徵才／工讀公告",
+      "short_name": "徵才工讀",
+      "kind": "office",
+      "source": {
+        "pool_ID": 4,
+        "org_ID": null
+      }
+    },
+    {
+      "id": "dyu-board-21",
+      "name": "新生獎學金訊息",
+      "short_name": "新生獎學金",
+      "kind": "office",
+      "source": {
+        "pool_ID": 21,
+        "org_ID": null
+      }
     }
   ],
   "posts": [
+    {
+      "id": "dyu-bulletin-900971",
+      "unit_id": "dyu-dept-5070",
+      "title": "展訊：浮世逍遙遊：時空行者蔡志忠的藝與道特展",
+      "published_at": "2026-12-17",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900971&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
     {
       "id": "dyu-bulletin-900639",
       "unit_id": "dyu-office-2700",
       "title": "115學年第1學期寒假住宿公告",
       "published_at": "2026-12-17",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900639&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900347",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學財務金融學系誠徵助理教授級（含）以上專案教師乙名（延長）徵才公告",
+      "published_at": "2026-12-17",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900347&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -114,11 +500,75 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900978",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵選：「2027 Made In Taiwan-新人推薦特區」",
+      "published_at": "2026-12-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900978&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900978"
+    },
+    {
+      "id": "dyu-bulletin-900951",
+      "unit_id": "dyu-board-4",
+      "title": "《活動訊息》勞發署中彰投分署員林就業中心舉辦「矽引未來  職等你來」徵才活動，歡迎踴躍參加！",
+      "published_at": "2026-12-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900951&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900948",
+      "unit_id": "dyu-dept-5005",
+      "title": "<特殊選才> 116 學年度特殊選才口試通知單與口試時間一覽表",
+      "published_at": "2026-12-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900948&pool_ID=5005&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900948",
+      "unit_id": "dyu-dept-5096",
+      "title": "<特殊選才> 116 學年度特殊選才口試通知單與口試時間一覽表",
+      "published_at": "2026-12-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900948&pool_ID=5096&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900943",
+      "unit_id": "dyu-dept-5098",
+      "title": "<特殊選才> 116 學年度特殊選才口試通知單與口試時間一覽表",
+      "published_at": "2026-12-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900943&pool_ID=5098&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900938",
       "unit_id": "dyu-office-2400",
       "title": "〈招生公告〉116學年度特殊選才招生「口試通知單」",
       "published_at": "2026-12-16",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900938&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900936",
+      "unit_id": "dyu-dept-5164",
+      "title": "116學年度觀休系特殊選才面試通知單暨面試時間表",
+      "published_at": "2026-12-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900936&pool_ID=5164&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900945",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學學士後護理學系徵聘助理教授級（含）以上專任教師乙名徵才公告",
+      "published_at": "2026-12-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900945&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900944",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學誠徵約僱園藝人員乙名徵才公告",
+      "published_at": "2026-12-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900944&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -128,6 +578,54 @@
       "published_at": "2026-12-15",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900942&pool_ID=1&isHidden=1&goBack=1",
       "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900939",
+      "unit_id": "dyu-dept-5212",
+      "title": "[徵才公告]大葉大學語言教學資源中心誠徵專案助理一名",
+      "published_at": "2026-12-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900939&pool_ID=5212&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900939",
+      "unit_id": "dyu-board-4",
+      "title": "[徵才公告]大葉大學語言教學資源中心誠徵專案助理一名",
+      "published_at": "2026-12-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900939&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900921",
+      "unit_id": "dyu-dept-5022",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署資訊應用職類聘用助理訓練師職缺1名",
+      "published_at": "2026-12-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900921&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900921",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署資訊應用職類聘用助理訓練師職缺1名",
+      "published_at": "2026-12-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900921&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900918",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵件：2027縫隙計畫KMFA：IN-BETWEEN",
+      "published_at": "2026-12-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900918&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900918"
+    },
+    {
+      "id": "dyu-bulletin-900917",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵件：116年八塊厝藝術村藝術駐村計畫",
+      "published_at": "2026-12-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900917&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900917"
     },
     {
       "id": "dyu-bulletin-33433",
@@ -146,11 +644,35 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-83731",
+      "unit_id": "dyu-dept-5270",
+      "title": "報名資訊-115-2-多益英語強檔課程",
+      "published_at": "2026-12-13",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83731&pool_ID=5270&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900841",
+      "unit_id": "dyu-board-4",
+      "title": "《轉知》台灣美光記憶體股份有限公司「2027美光多元職涯工作坊」課程EDM簡章",
+      "published_at": "2026-12-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900841&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900667",
       "unit_id": "dyu-office-2400",
       "title": "[Course Registration] Academic Year 115, Semester 2: Web-based Course Registration (Primary Election) Guidelines for All Programs",
       "published_at": "2026-12-11",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900667&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900826",
+      "unit_id": "dyu-dept-5190",
+      "title": "財金系116學年多元招生資訊",
+      "published_at": "2026-12-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900826&pool_ID=5190&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -162,6 +684,22 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900787",
+      "unit_id": "dyu-dept-5042",
+      "title": "半導體企業提前卡位人才！宜特科技赴大葉大學開講　分享檢測分析實務",
+      "published_at": "2026-12-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900787&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900780",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵稿：2027 藝起創變：藝術教育的賦能與未來研討會",
+      "published_at": "2026-12-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900780&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84699",
       "unit_id": "dyu-office-2700",
       "title": "《助學金》115學年度第1學期不利處境學生助學計畫「生活助學金」申請須知",
@@ -170,11 +708,67 @@
       "announcement_id": "dyu-bulletin-84699"
     },
     {
+      "id": "dyu-bulletin-900776",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》臺北市就業服務處115年12月12日(五)舉辦Team Taipei 挺就業「中高齡友善企業聯合就業博覽會」活動，歡迎踴躍參加。",
+      "published_at": "2026-12-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900776&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900775",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》日本臺灣教育中心舉辦「日本留學生就業輔導講座」，觀迎本校日本留學生踴躍參加。",
+      "published_at": "2026-12-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900775&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900771",
+      "unit_id": "dyu-dept-5220",
+      "title": "2027年山口大學秋季留學說明會的招募通知",
+      "published_at": "2026-12-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900771&pool_ID=5220&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900771",
+      "unit_id": "dyu-dept-5232",
+      "title": "2027年山口大學秋季留學說明會的招募通知",
+      "published_at": "2026-12-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900771&pool_ID=5232&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900768",
       "unit_id": "dyu-office-2400",
       "title": "〈招生公告〉116學年度研究所甄試正(備)取生報到（遞補）意願回覆注意事項",
       "published_at": "2026-12-09",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900768&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900767",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機系與半導導學程聯合系週會談科技業求職/從晶圓廠面試到第一份勞動契約",
+      "published_at": "2026-12-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900767&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900767",
+      "unit_id": "dyu-dept-5042",
+      "title": "大葉大學電機系與半導導學程聯合系週會談科技業求職/從晶圓廠面試到第一份勞動契約",
+      "published_at": "2026-12-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900767&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84600",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學學生事務處徵聘專案助理乙名（延長）徵才公告（二）",
+      "published_at": "2026-12-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84600&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -194,11 +788,35 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-36998",
+      "unit_id": "dyu-dept-5240",
+      "title": "＜高教深耕＞115-1學期中文能力檢定補考時程",
+      "published_at": "2026-12-08",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=36998&pool_ID=5240&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-33122",
       "unit_id": "dyu-dept-5100",
       "title": "〈大一週會〉「環保講座-淨零綠生活」2026/12/9(三)下午3:20-觀光餐旅大樓M109，請資工系全體大一(含國際專修部)學生準時參加！",
       "published_at": "2026-12-08",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=33122&pool_ID=5100&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900709",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機系邀請青年高中水電技術科師生參訪/從室內配線到半導體製程,體驗科技實作魅力",
+      "published_at": "2026-12-07",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900709&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900709",
+      "unit_id": "dyu-dept-5042",
+      "title": "大葉大學電機系邀請青年高中水電技術科師生參訪/從室內配線到半導體製程,體驗科技實作魅力",
+      "published_at": "2026-12-07",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900709&pool_ID=5042&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -208,6 +826,14 @@
       "published_at": "2026-12-07",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900703&pool_ID=5100&isHidden=1&goBack=1",
       "announcement_id": "dyu-bulletin-900703"
+    },
+    {
+      "id": "dyu-bulletin-900696",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵稿：2027藝術才能專長領域輔導團年度研討會",
+      "published_at": "2026-12-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900696&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
     },
     {
       "id": "dyu-bulletin-900695",
@@ -226,11 +852,35 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-62104",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機工程學系實驗室介紹影片 Video introducing the laboratories of the Department of Electrical Engineering, Da-Yeh University",
+      "published_at": "2026-12-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=62104&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900683",
       "unit_id": "dyu-office-2900",
       "title": "重要_有關研究倫理送審要求日益受到重視，相關資訊(如附檔)，請轉知所屬老師、學生及同仁知悉。",
       "published_at": "2026-12-02",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900683&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900681",
+      "unit_id": "dyu-dept-5212",
+      "title": "[轉知]「I want to Test My English 英語自主檢測系統 115學年度上學期大專場次線上說明會」資訊",
+      "published_at": "2026-12-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900681&pool_ID=5212&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900668",
+      "unit_id": "dyu-dept-5070",
+      "title": "研討會：文化脈絡下的藝術教育應用：社會情緒、創新課程與系統重構研討會",
+      "published_at": "2026-12-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900668&pool_ID=5070&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -242,6 +892,14 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900636",
+      "unit_id": "dyu-dept-5011",
+      "title": "115-2班級課表（Class Schedule for Class 115-2）",
+      "published_at": "2026-12-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900636&pool_ID=5011&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900665",
       "unit_id": "dyu-office-2700",
       "title": "衛生福利部調整「青（少）年照顧者支持服務計畫」 服務內容一案，請本校協助宣導周知。",
@@ -250,11 +908,43 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900664",
+      "unit_id": "dyu-dept-5022",
+      "title": "《徵才訊息》威力美語徵才｜櫃檯行政老師",
+      "published_at": "2026-12-01",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900664&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900664",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才訊息》威力美語徵才｜櫃檯行政老師",
+      "published_at": "2026-12-01",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900664&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900662",
       "unit_id": "dyu-office-2400",
       "title": "《選課》115-2學期各學制課程WEB電腦選課初選注意事項",
       "published_at": "2026-12-01",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900662&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900661",
+      "unit_id": "dyu-dept-5220",
+      "title": "2027年大葉大學應用日語學系學術研討會-徵稿公告",
+      "published_at": "2026-12-01",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900661&pool_ID=5220&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900660",
+      "unit_id": "dyu-dept-5220",
+      "title": "《大葉應用日語學報》第22期公開徵稿",
+      "published_at": "2026-12-01",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900660&pool_ID=5220&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -291,6 +981,14 @@
     },
     {
       "id": "dyu-bulletin-37317",
+      "unit_id": "dyu-dept-5121",
+      "title": "《寒假轉學》115-2學期會計與資管系寒假轉學招生開跑囉(網路報名，至116/01/11截止)",
+      "published_at": "2026-11-30",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=37317&pool_ID=5121&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-37317",
       "unit_id": "dyu-dept-5140",
       "title": "《寒假轉學》115-2學期會計與資管系寒假轉學招生開跑囉(網路報名，至116/01/11截止)",
       "published_at": "2026-11-30",
@@ -314,6 +1012,14 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900578",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機系師生參訪漢翔航空公司",
+      "published_at": "2026-11-26",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900578&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900496",
       "unit_id": "dyu-office-2700",
       "title": "《就學貸款》115-1 就學貸款溢貸款項(校外住宿費、書籍費)第二梯次核退公告",
@@ -331,10 +1037,42 @@
     },
     {
       "id": "dyu-bulletin-900552",
+      "unit_id": "dyu-dept-5121",
+      "title": "《會資好事報》捷報！恭喜本系常棕盛副教授榮獲本校「115學年度研發卓越教師」！",
+      "published_at": "2026-11-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900552&pool_ID=5121&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900552",
       "unit_id": "dyu-dept-5140",
       "title": "《會資好事報》捷報！恭喜本系常棕盛副教授榮獲本校「115學年度研發卓越教師」！",
       "published_at": "2026-11-25",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900552&pool_ID=5140&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900552",
+      "unit_id": "dyu-dept-5602",
+      "title": "《會資好事報》捷報！恭喜本系常棕盛副教授榮獲本校「115學年度研發卓越教師」！",
+      "published_at": "2026-11-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900552&pool_ID=5602&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900550",
+      "unit_id": "dyu-dept-5164",
+      "title": "116學年度觀休系碩士班甄試通知單及面試時間表",
+      "published_at": "2026-11-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900550&pool_ID=5164&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900528",
+      "unit_id": "dyu-dept-5011",
+      "title": "《 師生獲獎  》 2026『跨域賦能× 智造未來』研討會論文優良獎",
+      "published_at": "2026-11-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900528&pool_ID=5011&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -343,6 +1081,30 @@
       "title": "〈公告〉116學年度研究所碩士班及博士班甄試「面試通知單」",
       "published_at": "2026-11-25",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900526&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900525",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》116年臺北捷運公司大專院校學生實習計畫",
+      "published_at": "2026-11-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900525&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900525"
+    },
+    {
+      "id": "dyu-bulletin-900524",
+      "unit_id": "dyu-dept-5040",
+      "title": "116學年度大葉電機系碩士班甄試入學口試通知單暨時間表",
+      "published_at": "2026-11-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900524&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900519",
+      "unit_id": "dyu-dept-5512",
+      "title": "演講公告",
+      "published_at": "2026-11-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900519&pool_ID=5512&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -355,10 +1117,106 @@
     },
     {
       "id": "dyu-bulletin-31026",
+      "unit_id": "dyu-dept-5121",
+      "title": "《碩班甄試》116學年度會計與資訊管理學系碩士班甄試面試通知單",
+      "published_at": "2026-11-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=31026&pool_ID=5121&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-31026",
       "unit_id": "dyu-dept-5140",
       "title": "《碩班甄試》116學年度會計與資訊管理學系碩士班甄試面試通知單",
       "published_at": "2026-11-25",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=31026&pool_ID=5140&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900513",
+      "unit_id": "dyu-dept-5060",
+      "title": "大葉大學116學年度建築研究所碩士班面試通知",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900513&pool_ID=5060&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900511",
+      "unit_id": "dyu-dept-5290",
+      "title": "(面試公告)116學年度視光學系碩士班甄試",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900511&pool_ID=5290&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900510",
+      "unit_id": "dyu-dept-5212",
+      "title": "[轉知]教育部青年發展署推動116年「青年百億海外圓夢基金計畫」",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900510&pool_ID=5212&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900509",
+      "unit_id": "dyu-dept-5512",
+      "title": "116學年度生物醫學系碩士班甄試-面試通知單",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900509&pool_ID=5512&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900508",
+      "unit_id": "dyu-dept-5212",
+      "title": "[轉知]2027-2028國際語言助理交換計畫說明會",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900508&pool_ID=5212&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900506",
+      "unit_id": "dyu-dept-5212",
+      "title": "[轉知]教育部函轉捷克經濟文化辦事處辦理線上留學說明會資訊",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900506&pool_ID=5212&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900503",
+      "unit_id": "dyu-dept-5083",
+      "title": "<招生公告>116學年度博士班甄試入學-面試通知單",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900503&pool_ID=5083&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900501",
+      "unit_id": "dyu-dept-5083",
+      "title": "<招生公告>116學年度碩士班甄試入學-面試通知單",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900501&pool_ID=5083&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900489",
+      "unit_id": "dyu-dept-5251",
+      "title": "大葉大學116學年度藥用植物與食品保健學系碩士班甄試-面試通知單",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900489&pool_ID=5251&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900487",
+      "unit_id": "dyu-dept-5171",
+      "title": "116學年度運動健康管理學系碩士班甄試 面試通知單",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900487&pool_ID=5171&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900487",
+      "unit_id": "dyu-dept-5172",
+      "title": "116學年度運動健康管理學系碩士班甄試 面試通知單",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900487&pool_ID=5172&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -367,6 +1225,14 @@
       "title": "《轉知》勞動部勞動力發展署中彰投分署一日職訓體驗活動計畫",
       "published_at": "2026-11-24",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900480&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900479",
+      "unit_id": "dyu-dept-5042",
+      "title": "115年12月5日(六) TQC 校園考試場次及試場公布",
+      "published_at": "2026-11-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900479&pool_ID=5042&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -394,6 +1260,22 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900474",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學資訊工程學系徵聘助理教授級（含）以上全職教師二名徵才公告",
+      "published_at": "2026-11-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900474&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900432",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》國家發展委員會檔案管理局(116)年寒假實習學生開放申請事宜",
+      "published_at": "2026-11-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900432&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900432"
+    },
+    {
       "id": "dyu-bulletin-900431",
       "unit_id": "dyu-office-2700",
       "title": "《轉知》「116年產業新尖兵計畫—AI機器學習與資料科學人才養成班」及「116年產業新尖兵計畫—智慧零售與 AI Agent 應用實務班」招生訊息",
@@ -410,12 +1292,60 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900430",
+      "unit_id": "dyu-dept-5212",
+      "title": "[轉知]115學年度「2027 輔仁大學外語學院研究生學術研討會：新世代?新視野-文學、文化、語言與科技的跨界對話」",
+      "published_at": "2026-11-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900430&pool_ID=5212&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900418",
+      "unit_id": "dyu-dept-5070",
+      "title": "展訊：海風．印記：來自島嶼的 ECO藝術宣言",
+      "published_at": "2026-11-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900418&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900417",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學國際語言中心誠徵專案英語教師乙名中、英文徵才公告",
+      "published_at": "2026-11-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900417&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900413",
+      "unit_id": "dyu-dept-5040",
+      "title": "室內配線乙級&丙級證照班，熱情招生中!",
+      "published_at": "2026-11-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900413&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-27874",
       "unit_id": "dyu-dept-5100",
       "title": "〈幹部研習〉與校長有約座談會─2026/11/18(三)下午3:20─觀光學院M205，資工系由各班代、副班代及系學會長代表準時參加！",
       "published_at": "2026-11-18",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=27874&pool_ID=5100&isHidden=1&goBack=1",
       "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900394",
+      "unit_id": "dyu-dept-5091",
+      "title": "大葉大學 設計暨藝術學院碩士班 116學年碩士班甄試開始報名!!",
+      "published_at": "2026-11-17",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900394&pool_ID=5091&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900393",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》116年台灣高鐵全年實習方案",
+      "published_at": "2026-11-17",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900393&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900393"
     },
     {
       "id": "dyu-bulletin-900387",
@@ -426,11 +1356,83 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900387",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》辦理「2027年全球傑出僑生校友選拔」活動",
+      "published_at": "2026-11-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900387&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900386",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》財團法人伊甸社會福利基金會提供115年下學期實習單位資訊",
+      "published_at": "2026-11-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900386&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900386"
+    },
+    {
       "id": "dyu-bulletin-900385",
       "unit_id": "dyu-office-2700",
       "title": "《轉知》2026「實習打工故事競賽」人氣投票活動開跑，參與投票即可抽LINE POINTS 500點。",
       "published_at": "2026-11-16",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900385&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900382",
+      "unit_id": "dyu-dept-5512",
+      "title": "11/19演講公告",
+      "published_at": "2026-11-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900382&pool_ID=5512&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900380",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學與越南肯特科技大學簽署合作協議 共育國際科技人才",
+      "published_at": "2026-11-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900380&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900380",
+      "unit_id": "dyu-dept-5042",
+      "title": "大葉大學與越南肯特科技大學簽署合作協議 共育國際科技人才",
+      "published_at": "2026-11-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900380&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900378",
+      "unit_id": "dyu-dept-5022",
+      "title": "《徵才資訊》臺北市政府衛生局「約聘企劃師」及「約用管理師」徵才資訊",
+      "published_at": "2026-11-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900378&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900378",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才資訊》臺北市政府衛生局「約聘企劃師」及「約用管理師」徵才資訊",
+      "published_at": "2026-11-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900378&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900376",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機工程學系公開表揚學業成績優異學生",
+      "published_at": "2026-11-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900376&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900350",
+      "unit_id": "dyu-dept-5251",
+      "title": "115-1生物多樣性應用共築永續微學程活動",
+      "published_at": "2026-11-13",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900350&pool_ID=5251&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -450,12 +1452,36 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900338",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》中央銀行 115 年駕駛甄選",
+      "published_at": "2026-11-13",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900338&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900333",
       "unit_id": "dyu-office-2700",
       "title": "◇◆訊息轉知◇◆ 115年度第2次原住民族語言能力認證測驗補助交通、住宿及工作費實施計畫",
       "published_at": "2026-11-12",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900333&pool_ID=1&isHidden=1&goBack=1",
       "announcement_id": "dyu-bulletin-900333"
+    },
+    {
+      "id": "dyu-bulletin-900322",
+      "unit_id": "dyu-board-4",
+      "title": "《轉知》勞動部勞動力發展署中彰投分署-「AI數位轉型應用培訓據點-AI智慧辦公與數位轉型實戰班」課程訊息",
+      "published_at": "2026-11-12",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900322&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900321",
+      "unit_id": "dyu-dept-5040",
+      "title": "賀！大葉大學電機系智慧採果機器人研發成果榮獲國科會產學成果海報組優良獎",
+      "published_at": "2026-11-12",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900321&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
     },
     {
       "id": "dyu-bulletin-900320",
@@ -474,11 +1500,35 @@
       "announcement_id": "dyu-bulletin-32666"
     },
     {
+      "id": "dyu-bulletin-900313",
+      "unit_id": "dyu-dept-5070",
+      "title": "展訊：虛實交映—日本當代女性藝術家的雙向感知",
+      "published_at": "2026-11-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900313&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900312",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵件：2027基隆潮藝術－藝術孵育計畫",
+      "published_at": "2026-11-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900312&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900312"
+    },
+    {
       "id": "dyu-bulletin-900307",
       "unit_id": "dyu-office-2700",
       "title": "公告財政中心查調結果：《助學金》115學年不利處境學生助學計畫「助學金」(家庭年所得在90萬以下)",
       "published_at": "2026-11-11",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900307&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900295",
+      "unit_id": "dyu-dept-5070",
+      "title": "研討會：藝教30－全國藝術教育論壇",
+      "published_at": "2026-11-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900295&pool_ID=5070&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -514,11 +1564,35 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900296",
+      "unit_id": "dyu-dept-5070",
+      "title": "展訊：2026苗栗陶藝術節",
+      "published_at": "2026-11-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900296&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900286",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》樹谷分公司生活科學館116年寒假實習活動",
+      "published_at": "2026-11-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900286&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900286"
+    },
+    {
       "id": "dyu-bulletin-900283",
       "unit_id": "dyu-office-2700",
       "title": "轉知彰化縣政府「115年交通安全宣導短影音」",
       "published_at": "2026-11-10",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900283&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900275",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機系舉辦「軍艦戰鬥系統設計實務」專題演講/深入國艦國造核心技術,拓展學生跨領域工程視野",
+      "published_at": "2026-11-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900275&pool_ID=5040&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -530,11 +1604,35 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900270",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學總務處誠徵約僱司機人員乙名徵才公告",
+      "published_at": "2026-11-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900270&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900269",
       "unit_id": "dyu-office-2700",
       "title": "函轉教育部（115）年度詐騙防制宣導「教育部與內政部致同學的一封信」1份(如附件)",
       "published_at": "2026-11-09",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900269&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900243",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》臺灣港務股份有限公司「116年度招募說明會」",
+      "published_at": "2026-11-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900243&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900243",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》臺灣港務股份有限公司「116年度招募說明會」",
+      "published_at": "2026-11-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900243&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -562,12 +1660,44 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-83730",
+      "unit_id": "dyu-dept-5270",
+      "title": "報考資訊-115-1英檢校園考-多益測驗(TOEIC Listening and Reading Test)",
+      "published_at": "2026-11-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83730&pool_ID=5270&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-30607",
       "unit_id": "dyu-dept-5100",
       "title": "〈年會〉SITCON 2027 學生計算機年會，即日起開放申請至2027年2月5日，歡迎有興趣師長及學生踴躍申請！",
       "published_at": "2026-11-06",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=30607&pool_ID=5100&isHidden=1&goBack=1",
       "announcement_id": "dyu-bulletin-30607"
+    },
+    {
+      "id": "dyu-bulletin-900201",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》臺北市就業服務處辦理115年第11次專案技工暨年度約僱人員甄選",
+      "published_at": "2026-11-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900201&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900201",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》臺北市就業服務處辦理115年第11次專案技工暨年度約僱人員甄選",
+      "published_at": "2026-11-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900201&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900200",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》九連環境開發股份有限公司誠徵環境採樣工程師、化學分析品管工程師",
+      "published_at": "2026-11-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900200&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
     },
     {
       "id": "dyu-bulletin-900194",
@@ -594,11 +1724,51 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900185",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》秀傳醫療體系招募新鮮人，另有提供工讀機會，歡迎踴躍投遞。",
+      "published_at": "2026-11-04",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900185&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-30750",
       "unit_id": "dyu-dept-5100",
       "title": "〈幹部研習〉教務座談會 115/11/4(三)下午3:20─行政大樓A505會議室，資工系統一由各班學藝代表準時參加！",
       "published_at": "2026-11-04",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=30750&pool_ID=5100&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900177",
+      "unit_id": "dyu-dept-5022",
+      "title": "國家原子能科技研究院115年11月2日至115年11月22日延長公告院聘甄選資訊",
+      "published_at": "2026-11-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900177&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900177",
+      "unit_id": "dyu-board-4",
+      "title": "國家原子能科技研究院115年11月2日至115年11月22日延長公告院聘甄選資訊",
+      "published_at": "2026-11-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900177&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900170",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機系舉辦國際專修部迎新活動/ 特色實驗室導覽體驗,展現電機科技教學成果",
+      "published_at": "2026-11-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900170&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900156",
+      "unit_id": "dyu-dept-5070",
+      "title": "研討會：2027生活美學與美術產業國際學術研討會",
+      "published_at": "2026-11-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900156&pool_ID=5070&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -618,6 +1788,62 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900113",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》 仁安牙醫診所誠徵正職／長期兼職牙醫助理",
+      "published_at": "2026-10-30",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900113&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900112",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機系舉辦「重點產業專班」歡迎會/全英語授課接軌國際培育跨國專業人才",
+      "published_at": "2026-10-30",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900112&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900103",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知 》財團法人臺灣海洋保育與漁業永續基金會徵僱港口查報員9名、沿近海觀察員1名及漁船監控技 術員3名，共計13名人員",
+      "published_at": "2026-10-30",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900103&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900103",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知 》財團法人臺灣海洋保育與漁業永續基金會徵僱港口查報員9名、沿近海觀察員1名及漁船監控技 術員3名，共計13名人員",
+      "published_at": "2026-10-30",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900103&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900096",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機系半導體真空製程專班開訓/ 攜手傑笙真空培育國際半導體產業人才",
+      "published_at": "2026-10-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900096&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900046",
+      "unit_id": "dyu-dept-5022",
+      "title": "《徵才資訊》勞動部勞動力發展署桃竹苗分署建築職類聘用助理訓練師職缺1名",
+      "published_at": "2026-10-28",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900046&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900046",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才資訊》勞動部勞動力發展署桃竹苗分署建築職類聘用助理訓練師職缺1名",
+      "published_at": "2026-10-28",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900046&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900045",
       "unit_id": "dyu-office-2400",
       "title": "《公告》受理115學年度第2學期各學制轉系（所、學位學程）申請(11/2-11/6)。",
@@ -626,11 +1852,107 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-900025",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》勞動部勞動力發展署桃竹苗分署資訊應用職類聘用助理訓練師職缺2名徵才",
+      "published_at": "2026-10-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900025&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900025",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》勞動部勞動力發展署桃竹苗分署資訊應用職類聘用助理訓練師職缺2名徵才",
+      "published_at": "2026-10-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900025&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900024",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》桃園國際機場股份有限公司115年新進從業人員招募甄試",
+      "published_at": "2026-10-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900024&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900024",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》桃園國際機場股份有限公司115年新進從業人員招募甄試",
+      "published_at": "2026-10-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900024&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900023",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》臺灣菸酒股份有限公司115年從業職員及從業評價職位人員甄試招募資訊",
+      "published_at": "2026-10-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900023&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900023",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》臺灣菸酒股份有限公司115年從業職員及從業評價職位人員甄試招募資訊",
+      "published_at": "2026-10-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900023&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900022",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》臺北市就業服務處115年11月13日(五)舉辦「馬躍前程，羊啟薪章」聯合徵才活動，歡迎踴躍參加。",
+      "published_at": "2026-10-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900022&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-900020",
       "unit_id": "dyu-office-2400",
       "title": "因應薔琵颱風來襲，依據彰化縣政府公告，本校課程10/23（週五）停止上課一天。",
       "published_at": "2026-10-22",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900020&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900018",
+      "unit_id": "dyu-dept-5512",
+      "title": "2026年專題研究競賽公告",
+      "published_at": "2026-10-22",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900018&pool_ID=5512&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900018"
+    },
+    {
+      "id": "dyu-bulletin-900016",
+      "unit_id": "dyu-dept-5251",
+      "title": "競賽公告：中藥標本創意競賽",
+      "published_at": "2026-10-22",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900016&pool_ID=5251&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-900016"
+    },
+    {
+      "id": "dyu-bulletin-900003",
+      "unit_id": "dyu-dept-5280",
+      "title": "116學年度護理學系研究所甄試招生資訊",
+      "published_at": "2026-10-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900003&pool_ID=5280&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84905",
+      "unit_id": "dyu-board-4",
+      "title": "(轉知)116年教育部華語文教師薦送東南亞地區人才招募 說明會",
+      "published_at": "2026-10-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84905&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84901",
+      "unit_id": "dyu-dept-5280",
+      "title": "2027年 基本創傷救命術BLS&BTLS證照班報名資訊",
+      "published_at": "2026-10-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84901&pool_ID=5280&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -650,11 +1972,67 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84894",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學學生事務處徵聘專案助理乙名徵才公告",
+      "published_at": "2026-10-20",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84894&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-28288",
       "unit_id": "dyu-dept-5100",
       "title": "〈大二週會〉「校外賃居講座」2026/10/21(三)下午3:20--觀光餐旅大樓M109演議廳，請資工系全體大二學生(含國際專修部大二)準時參加！",
       "published_at": "2026-10-20",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=28288&pool_ID=5100&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84884",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》 聯華電子 學期設備實習線上說明會開放報名，歡迎有興趣同學報名參加。",
+      "published_at": "2026-10-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84884&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84884"
+    },
+    {
+      "id": "dyu-bulletin-84883",
+      "unit_id": "dyu-board-4",
+      "title": "《工讀機會》誠泰聯合會計師事務所工讀職缺需求公告",
+      "published_at": "2026-10-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84883&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84882",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才資訊》天工精密股份有限公司職缺需求公告",
+      "published_at": "2026-10-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84882&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84881",
+      "unit_id": "dyu-board-4",
+      "title": "《活動訊息》勞動部勞動力發展署中彰投分署舉辦「矽品精密專案徵才活動」，歡迎踴躍參加！",
+      "published_at": "2026-10-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84881&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84880",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》臺中市政府勞工局就業服務處於115年10月21日(三)辦理「富市台中 就業成功」山線地區樂齡徵才活動，歡迎踴躍參加！",
+      "published_at": "2026-10-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84880&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84873",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學半導體學士學位學程徵聘助理教授級（含）以上全職教師乙名徵才公告",
+      "published_at": "2026-10-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84873&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -674,11 +2052,43 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84853",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》國家表演藝術中心衛武營國家藝術文化中心「116年第一梯次領航就業實習計畫」簡章",
+      "published_at": "2026-10-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84853&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84853"
+    },
+    {
       "id": "dyu-bulletin-84655",
       "unit_id": "dyu-office-2700",
       "title": "《活動訊息》全民國防教育「網際網路有獎徵答活動」實施計畫",
       "published_at": "2026-10-16",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84655&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84824",
+      "unit_id": "dyu-dept-5082",
+      "title": "火災風險評估技術交流會",
+      "published_at": "2026-10-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84824&pool_ID=5082&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84824",
+      "unit_id": "dyu-dept-5083",
+      "title": "火災風險評估技術交流會",
+      "published_at": "2026-10-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84824&pool_ID=5083&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84824",
+      "unit_id": "dyu-dept-5240",
+      "title": "火災風險評估技術交流會",
+      "published_at": "2026-10-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84824&pool_ID=5240&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -690,11 +2100,51 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84780",
+      "unit_id": "dyu-dept-5280",
+      "title": "115學年第2學期「教育部不利處境學生-生活助學金」(原名稱：弱勢學生-生活助學金)申請須知",
+      "published_at": "2026-10-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84780&pool_ID=5280&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84780"
+    },
+    {
       "id": "dyu-bulletin-27881",
       "unit_id": "dyu-dept-5100",
       "title": "《校友流向問卷調查》敬請資工系(所) 109學年(畢業5年)、110學年(畢業3年)及113學年(畢業1年)畢業校友務請於115年10月30日前上網填寫問卷！",
       "published_at": "2026-10-15",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=27881&pool_ID=5100&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84771",
+      "unit_id": "dyu-dept-5070",
+      "title": "展訊：島嶼預言書-人類世的墨跡與炫彩─陳瑞鴻個展",
+      "published_at": "2026-10-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84771&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84503",
+      "unit_id": "dyu-dept-5040",
+      "title": "恭賀本系黃詩詠老師榮升教授",
+      "published_at": "2026-10-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84503&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84500",
+      "unit_id": "dyu-dept-5040",
+      "title": "凝聚新生向心/大葉大學電機系、半導體學程辦理迎新活動",
+      "published_at": "2026-10-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84500&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84497",
+      "unit_id": "dyu-dept-5040",
+      "title": "電機、半導體學什麼？/大葉大學電機系、半導體學程辦理新生學習發展願景說明會",
+      "published_at": "2026-10-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84497&pool_ID=5040&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -730,6 +2180,14 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84735",
+      "unit_id": "dyu-dept-5280",
+      "title": "恭賀!護理學系蔡秀鸞兼任教授入選2026年「全球前2%頂尖科學家」殊榮",
+      "published_at": "2026-10-12",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84735&pool_ID=5280&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84700",
       "unit_id": "dyu-office-2950",
       "title": "[Questionnaire Lucky Draw Event] Complete the 2026 International Students Learning Satisfaction Survey and get a chance to win prizes!",
@@ -754,11 +2212,67 @@
       "announcement_id": "dyu-bulletin-83291"
     },
     {
+      "id": "dyu-bulletin-83291",
+      "unit_id": "dyu-dept-5251",
+      "title": "《助學金》115學年度不利處境學生助學計畫「助學金」(原:弱勢學生助學計畫「助學金」)(家庭年所得在90萬以下)申請須知",
+      "published_at": "2026-10-12",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83291&pool_ID=5251&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83291"
+    },
+    {
+      "id": "dyu-bulletin-83291",
+      "unit_id": "dyu-dept-5270",
+      "title": "《助學金》115學年度不利處境學生助學計畫「助學金」(原:弱勢學生助學計畫「助學金」)(家庭年所得在90萬以下)申請須知",
+      "published_at": "2026-10-12",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83291&pool_ID=5270&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83291"
+    },
+    {
+      "id": "dyu-bulletin-83291",
+      "unit_id": "dyu-dept-5286",
+      "title": "《助學金》115學年度不利處境學生助學計畫「助學金」(原:弱勢學生助學計畫「助學金」)(家庭年所得在90萬以下)申請須知",
+      "published_at": "2026-10-12",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83291&pool_ID=5286&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83291"
+    },
+    {
+      "id": "dyu-bulletin-36300",
+      "unit_id": "dyu-dept-5131",
+      "title": "＜高教深耕＞115-1學期中文能力假日輔導課程報名",
+      "published_at": "2026-10-12",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=36300&pool_ID=5131&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84680",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》國立海洋生物博物館BOT經營廠商海景世界企業股份有限公司115年度半年、一年期實習、暑期實習及暑假夜宿工讀生招募職缺",
+      "published_at": "2026-10-08",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84680&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84680"
+    },
+    {
+      "id": "dyu-bulletin-84661",
+      "unit_id": "dyu-dept-5070",
+      "title": "活動：共織亞洲：集體、社群與共同－2026亞洲 藝術論壇",
+      "published_at": "2026-10-07",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84661&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84633",
       "unit_id": "dyu-office-2400",
       "title": "〈簡章勘誤〉116學年度研究所甄試招生簡章(碩、博士班)10/22～11/23",
       "published_at": "2026-10-07",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84633&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84633",
+      "unit_id": "dyu-dept-5011",
+      "title": "〈簡章勘誤〉116學年度研究所甄試招生簡章(碩、博士班)10/22～11/23",
+      "published_at": "2026-10-07",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84633&pool_ID=5011&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -778,11 +2292,51 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84652",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵件：2027高雄獎",
+      "published_at": "2026-10-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84652&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84652"
+    },
+    {
+      "id": "dyu-bulletin-84651",
+      "unit_id": "dyu-dept-5040",
+      "title": "參觀台中AI應用暨智慧製造展",
+      "published_at": "2026-10-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84651&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84650",
+      "unit_id": "dyu-dept-5042",
+      "title": "參觀台中AI應用暨智慧製造展　探索AI與智慧製造新趨勢/大葉大學電機工程學系及半導體學程參訪舉辦參訪活動",
+      "published_at": "2026-10-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84650&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84647",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學視光學系徵聘助理教授（含）以上全職教師乙名徵才公告",
+      "published_at": "2026-10-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84647&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84646",
       "unit_id": "dyu-office-2700",
       "title": "▲活動訊息▼ 友善校園多元文化教育講座",
       "published_at": "2026-10-06",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84646&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84638",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》國立臺灣師範大學辦理「專責導師」甄選",
+      "published_at": "2026-10-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84638&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -794,11 +2348,99 @@
       "announcement_id": "dyu-bulletin-84637"
     },
     {
+      "id": "dyu-bulletin-65639",
+      "unit_id": "dyu-dept-5280",
+      "title": "116學年度大葉大學護理學系碩士班甄試入學開始招生囉~",
+      "published_at": "2026-10-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=65639&pool_ID=5280&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-65639",
+      "unit_id": "dyu-dept-5285",
+      "title": "116學年度大葉大學護理學系碩士班甄試入學開始招生囉~",
+      "published_at": "2026-10-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=65639&pool_ID=5285&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84602",
       "unit_id": "dyu-office-2700",
       "title": "《訊息轉知》115-116年度中華民國僑生手冊下載",
       "published_at": "2026-10-05",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84602&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-82258",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學電機工程學系聘任全職教師乙名徵才公告",
+      "published_at": "2026-10-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=82258&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84598",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學AI創新設計學士學位學程聘任全職教師乙名徵才公告",
+      "published_at": "2026-10-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84598&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84597",
+      "unit_id": "dyu-dept-5011",
+      "title": "賀榮獲「2026 台灣創新技術博覽會發明競賽」銀獎",
+      "published_at": "2026-10-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84597&pool_ID=5011&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84581",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》「金門酒廠實業股份有限公司115年度生產線儲備技術員甄選」",
+      "published_at": "2026-10-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84581&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84581",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》「金門酒廠實業股份有限公司115年度生產線儲備技術員甄選」",
+      "published_at": "2026-10-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84581&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84580",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》國營臺灣鐵路股份有限公司115年彰化電務段、臺 北電務段、臺北電力段從業人員甄試",
+      "published_at": "2026-10-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84580&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84580",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》國營臺灣鐵路股份有限公司115年彰化電務段、臺 北電務段、臺北電力段從業人員甄試",
+      "published_at": "2026-10-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84580&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84579",
+      "unit_id": "dyu-dept-5511",
+      "title": "賀本系系友黃衍勳獲選中華民國第64屆十大傑出青年",
+      "published_at": "2026-10-01",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84579&pool_ID=5511&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84579",
+      "unit_id": "dyu-dept-5512",
+      "title": "賀本系系友黃衍勳獲選中華民國第64屆十大傑出青年",
+      "published_at": "2026-10-01",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84579&pool_ID=5512&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -818,6 +2460,30 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84540",
+      "unit_id": "dyu-dept-5070",
+      "title": "展訊：《別有天地—張敬創作紀念特展》",
+      "published_at": "2026-09-30",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84540&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84538",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵件：2027堤頂之星2.0徵件補助計畫",
+      "published_at": "2026-09-30",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84538&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84538"
+    },
+    {
+      "id": "dyu-bulletin-83661",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學學生事務處徵聘專案助理乙名徵才公告",
+      "published_at": "2026-09-30",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83661&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-30751",
       "unit_id": "dyu-dept-5100",
       "title": "〈大一週會〉「校園(交通)安全講座」2026/9/30 (三)下午3:20--觀光餐旅大樓M109會議廳，請資工系全體大一學生(含國際專修部一年級)準時參加！",
@@ -831,6 +2497,46 @@
       "title": "招生日程 116學年度各學制招生考試相關日程一覽表",
       "published_at": "2026-09-29",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84529&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84526",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》新北市美術館2027年第一梯次實習生招募計畫",
+      "published_at": "2026-09-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84526&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84526"
+    },
+    {
+      "id": "dyu-bulletin-84525",
+      "unit_id": "dyu-dept-5220",
+      "title": "徵才-亞威科技有限公司",
+      "published_at": "2026-09-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84525&pool_ID=5220&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84469",
+      "unit_id": "dyu-dept-5220",
+      "title": "應用日語學系第10回日文漢字讀音比賽",
+      "published_at": "2026-09-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84469&pool_ID=5220&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84469"
+    },
+    {
+      "id": "dyu-bulletin-84469",
+      "unit_id": "dyu-dept-5232",
+      "title": "應用日語學系第10回日文漢字讀音比賽",
+      "published_at": "2026-09-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84469&pool_ID=5232&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84469"
+    },
+    {
+      "id": "dyu-bulletin-84376",
+      "unit_id": "dyu-dept-5270",
+      "title": "115-1Mini Club EAP客製化小班輔導課開班公告",
+      "published_at": "2026-09-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84376&pool_ID=5270&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -858,6 +2564,38 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84495",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》國營臺灣鐵路股份有限公司專案工程處115年從業 人員甄試",
+      "published_at": "2026-09-26",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84495&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84495",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》國營臺灣鐵路股份有限公司專案工程處115年從業 人員甄試",
+      "published_at": "2026-09-26",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84495&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84494",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》臺北市就業服務處辦理115年第10次專案技 工暨年度約僱人員甄選",
+      "published_at": "2026-09-26",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84494&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84494",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》臺北市就業服務處辦理115年第10次專案技 工暨年度約僱人員甄選",
+      "published_at": "2026-09-26",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84494&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84493",
       "unit_id": "dyu-office-2700",
       "title": "《活動資訊》 2026–2027 青年影響力領袖計畫｜限額招募60位青年 ，歡迎踴躍報名參加。",
@@ -866,11 +2604,59 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84492",
+      "unit_id": "dyu-dept-5042",
+      "title": "凝聚新生向心/大葉大學電機系、半導體學程辦理迎新活動",
+      "published_at": "2026-09-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84492&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84451",
+      "unit_id": "dyu-dept-5022",
+      "title": "《徵才公告》國立臺灣師範大學誠徵英語學系教育部委辦計畫專任行政助理",
+      "published_at": "2026-09-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84451&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84451",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》國立臺灣師範大學誠徵英語學系教育部委辦計畫專任行政助理",
+      "published_at": "2026-09-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84451&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84443",
       "unit_id": "dyu-office-2700",
       "title": "《活動資訊》逢甲大學「2026義力共善培力系列講座YSEP03｜看見工程的價 值，遇見營建『薪』未來」活動資訊，活動全程免費參加，歡迎學生踴躍報名參加。",
       "published_at": "2026-09-23",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84443&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84067",
+      "unit_id": "dyu-dept-5212",
+      "title": "ICTT 2026 英語文教學暨翻譯實務國際研討會 International Conference on TESOL & Translation 2026",
+      "published_at": "2026-09-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84067&pool_ID=5212&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83809",
+      "unit_id": "dyu-dept-5212",
+      "title": "大葉大學英語學系員林高中青年英語營  培育「零到英雄」國際青年行動力",
+      "published_at": "2026-09-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83809&pool_ID=5212&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83808",
+      "unit_id": "dyu-dept-5212",
+      "title": "大葉大學扶英計畫英語營帶領學童認識印尼與越南文化",
+      "published_at": "2026-09-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83808&pool_ID=5212&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -890,11 +2676,115 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84411",
+      "unit_id": "dyu-dept-5042",
+      "title": "豆漿店開啟晶片奇蹟！探討台灣科技展望/大葉大學電機系及半導體學程專題演講",
+      "published_at": "2026-09-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84411&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84393",
+      "unit_id": "dyu-dept-5070",
+      "title": "展訊：Steven Holl：Drawing as Thought水彩展",
+      "published_at": "2026-09-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84393&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84379",
+      "unit_id": "dyu-dept-5040",
+      "title": "豆漿店開啟晶片奇蹟！探討台灣科技展望/大葉大學電機系及半導體學程專題演講",
+      "published_at": "2026-09-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84379&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84095",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》彰化縣衛生局甄選「115年度長照十年計畫3.0-強化照顧管理人力資源計畫」照顧管理專員",
+      "published_at": "2026-09-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84095&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84377",
+      "unit_id": "dyu-board-4",
+      "title": "（轉知）亞洲大學「第四屆亞 洲之星－國際生華語/台語歌唱比賽 2026 STAR OF ASIA」",
+      "published_at": "2026-09-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84377&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84377"
+    },
+    {
       "id": "dyu-bulletin-84374",
       "unit_id": "dyu-office-2700",
       "title": "《轉知》職涯論壇-AI × ESG 職涯浪潮下打造你的求職競爭力",
       "published_at": "2026-09-18",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84374&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84354",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》國立海洋生物博物館訂於116年1月4日至116年1月29日辦理寒假實習活 動",
+      "published_at": "2026-09-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84354&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84354"
+    },
+    {
+      "id": "dyu-bulletin-84353",
+      "unit_id": "dyu-dept-5022",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署水電職類聘用助理訓練師職缺1名",
+      "published_at": "2026-09-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84353&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84353",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署水電職類聘用助理訓練師職缺1名",
+      "published_at": "2026-09-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84353&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84352",
+      "unit_id": "dyu-dept-5022",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署資訊應用職類聘用助理訓練師職缺2名",
+      "published_at": "2026-09-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84352&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84352",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署資訊應用職類聘用助理訓練師職缺2名",
+      "published_at": "2026-09-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84352&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84351",
+      "unit_id": "dyu-dept-5022",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署建築職類聘用助理訓練師職缺1名",
+      "published_at": "2026-09-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84351&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84351",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署建築職類聘用助理訓練師職缺1名",
+      "published_at": "2026-09-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84351&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84344",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學誠徵約聘華語教師乙名徵才公告",
+      "published_at": "2026-09-17",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84344&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -906,12 +2796,52 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84329",
+      "unit_id": "dyu-dept-5070",
+      "title": "展覽：2026宜蘭美術獎得獎作品展",
+      "published_at": "2026-09-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84329&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84328",
+      "unit_id": "dyu-dept-5070",
+      "title": "競賽：115學年度全國學生美術比賽",
+      "published_at": "2026-09-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84328&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84328"
+    },
+    {
+      "id": "dyu-bulletin-84327",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》臺北市就業服務處115年10月17日(六)舉辦Team Taipei 挺就業「點亮職涯南瓜燈?照亮青年求職路」就業博覽會活動，歡迎踴躍參加。",
+      "published_at": "2026-09-16",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84327&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84322",
       "unit_id": "dyu-office-2700",
       "title": "《轉知》財團法人中華民國電腦技能基金會執行 2026 年跨域人才專業認證冬季大會考，歡迎學生踴躍報考。",
       "published_at": "2026-09-16",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84322&pool_ID=1&isHidden=1&goBack=1",
       "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84297",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學與越南太原科技大學締姊妹校　深化國際人才培育合作",
+      "published_at": "2026-09-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84297&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84279",
+      "unit_id": "dyu-board-21",
+      "title": "大葉大學116學年度各類新生入學獎助學金資訊",
+      "published_at": "2026-09-15",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84279&pool_ID=21&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84279"
     },
     {
       "id": "dyu-bulletin-84289",
@@ -938,6 +2868,126 @@
       "announcement_id": "dyu-bulletin-84287"
     },
     {
+      "id": "dyu-bulletin-84277",
+      "unit_id": "dyu-dept-5042",
+      "title": "大葉大學與越南太原科技大學締姊妹校　深化國際人才培育合作",
+      "published_at": "2026-09-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84277&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84275",
+      "unit_id": "dyu-dept-5042",
+      "title": "關懷新生註冊報到/大葉大學電機系、半導體學程說明注意事項",
+      "published_at": "2026-09-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84275&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83840",
+      "unit_id": "dyu-dept-5270",
+      "title": "歡迎邁向新旅程~ 邀請參加115學年度新生線上說明會",
+      "published_at": "2026-09-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83840&pool_ID=5270&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-82178",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學體育室誠徵專案行政助理乙名（延長）徵才公告",
+      "published_at": "2026-09-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=82178&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84265",
+      "unit_id": "dyu-dept-5164",
+      "title": "中華民國大專校院115學年度劍道錦標賽競賽",
+      "published_at": "2026-09-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84265&pool_ID=5164&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84265"
+    },
+    {
+      "id": "dyu-bulletin-84256",
+      "unit_id": "dyu-dept-5070",
+      "title": "研討會：2026文化的軌跡-文化與共享治理的交織",
+      "published_at": "2026-09-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84256&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84255",
+      "unit_id": "dyu-dept-5070",
+      "title": "專題講座：藝術品複層研究與流通法制跨域專業培力計畫",
+      "published_at": "2026-09-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84255&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83782",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學學生事務處徵聘校安人員徵才公告",
+      "published_at": "2026-09-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83782&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-78258",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才/工讀公告》校發處(永續發展辦公室)徵求校內工讀生兩名_額滿",
+      "published_at": "2026-09-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=78258&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84253",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才資訊》漢翔航空工業股份有限公司115年新進人力招募甄選報名自115年9月1日起至 115年10月11日止開始受理，歡迎學生踴躍報名。",
+      "published_at": "2026-09-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84253&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84252",
+      "unit_id": "dyu-board-4",
+      "title": "《宣導》僑務委員會轉知勞動部公告「雇主聘僱外國技術人力從事工作之資格條件、技術條件、薪資基本數額及名額上限一覽表」，請本校僑生參閱。",
+      "published_at": "2026-09-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84252&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84251",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才訊息》國立臺灣師範大學英語學系教育部委辦計畫兼職工讀人員，歡迎同學應徵。",
+      "published_at": "2026-09-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84251&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84250",
+      "unit_id": "dyu-board-4",
+      "title": "《資訊轉知》中華大學學校財團法人中華大學辦理勞動部「產業新尖兵計畫」—「先 進製程積體電路佈局工程師實務演練學程」招生簡章公告，歡迎進修部學生、應屆畢業生及校友踴躍報名參訓。",
+      "published_at": "2026-09-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84250&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84249",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》2027玉山實習計畫即日起開放申請至2026年10月5日截止。 歡迎碩二及大四在校生加入，實習結束後，將提供轉任正職機會！",
+      "published_at": "2026-09-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84249&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84249"
+    },
+    {
+      "id": "dyu-bulletin-84248",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》高雄市政府勞工局訓練就業中心115年9月19日(六)辦理「薪動高雄 職得幸福」中大型現場徵才活動，歡迎踴躍參加。",
+      "published_at": "2026-09-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84248&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84246",
       "unit_id": "dyu-office-2700",
       "title": "◇◆訊息轉知◇◆ Sowal語你爭霸！115年原住民族語線上遊戲電競賽",
@@ -962,6 +3012,14 @@
       "announcement_id": "dyu-bulletin-80438"
     },
     {
+      "id": "dyu-bulletin-84218",
+      "unit_id": "dyu-dept-5040",
+      "title": "關懷新生註冊報到/大葉大學電機系、半導體學程說明注意事項",
+      "published_at": "2026-09-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84218&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-83395",
       "unit_id": "dyu-office-2700",
       "title": "《就學貸款》115學年度第1學期(舊生、延畢生)辦理須知",
@@ -970,11 +3028,27 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-83395",
+      "unit_id": "dyu-dept-5286",
+      "title": "《就學貸款》115學年度第1學期(舊生、延畢生)辦理須知",
+      "published_at": "2026-09-09",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83395&pool_ID=5286&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-24289",
       "unit_id": "dyu-dept-5100",
       "title": "〈大學入門〉本校115學年度第1學期「大學入門(一)」資工系一年級課程進度表！",
       "published_at": "2026-09-09",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=24289&pool_ID=5100&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84210",
+      "unit_id": "dyu-board-4",
+      "title": "《工讀機會》村上村長候選團隊誠徵工讀生數名。",
+      "published_at": "2026-09-08",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84210&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -1002,6 +3076,14 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84165",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學環境與安全工程學系徵聘助理教授級(含)以上專任教師乙名徵才公告",
+      "published_at": "2026-09-04",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84165&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84163",
       "unit_id": "dyu-office-2700",
       "title": "◇◆訊息轉知◇◆ 116年公務人員特種考試原住民族考試預定報名日期與考試日期",
@@ -1018,11 +3100,35 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84142",
+      "unit_id": "dyu-dept-5082",
+      "title": "正德防火安心就學支持計畫",
+      "published_at": "2026-09-04",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84142&pool_ID=5082&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84142",
+      "unit_id": "dyu-dept-5083",
+      "title": "正德防火安心就學支持計畫",
+      "published_at": "2026-09-04",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84142&pool_ID=5083&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84133",
       "unit_id": "dyu-office-2700",
       "title": "社團法人台灣國際圖書業交流協會：請教師及學生使用正版之教科書做為教學及上課之用。",
       "published_at": "2026-09-03",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84133&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84130",
+      "unit_id": "dyu-dept-5011",
+      "title": "115-1大學入門（一）課程導航",
+      "published_at": "2026-09-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84130&pool_ID=5011&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -1034,12 +3140,68 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84099",
+      "unit_id": "dyu-dept-5011",
+      "title": "115-1週班會時間",
+      "published_at": "2026-09-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84099&pool_ID=5011&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84016",
+      "unit_id": "dyu-dept-5011",
+      "title": "賀 獲2026台灣軟體工程研討會「佳作英文論文獎」",
+      "published_at": "2026-09-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84016&pool_ID=5011&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84015",
+      "unit_id": "dyu-dept-5011",
+      "title": "115學年度新生校況說明會簡報",
+      "published_at": "2026-09-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84015&pool_ID=5011&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-82717",
+      "unit_id": "dyu-dept-5011",
+      "title": "大葉機械與自動化工程學系簡介",
+      "published_at": "2026-09-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=82717&pool_ID=5011&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84124",
+      "unit_id": "dyu-dept-5070",
+      "title": "國立臺灣圖書館展覽場地開放申請",
+      "published_at": "2026-09-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84124&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84124"
+    },
+    {
+      "id": "dyu-bulletin-84123",
+      "unit_id": "dyu-dept-5290",
+      "title": "大葉大學視光系赴美臨床實習  深化國際視光教育交流",
+      "published_at": "2026-09-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84123&pool_ID=5290&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84119",
       "unit_id": "dyu-office-2700",
       "title": "《防詐公告》防詐提醒 冒用財團法人私立學校興學基金會名義詐騙，請各單位提高警覺",
       "published_at": "2026-09-02",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84119&pool_ID=1&isHidden=1&goBack=1",
       "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84114",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵件：第22屆鹿港桂花巷藝術村駐村藝術家遴選",
+      "published_at": "2026-09-01",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84114&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84114"
     },
     {
       "id": "dyu-bulletin-84113",
@@ -1066,11 +3228,43 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-77313",
+      "unit_id": "dyu-dept-5172",
+      "title": "115學年度大一英語課程分級前測公告",
+      "published_at": "2026-09-01",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=77313&pool_ID=5172&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84098",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》 聯華電子 大四學期半導體設備實習生招募計畫，歡迎至UMC官網投遞履歷。",
+      "published_at": "2026-08-31",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84098&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84098"
+    },
+    {
       "id": "dyu-bulletin-84096",
       "unit_id": "dyu-office-2700",
       "title": "尊重智慧財產權，請使用正版教科書（含二手書）未經授權，勿擅自掃描、影印、下載或上傳書籍、教材，以免侵害他人著作權。",
       "published_at": "2026-08-28",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84096&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84084",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》高雄市立美術館116年春季實習申請事宜",
+      "published_at": "2026-08-28",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84084&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84084"
+    },
+    {
+      "id": "dyu-bulletin-84079",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》臺北市就業服務處辦理115年第9次專案技工暨年度約僱人員甄選",
+      "published_at": "2026-08-27",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84079&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -1082,11 +3276,27 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-84071",
+      "unit_id": "dyu-dept-5060",
+      "title": "2026「來大安奉茶趣」LINE貼圖設計競賽熱烈報名中",
+      "published_at": "2026-08-27",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84071&pool_ID=5060&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84071"
+    },
+    {
       "id": "dyu-bulletin-84069",
       "unit_id": "dyu-office-2700",
       "title": "115-1各宿舍住宿同學資訊及相關搬入時程(Information on dormitory residents and related move-in schedules for each dormitory for the Fall semester of the 2026 academic year )",
       "published_at": "2026-08-26",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84069&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84068",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》115年8月29日(六)台積電供應商聯合徵才活動嘉義場，歡迎踴躍參加！",
+      "published_at": "2026-08-26",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84068&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -1130,6 +3340,22 @@
       "announcement_id": "dyu-bulletin-84035"
     },
     {
+      "id": "dyu-bulletin-84033",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》財團法人資訊工業策進會辦理「2026沙崙資安新秀大賽-人才媒合會」活動，歡迎踴躍參加。",
+      "published_at": "2026-08-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84033&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-84033"
+    },
+    {
+      "id": "dyu-bulletin-84032",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》臺北市就業服務處115年9月18日(五)舉辦「觀光築夢．職向未來」觀光旅宿×旅行×親子職涯探索聯合徵才活動，歡迎踴躍參加。",
+      "published_at": "2026-08-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84032&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84018",
       "unit_id": "dyu-office-2700",
       "title": "《考選部資訊》115年特種考試地方政府公務人員考試及離島地區公務人員考試即將開始報名",
@@ -1146,11 +3372,43 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-74425",
+      "unit_id": "dyu-dept-5286",
+      "title": "[通知]114學年度第2學期成績排名查詢及文件申請公告",
+      "published_at": "2026-08-25",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=74425&pool_ID=5286&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84014",
+      "unit_id": "dyu-dept-5251",
+      "title": "大葉大學校友與大榮生技共同開發康普茶產品於茶美館發表",
+      "published_at": "2026-08-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84014&pool_ID=5251&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84013",
+      "unit_id": "dyu-dept-5251",
+      "title": "台灣特色茶交流會",
+      "published_at": "2026-08-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84013&pool_ID=5251&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-84011",
       "unit_id": "dyu-office-2400",
       "title": "〈公告〉大葉大學115學年度30+大學入學招生停止開班並辦理退費",
       "published_at": "2026-08-24",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84011&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-84002",
+      "unit_id": "dyu-dept-5070",
+      "title": "沙美菊韻-新禾文化藝術協會會員聯展",
+      "published_at": "2026-08-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=84002&pool_ID=5070&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -1186,6 +3444,14 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-83990",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》臺中市政府勞工局就業服務處於115年9月4日(五)辦理「富市台中 就業成功」北屯區聯合徵才活動，歡迎踴躍參加！",
+      "published_at": "2026-08-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83990&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-83977",
       "unit_id": "dyu-office-2700",
       "title": "強化教職員工生對新興菸品之識能，「電子煙vs加熱菸認清 不觸法」中英文版圖卡各1份，請運用",
@@ -1199,6 +3465,14 @@
       "title": "《轉知》衛生福利部社會及家庭署115年單親培力計畫相關資料，敬請單親家長依限提出申請。",
       "published_at": "2026-08-19",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83976&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83974",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》國營臺灣鐵路股份有限公司115年從業人員(產學合作)甄試",
+      "published_at": "2026-08-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83974&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -1218,6 +3492,22 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-83957",
+      "unit_id": "dyu-dept-5659",
+      "title": "115學年度烘焙暨飲料調製進修學士學位學程甄審入學口試通知單",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83957&pool_ID=5659&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83954",
+      "unit_id": "dyu-dept-5270",
+      "title": "115學年度餐旅管理學系進修學士班甄審入學口試通知單",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83954&pool_ID=5270&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-83953",
       "unit_id": "dyu-office-2700",
       "title": "◇◆訊息轉知◇◆ 2026瑪洛阿瀧聯合豐年節",
@@ -1234,11 +3524,131 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-83946",
+      "unit_id": "dyu-dept-5220",
+      "title": "115學年度應用日語學系進學班甄審入學面試梯次表",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83946&pool_ID=5220&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83941",
+      "unit_id": "dyu-dept-5083",
+      "title": "歡迎大葉大學環境與安全工程學系親愛的大學新鮮人~~",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83941&pool_ID=5083&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83940",
+      "unit_id": "dyu-dept-5052",
+      "title": "115學年度本校日間學制碩士班研究生入學獎助學金發放辦法及申請表",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83940&pool_ID=5052&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83940"
+    },
+    {
+      "id": "dyu-bulletin-83940",
+      "unit_id": "dyu-dept-5180",
+      "title": "115學年度本校日間學制碩士班研究生入學獎助學金發放辦法及申請表",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83940&pool_ID=5180&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83940"
+    },
+    {
+      "id": "dyu-bulletin-83940",
+      "unit_id": "dyu-dept-5250",
+      "title": "115學年度本校日間學制碩士班研究生入學獎助學金發放辦法及申請表",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83940&pool_ID=5250&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83940"
+    },
+    {
+      "id": "dyu-bulletin-83940",
+      "unit_id": "dyu-dept-5251",
+      "title": "115學年度本校日間學制碩士班研究生入學獎助學金發放辦法及申請表",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83940&pool_ID=5251&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83940"
+    },
+    {
+      "id": "dyu-bulletin-83912",
+      "unit_id": "dyu-dept-5052",
+      "title": "環境部與教育部共同主辦之「第5屆大專校院綠色化學創意競賽」",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83912&pool_ID=5052&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83912"
+    },
+    {
+      "id": "dyu-bulletin-83912",
+      "unit_id": "dyu-dept-5180",
+      "title": "環境部與教育部共同主辦之「第5屆大專校院綠色化學創意競賽」",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83912&pool_ID=5180&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83912"
+    },
+    {
+      "id": "dyu-bulletin-83912",
+      "unit_id": "dyu-dept-5250",
+      "title": "環境部與教育部共同主辦之「第5屆大專校院綠色化學創意競賽」",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83912&pool_ID=5250&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83912"
+    },
+    {
+      "id": "dyu-bulletin-83912",
+      "unit_id": "dyu-dept-5251",
+      "title": "環境部與教育部共同主辦之「第5屆大專校院綠色化學創意競賽」",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83912&pool_ID=5251&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83912"
+    },
+    {
+      "id": "dyu-bulletin-71432",
+      "unit_id": "dyu-dept-5190",
+      "title": "大葉財金系115學年度進修學士甄審入學口試時間表",
+      "published_at": "2026-08-18",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=71432&pool_ID=5190&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83915",
+      "unit_id": "dyu-board-4",
+      "title": "《轉知》電力交易平台專業人員115年資格測驗簡章暨招考資訊",
+      "published_at": "2026-08-17",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83915&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83624",
+      "unit_id": "dyu-dept-5098",
+      "title": "115學年度新生線上說明會",
+      "published_at": "2026-08-17",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83624&pool_ID=5098&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83902",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》彰化縣政府115年8月22日(六)辦理第5場2026「求職好事多」就業博覽會活動，歡迎前往參與。",
+      "published_at": "2026-08-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83902&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-83883",
       "unit_id": "dyu-office-2700",
       "title": "《助學金》115-1學期教育部「學產基金低收入戶助學金」(收件至1150924止)",
       "published_at": "2026-08-14",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83883&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83883"
+    },
+    {
+      "id": "dyu-bulletin-83883",
+      "unit_id": "dyu-dept-5251",
+      "title": "《助學金》115-1學期教育部「學產基金低收入戶助學金」(收件至1150924止)",
+      "published_at": "2026-08-14",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83883&pool_ID=5251&isHidden=1&goBack=1",
       "announcement_id": "dyu-bulletin-83883"
     },
     {
@@ -1255,6 +3665,54 @@
       "title": "請學校師生共同營造尊重智慧財產權之校園環境。",
       "published_at": "2026-08-13",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83890&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83885",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》國營臺灣鐵路股份有限公司115年宜蘭電力段、花 蓮電務段、臺東電力段從業人員聯合甄試",
+      "published_at": "2026-08-13",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83885&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83882",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》中央造幣廠115年新進人員甄試」簡章暨招考訊息",
+      "published_at": "2026-08-13",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83882&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83876",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署建築職類聘用助理訓練師職缺1名徵才",
+      "published_at": "2026-08-12",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83876&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83875",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》勞動部勞動力發展署桃竹苗分署資訊應用職類聘用助理訓練師職缺2名徵才",
+      "published_at": "2026-08-12",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83875&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83861",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》臺中市政府勞工局就業服務處與台積電慈善基金會合作訂於115年8月15日(六)辦理台積電供應商聯合徵才活動，歡迎踴躍參加！",
+      "published_at": "2026-08-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83861&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83860",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》高雄市政府勞工局訓練就業中心115年8月22日(六)辦理「薪動高雄職得幸福」大型現場徵才活動，歡迎踴躍參加。",
+      "published_at": "2026-08-11",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83860&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -1298,6 +3756,22 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-83817",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》勞動部勞動力發展署中彰投分署 室內配線職類助理訓練師徵才公告",
+      "published_at": "2026-08-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83817&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83626",
+      "unit_id": "dyu-dept-5098",
+      "title": "115入學新生中英文學程、雙主修及輔系課程",
+      "published_at": "2026-08-10",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83626&pool_ID=5098&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-81872",
       "unit_id": "dyu-office-2400",
       "title": "〈簡章〉115學年度四技招生簡章(8/6~8/17報名)",
@@ -1311,6 +3785,14 @@
       "title": "115學年度第1次完善就學「專題研究助學金」審查通過名單與實施說明",
       "published_at": "2026-08-07",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83816&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83810",
+      "unit_id": "dyu-dept-5212",
+      "title": "結合AI與SDGs 打造全球跨域溝通力 員林高中暑期英語營攜手大葉大學",
+      "published_at": "2026-08-07",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83810&pool_ID=5212&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -1330,11 +3812,155 @@
       "announcement_id": null
     },
     {
+      "id": "dyu-bulletin-83067",
+      "unit_id": "dyu-board-4",
+      "title": "（徵才公告）大葉大學資訊工程學系徵聘全職教師（延長）乙名徵才公告",
+      "published_at": "2026-08-07",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83067&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83802",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》勞動部中彰投分署員林就業中心115年8月29日(五)於國立員林農工辦理2026薪動職選、在地彰才活動，歡迎踴躍參加。",
+      "published_at": "2026-08-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83802&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83801",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》臺北市就業服務處115年8月15日舉辦Team Taipei 挺就業「青年?科技?未來」AI產業鏈就業博覽會活動，歡迎踴躍參加。",
+      "published_at": "2026-08-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83801&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83800",
+      "unit_id": "dyu-board-4",
+      "title": "《活動資訊》社團法人台灣智慧自動化與機器人協會於2026年8月21日(五)辦理「台灣機器人與智慧自動化展暨2026智動化技術人才媒合活動」，歡迎踴躍參加！",
+      "published_at": "2026-08-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83800&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83799",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵件：受理116年度展覽申請徵件計畫",
+      "published_at": "2026-08-06",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83799&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83799"
+    },
+    {
+      "id": "dyu-bulletin-83794",
+      "unit_id": "dyu-dept-5164",
+      "title": "International Students Explore Local Culture and Rural Heritage in Ershui Villege, Changhua County",
+      "published_at": "2026-08-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83794&pool_ID=5164&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83792",
+      "unit_id": "dyu-dept-5070",
+      "title": "徵件：116 年度新竹市鐵道藝術村駐村藝術家遴選",
+      "published_at": "2026-08-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83792&pool_ID=5070&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83792"
+    },
+    {
+      "id": "dyu-bulletin-83790",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》財政部南區國稅局115年度儲備約僱人員甄選",
+      "published_at": "2026-08-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83790&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-83775",
       "unit_id": "dyu-office-2400",
       "title": "[通知]Credit Transfer Guidelines for 115-1各學制新生(含轉系(學)生)學分抵免注意事項~請詳閱",
       "published_at": "2026-08-05",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83775&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83775",
+      "unit_id": "dyu-dept-5286",
+      "title": "[通知]Credit Transfer Guidelines for 115-1各學制新生(含轉系(學)生)學分抵免注意事項~請詳閱",
+      "published_at": "2026-08-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83775&pool_ID=5286&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83713",
+      "unit_id": "dyu-dept-5280",
+      "title": "(線上說明會)大葉大學護理學系115學年度大學日間部線上說明會－ 115年8月20日（四）晚上 8:00－9:00",
+      "published_at": "2026-08-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83713&pool_ID=5280&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83596",
+      "unit_id": "dyu-dept-5280",
+      "title": "(徵才)大葉大學護理學系暨學士後護理學系 誠徵行政工讀生",
+      "published_at": "2026-08-05",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83596&pool_ID=5280&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83783",
+      "unit_id": "dyu-dept-5190",
+      "title": "大葉大學115學年度進修學士班甄審入學熱烈招生中(報名期間:7/6至8/17）",
+      "published_at": "2026-08-04",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83783&pool_ID=5190&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83768",
+      "unit_id": "dyu-dept-5060",
+      "title": "2026雲林設計獎 Yunlin Design Award",
+      "published_at": "2026-08-04",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83768&pool_ID=5060&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83767",
+      "unit_id": "dyu-dept-5060",
+      "title": "第十九屆「創意狂想 巢向未來」2026年智慧化居住空間創意競賽",
+      "published_at": "2026-08-04",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83767&pool_ID=5060&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-83767"
+    },
+    {
+      "id": "dyu-bulletin-83460",
+      "unit_id": "dyu-dept-5220",
+      "title": "115學年度30+大學入學招生簡章",
+      "published_at": "2026-08-04",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83460&pool_ID=5220&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83744",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》臺北市政府工務局公園路燈工程管理處專案技工 暨年度約僱人員甄選",
+      "published_at": "2026-08-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83744&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83716",
+      "unit_id": "dyu-dept-5040",
+      "title": "2026年第八屆綠點子國際發明暨設計競賽榮獲鈦金獎",
+      "published_at": "2026-08-03",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83716&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-83736",
+      "unit_id": "dyu-dept-5251",
+      "title": "2026全國飲調決賽獲獎隊伍",
+      "published_at": "2026-08-02",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=83736&pool_ID=5251&isHidden=1&goBack=1",
       "announcement_id": null
     }
   ]
