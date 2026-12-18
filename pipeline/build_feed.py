@@ -22,6 +22,7 @@ PARSED_DIR = ROOT / "data" / "parsed"
 FEED_FILE = ROOT.parent / "feed" / "announcements.json"
 BUNDLED_FILE = ROOT.parent / "mobile" / "src" / "core" / "data" / "bundled-feed.json"
 REVIEW_FILE = ROOT / "data" / "review.md"
+OVERRIDES_FILE = ROOT / "inputs" / "manual_overrides.json"
 TZ = timezone(timedelta(hours=8))
 
 
@@ -38,6 +39,29 @@ def describe_changes(old: dict, new: dict) -> list[str]:
     return changes
 
 
+def load_overrides() -> dict[str, list[dict]]:
+    """人工修正（對照原文後的更正）。放在 inputs/manual_overrides.json，不會被重新解析覆蓋；每次產生 feed 時套用，並記錄在 review.md。"""
+    out: dict[str, list[dict]] = {}
+    if OVERRIDES_FILE.exists():
+        for o in json.loads(OVERRIDES_FILE.read_text(encoding="utf-8")):
+            out.setdefault(o["id"], []).append(o)
+    return out
+
+
+def apply_overrides(a: dict, overrides: list[dict]) -> list[str]:
+    notes = []
+    for o in overrides:
+        for path, value in o["set"].items():
+            obj = a
+            *parents, leaf = path.split(".")
+            for k in parents:
+                obj = obj[k]
+            before = obj[leaf]
+            obj[leaf] = value
+            notes.append(f"人工修正 {path}：{before!r} → {value!r}｜{o['reason']}（{o['by']}，{o['at']}）")
+    return notes
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--since", default="2026-08-01", help="只收錄此日期之後發布的公告（排除置頂的舊公告）")
@@ -46,6 +70,8 @@ def main() -> None:
     if FEED_FILE.exists():
         previous = {a["id"]: a for a in json.loads(FEED_FILE.read_text(encoding="utf-8"))["announcements"]}
 
+    overrides = load_overrides()
+    corrections: dict[str, list[str]] = {}
     announcements, skipped, out_of_range = [], [], []
     for p in sorted(PARSED_DIR.glob("*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
@@ -57,6 +83,8 @@ def main() -> None:
         if published and published < args.since:
             out_of_range.append(a)
             continue
+        if a["id"] in overrides:
+            corrections[a["id"]] = apply_overrides(a, overrides[a["id"]])
         old = previous.get(a["id"])
         if old:
             if old["content_hash"] != a["content_hash"]:
@@ -108,6 +136,7 @@ def main() -> None:
             f"- 面試 {a['requirements']['interview']}｜線上 {a['requirements']['online']}｜組隊 {a['requirements']['team_size']}",
             f"- 標籤：{a['tags']}｜目標：{a['goal_tags']}",
             f"- 解析問題：{a['ai']['issues'] or '無'}",
+            *[f"- ✏️ {n}" for n in corrections.get(a["id"], [])],
             "- 人工檢查：⬜ 正確　⬜ 有誤（請寫明）",
             "",
             "<details><summary>資格原文</summary>",
@@ -117,6 +146,8 @@ def main() -> None:
             "</details>",
             "",
         ]
+    if corrections:
+        lines += ["## 人工修正紀錄（inputs/manual_overrides.json）", ""] + [f"- `{i}` {n}" for i, ns in corrections.items() for n in ns] + [""]
     if out_of_range:
         lines += [f"## 發布日期早於 {args.since} 的置頂舊公告（未收錄）", ""] + [
             f"- `{a['id']}`（{a['source'].get('published_at')}）{a['title']}" for a in out_of_range] + [""]

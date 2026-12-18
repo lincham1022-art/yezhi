@@ -81,8 +81,11 @@ function Recommended() {
   }, []);
   useFocusEffect(refreshChanges);
 
-  const eligible = recommended.data.filter(item => item.match.verdict === 'eligible').length;
-  const count = profile.data?.updated_at ? eligible + ' 則符合你的條件' : recommended.data.length + ' 則推薦';
+  // 「符合」與「可能符合」都算適合；不要出現 0 則但下方仍有推薦的矛盾
+  const fits = recommended.data.filter(item => item.match.verdict === 'eligible' || item.match.verdict === 'likely').length;
+  const count = !profile.data?.updated_at ? recommended.data.length + ' 則推薦'
+    : fits > 0 ? fits + ' 則可能適合你'
+    : recommended.data.length > 0 ? recommended.data.length + ' 則待你確認' : '0 則適合你';
   return <ScrollView contentContainerStyle={{ paddingHorizontal: 16, paddingBottom: 28 }}>
     {profile.data && isProfileEmpty(profile.data) && <Pressable accessibilityRole="button" onPress={() => router.navigate('/profile')}
       style={{ minHeight: 44, justifyContent: 'center' }}>

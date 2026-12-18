@@ -76,7 +76,7 @@ mobile/src/screens、components、theme、app/(路由)（Codex）  畫面
 | `deadline_at` | ISO 8601 \| null | 截止時間（+08:00）；無或不確定為 null |
 | `deadline_text` | string \| null | 截止時間原文 |
 | `starts_at` | ISO 8601 \| null | 開始申請時間 |
-| `benefit` | `{ amount_twd: number\|null, text: string\|null }` | 金額／獎項 |
+| `benefit` | `{ amount_twd: number\|null, text: string\|null }` | 金額／獎項。`amount_twd` 是**單一得獎者／受補助者（每組、每案）可得的最高金額**，不是總獎金或預算；只有總額時為 null；每月給付時填每月金額且 `text` 含「每月」（UI 會顯示「每月最高」） |
 | `eligibility` | Eligibility | 見 2.3 |
 | `requirements` | `{ interview: boolean\|null, online: boolean\|null, team_size: {min,max}\|null, documents: string[] }` | 申請方式 |
 | `goal_tags` | Goal[] | 適合的目標（見 3.2） |
@@ -187,6 +187,7 @@ interface Recommendation { announcement: Announcement; match: MatchResult; saved
 - **還沒填任何判斷資格需要的條件**（學院、科系、學制、年級、成績、經濟條件、特殊身分全是空的；興趣、目標、偏好不算）時，
   `isProfileEmpty(profile)` 為 true：`verdict` 一律 `unknown`（顯示「資料不足」，**不得顯示「符合」或「可能符合」**），
   `reason_summary` = 「尚未設定條件，無法判斷是否符合」，分數 20。已填部分條件時，維持「你符合：…（另有 N 項需自行確認，M 項資料未填）」。
+- 已設定條件但公告沒有任何可由使用者資料自動判斷的條件時，`reason_summary` 不得寫「符合申請資格」：公告沒列限制條件 →「公告未列出限制條件」；有條件但都要自行確認 →「沒有可自動判斷的條件，請自行確認公告資格（…）」。
 - UI：`isProfileEmpty(profile)`（`@/core`，同步）為 true 時，首頁最上方顯示「設定你的條件，才能看到適合你的機會」，點了進個人中心。
 
 ### 4.2 分數（score）
@@ -421,3 +422,4 @@ Demo 操作入口：個人中心 → 載入示範條件 → 回首頁看推薦�
 | 2026-12-18 | 1.5 | 未設定任何資格條件時 verdict 一律 `unknown`、推薦原因改為中性文字；新增同步函式 `isProfileEmpty(profile)` |
 | 2026-12-18 | 1.6 | 新增「問 AI：這則公告適合我嗎？」§5.6.1：`getAiStatus`、`previewAdvicePayload`、`askAboutAnnouncement`、`getAnnouncementAdvice`、`clearAnnouncementAdvice`、`useAnnouncementAdvice`、`useAiStatus`、`ADVICE_REMINDER`、`LABELS.adviceFit`；型別 `AnnouncementAdvice`、`AdviceFit`、`AiStatus` |
 | 2026-12-18 | 1.7 | AI 呼叫自動重試 2 次＋備用模型；`analyzeNeeds`／`askAboutAnnouncement` 新增選項 `onProgress`；型別 `AiProgress` |
+| 2026-12-18 | 1.8 | `amount_twd` 明確定義為單一得獎者最高金額；無可自動判斷條件時的推薦原因文字 |

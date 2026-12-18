@@ -273,13 +273,21 @@ export function matchAnnouncement(a: Announcement, p: Profile, now: Date = new D
   } else {
     const top = reasons.filter((r) => r.type !== 'preference').slice(0, 4);
     if (top.length < 4) top.push(...preferenceReasons.slice(0, 4 - top.length));
-    reason_summary = top.length ? `你符合：${top.map((r) => r.text).join('、')}` : '符合申請資格';
     const manual = checks.filter((c) => c.status === 'manual').length;
     const unknown = checks.filter((c) => c.status === 'unknown').length;
     const notes: string[] = [];
     if (manual) notes.push(`另有 ${manual} 項需自行確認`);
     if (unknown) notes.push(`${unknown} 項資料未填`);
-    if (notes.length) reason_summary += `（${notes.join('，')}）`;
+    if (top.length) {
+      reason_summary = `你符合：${top.map((r) => r.text).join('、')}`;
+      if (notes.length) reason_summary += `（${notes.join('，')}）`;
+    } else if (checks.length === 0) {
+      // 公告沒有列出任何限制條件：不是「你符合」，只是沒有條件需要比對
+      reason_summary = '公告未列出限制條件';
+    } else {
+      // 有條件但沒有任何一項能由你填的資料自動判斷：不能寫「符合」
+      reason_summary = `沒有可自動判斷的條件，請自行確認公告資格（${notes.join('，') || `${checks.length} 項條件`}）`;
+    }
   }
 
   return { announcement_id: a.id, verdict, score, checks, reasons, reason_summary, warnings, countdown };
