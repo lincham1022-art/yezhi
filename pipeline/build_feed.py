@@ -51,6 +51,8 @@ def load_overrides() -> dict[str, list[dict]]:
 def apply_overrides(a: dict, overrides: list[dict]) -> list[str]:
     notes = []
     for o in overrides:
+        if o.get("exclude"):
+            continue
         for path, value in o["set"].items():
             obj = a
             *parents, leaf = path.split(".")
@@ -72,7 +74,7 @@ def main() -> None:
 
     overrides = load_overrides()
     corrections: dict[str, list[str]] = {}
-    announcements, skipped, out_of_range = [], [], []
+    announcements, skipped, out_of_range, excluded = [], [], [], []
     for p in sorted(PARSED_DIR.glob("*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
         a = d["announcement"]
@@ -82,6 +84,9 @@ def main() -> None:
         published = a["source"].get("published_at")
         if published and published < args.since:
             out_of_range.append(a)
+            continue
+        if any(o.get("exclude") for o in overrides.get(a["id"], [])):
+            excluded.append((a, [o["reason"] for o in overrides[a["id"]] if o.get("exclude")][0]))
             continue
         if a["id"] in overrides:
             corrections[a["id"]] = apply_overrides(a, overrides[a["id"]])
@@ -146,6 +151,9 @@ def main() -> None:
             "</details>",
             "",
         ]
+    if excluded:
+        lines += ["## 人工排除（inputs/manual_overrides.json 的 exclude；AI 解析為機會，但不適用於在學學生或不是可申請的機會）", ""] + [
+            f"- `{a['id']}` {a['title']}｜{why}" for a, why in excluded] + [""]
     if corrections:
         lines += ["## 人工修正紀錄（inputs/manual_overrides.json）", ""] + [f"- `{i}` {n}" for i, ns in corrections.items() for n in ns] + [""]
     if out_of_range:
