@@ -1,0 +1,142 @@
+import { router, useFocusEffect } from 'expo-router';
+import { useCallback, useRef, useState } from 'react';
+import { ActivityIndicator, Modal, View } from 'react-native';
+import {
+  ADVICE_REMINDER, askAboutAnnouncement, getAiStatus, getProfile, LABELS, previewAdvicePayload, useAnnouncementAdvice,
+} from '@/core';
+import type { AiPayloadPreview, Announcement, AnnouncementAdvice } from '@/core/types';
+import { useColors } from '@/theme';
+import { Button, Heading, Note, Page, Panel, T, s } from './Kit';
+import { Failure } from './Opportunity';
+
+function editNeeds() {
+  router.push({ pathname: '/profile', params: { editNeeds: '1' } });
+}
+
+function Answer({ advice, openSource }: { advice: AnnouncementAdvice; openSource: () => void }) {
+  const c = useColors();
+  const { documents, steps, deadline_note } = advice.preparation;
+  return <Panel>
+    <T bold size={17}>AI 適合度建議 · {LABELS.adviceFit[advice.fit]}</T>
+    <T color={c.muted} size={12}>本機回答 · {advice.generated_at.slice(0, 10)} · {advice.model}</T>
+    {advice.stale && <Note warning>過期 · 資料已更新，建議重新詢問</Note>}
+    <T>{advice.fit_reason}</T>
+    <T bold>跟你目標的關聯</T>
+    <T>{advice.goal_relevance || '未提供目標關聯說明'}</T>
+    <T bold>要準備的文件</T>
+    <T>{documents.length ? documents.map(doc => '•  ' + doc).join('\n') : '公告未列明文件，請核對原文。'}</T>
+    <T bold>申請步驟</T>
+    <T>{steps.length ? steps.map((step, i) => (i + 1) + '.  ' + step).join('\n') : '公告未列明步驟，請核對原文。'}</T>
+    <T bold>截止提醒</T>
+    <T>{deadline_note || '公告未列明截止時間，請核對原文。'}</T>
+    <Note>{ADVICE_REMINDER}</Note>
+    <Button label="查看原始公告  ↗" onPress={openSource} />
+  </Panel>;
+}
+
+export function Advice({ announcement, openSource }: { announcement: Announcement; openSource: () => void }) {
+  const { id, starts_at } = announcement;
+  const c = useColors();
+  const saved = useAnnouncementAdvice(id);
+  const [preview, setPreview] = useState<AiPayloadPreview | null>(null);
+  const [phase, setPhase] = useState<'preview' | 'sending' | null>(null);
+  const [error, setError] = useState('');
+  const lock = useRef(false);
+  const focused = useRef(false);
+  const blocked = !!preview?.blocked_reasons.length;
+
+  useFocusEffect(useCallback(() => {
+    focused.current = true;
+    return () => {
+      focused.current = false;
+      setPreview(null);
+    };
+  }, []));
+
+  async function request(confirm: boolean) {
+    if (lock.current || !focused.current || (confirm && (!preview || blocked))) return;
+    lock.current = true;
+    setError('');
+    setPhase('preview');
+    try {
+      const status = await getAiStatus();
+      if (!focused.current) return;
+      if (!status.ready) {
+        setPreview(null);
+        router.push('/ai');
+        return;
+      }
+      const next = await previewAdvicePayload(id);
+      if (!focused.current) return;
+      if (!confirm && next.blocked_reasons.length) {
+        const { interests, goals, preferences } = (await getProfile()).nonSensitive;
+        if (!focused.current) return;
+        if (!interests.length && !goals.length && !preferences.avoid_interview &&
+            !preferences.prefer_online && preferences.team === 'any') {
+          editNeeds();
+          return;
+        }
+      }
+      // 送出前再次核對，資料改變時必須重新確認。
+      if (!confirm || next.blocked_reasons.length || JSON.stringify(next) !== JSON.stringify(preview)) {
+        setPreview(next);
+        if (confirm) setError('內容已變更，請再次核對。');
+        return;
+      }
+      setPreview(null);
+      setPhase('sending');
+      await askAboutAnnouncement(id, { refresh: !!saved.data });
+      saved.reload();
+    } catch (e) {
+      setError(e instanceof Error ? e.message : '無法取得 AI 建議，請稍後再試。');
+    } finally {
+      lock.current = false;
+      setPhase(null);
+    }
+  }
+
+  if (saved.error) return <Failure message={saved.error} retry={saved.reload} />;
+  if (saved.loading && !saved.data && !phase) return <T color={c.muted}>讀取本機 AI 回答中…</T>;
+  function cancel() {
+    if (lock.current) return;
+    setPreview(null);
+    setError('');
+  }
+
+  return <View style={s.stack}>
+    {saved.data && <Answer advice={saved.data} openSource={openSource} />}
+    {!!error && !preview && <Note warning>{error}</Note>}
+    {phase && !preview && <View style={s.row}>
+      <ActivityIndicator />
+      <T style={s.fill}>{phase === 'sending' ? '正在詢問 Gemini，約需 1–10 秒…' : '正在檢查設定與送出內容…'}</T>
+    </View>}
+    <Button primary={!saved.data} disabled={!!phase}
+      label={saved.data ? '重新詢問' : '問 AI：這個適合我嗎？'} onPress={() => request(false)} />
+    {preview && <Modal visible animationType="slide" onRequestClose={cancel}>
+      <Page detail>
+        <View style={[s.row, { flexWrap: 'wrap', justifyContent: 'space-between' }]}>
+          <Heading>確認送往 Gemini 的資料</Heading>
+          <Button label="取消" onPress={cancel} disabled={!!phase} />
+        </View>
+        {blocked && <>
+          {preview.blocked_reasons.map((reason, i) => <Note warning key={i}>{reason}</Note>)}
+          <Button label="前往個人中心填寫興趣、目標或偏好" disabled={!!phase} onPress={() => {
+            cancel();
+            editNeeds();
+          }} />
+        </>}
+        {preview.fields.map(({ label, value }, i) => <View key={i} style={{ gap: 3 }}>
+          <T size={13} color={c.muted}>{label}</T>
+          <T>{value}</T>
+        </View>)}
+        {starts_at && !preview.fields.some(field => field.value === starts_at) &&
+          <View><T size={13} color={c.muted}>公告開始時間</T><T>{starts_at}</T></View>}
+        <Note>{preview.notice}</Note>
+        {!!error && <Note warning>{error}</Note>}
+        <Button primary label={phase ? '重新核對中…' : '確認送出並詢問'} disabled={blocked || !!phase}
+          onPress={() => request(true)} />
+        <Button label="取消" disabled={!!phase} onPress={cancel} />
+      </Page>
+    </Modal>}
+  </View>;
+}

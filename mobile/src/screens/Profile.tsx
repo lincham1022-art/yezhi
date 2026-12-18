@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Alert, TextInput, View } from 'react-native';
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { clearAllData, getOptions, LABELS, loadDemoProfile, saveNonSensitiveProfile, saveSensitiveProfile, useProfile } from '@/core';
 import type { NonSensitiveProfile, SensitiveProfile } from '@/core/types';
 import { Button, Note, Page, Panel, T, s } from '@/components/Kit';
@@ -27,13 +27,18 @@ function Field({ label, value, change, numeric }: {
   </View>;
 }
 
-function General({ initial, save }: { initial: NonSensitiveProfile; save: (p: NonSensitiveProfile) => void }) {
+function General({ initial, save, needsOnly = false }: {
+  initial: NonSensitiveProfile; save: (p: NonSensitiveProfile) => void; needsOnly?: boolean;
+}) {
   const [p, set] = useState(initial);
   const [grade, setGrade] = useState(initial.grade?.toString() ?? '');
   const opts = getOptions();
   const prefs = p.preferences;
-  const invalid = grade !== '' && !/^[1-9]\d?$/.test(grade);
+  const invalid = needsOnly
+    ? !p.interests.length && !p.goals.length && !prefs.avoid_interview && !prefs.prefer_online && prefs.team === 'any'
+    : grade !== '' && !/^[1-9]\d?$/.test(grade);
   return <Panel>
+    {!needsOnly && <>
     <Field label="學院" value={p.college ?? ''} change={college => set({ ...p, college })} />
     <View style={s.wrap}>{opts.colleges.map(college =>
       <Button key={college} label={college} active={college === p.college} onPress={() => set({ ...p, college })} />)}</View>
@@ -47,6 +52,7 @@ function General({ initial, save }: { initial: NonSensitiveProfile; save: (p: No
         onPress={() => set({ ...p, degree: p.degree === degree ? null : degree })} />)}</View>
     <Field label="年級" numeric value={grade} change={setGrade} />
     {invalid && <Note warning>請輸入一至兩位正整數或留空。</Note>}
+    </>}
     <T bold>興趣（可複選）</T>
     <View style={s.wrap}>{[...new Set([...opts.interests, ...p.interests])].map(tag =>
       <Button key={tag} label={tag} active={p.interests.includes(tag)}
@@ -65,9 +71,11 @@ function General({ initial, save }: { initial: NonSensitiveProfile; save: (p: No
     <View style={s.wrap}>{([['any', '不限'], ['solo', '個人'], ['team', '組隊']] as const).map(([team, label]) =>
       <Button key={team} label={label} active={prefs.team === team}
         onPress={() => set({ ...p, preferences: { ...prefs, team } })} />)}</View>
-    <Field label="AI 需求描述（選填）" value={p.free_text} change={free_text => set({ ...p, free_text })} />
-    <T size={13}>只填興趣與目標。請勿填寫姓名、學號、成績、身分、家庭狀況或申請紀錄。</T>
-    <Button primary disabled={invalid} label="儲存一般條件" onPress={() => save({
+    {!needsOnly && <>
+      <Field label="AI 需求描述（選填）" value={p.free_text} change={free_text => set({ ...p, free_text })} />
+      <T size={13}>只填興趣與目標。請勿填寫姓名、學號、成績、身分、家庭狀況或申請紀錄。</T>
+    </>}
+    <Button primary disabled={invalid} label={needsOnly ? '儲存需求' : '儲存一般條件'} onPress={() => save(needsOnly ? p : {
       ...p, college: p.college?.trim() || null, department: p.department?.trim() || null, grade: grade ? Number(grade) : null,
     })} />
   </Panel>;
@@ -110,7 +118,15 @@ function Sensitive({ initial, save }: { initial: SensitiveProfile; save: (p: Sen
 export default function ProfileScreen() {
   const c = useColors();
   const { data, error, reload } = useProfile();
-  const [editor, edit] = useState<'general' | 'sensitive' | null>(null);
+  const { editNeeds } = useLocalSearchParams<{ editNeeds?: string }>();
+  const [selected, edit] = useState<'general' | 'sensitive' | null>(null);
+  const editor = editNeeds === '1' ? 'general' : selected;
+  function closeEditor() {
+    if (editNeeds === '1') {
+      router.setParams({ editNeeds: undefined });
+      if (router.canGoBack()) router.back();
+    } else edit(null);
+  }
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState('');
   if (error) return <Page><Failure message={error} retry={reload} /></Page>;
@@ -121,17 +137,18 @@ export default function ProfileScreen() {
     setBusy(true);
     try {
       await action();
-      edit(null);
+      closeEditor();
       setNotice(message);
     } catch { Alert.alert('操作失敗', '請稍後再試。'); }
     finally { setBusy(false); }
   }
   if (editor) return <Page key={editor}>
     <T bold size={20}>{editor === 'general' ? '一般條件' : '敏感條件'}</T>
+    {editNeeds === '1' && <Note>請至少選一項興趣、目標或活動偏好。儲存後回到公告，再按「問 AI」確認送出內容。</Note>}
     {editor === 'general'
-      ? <General initial={p} save={v => apply(() => saveNonSensitiveProfile(v), '已儲存一般條件。')} />
+      ? <General initial={p} needsOnly={editNeeds === '1'} save={v => apply(() => saveNonSensitiveProfile(v), '已儲存一般條件。')} />
       : <Sensitive initial={data.sensitive} save={v => apply(() => saveSensitiveProfile(v), '敏感條件已儲存在本機。')} />}
-    <Button disabled={busy} label="取消編輯" onPress={() => edit(null)} />
+    <Button disabled={busy} label="取消編輯" onPress={closeEditor} />
   </Page>;
   return <Page key="overview">
     <T bold size={20}>個人中心</T>

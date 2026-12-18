@@ -5,6 +5,7 @@ import { LABELS, markChangesSeen, useRecommendation } from '@/core';
 import { Button, Note, Page, Panel, T, s } from '@/components/Kit';
 import { Failure, Meta, Save, useDeadlineRefresh } from '@/components/Opportunity';
 import { Tracking } from '@/components/Tracking';
+import { Advice } from '@/components/Advice';
 import { useColors } from '@/theme';
 
 function timestamp(iso: string) {
@@ -36,6 +37,10 @@ export default function Detail() {
 
   const { announcement: a, match: m } = item;
   const source = a.source;
+  function openSource() {
+    if (!/^https?:\/\//i.test(source.url)) return Alert.alert('公告網址格式錯誤');
+    Linking.openURL(source.url).catch(() => Alert.alert('無法開啟網址', '請複製公告網址至瀏覽器。'));
+  }
   return <Page detail>
     {bar}
     <Meta item={item} />
@@ -49,6 +54,7 @@ export default function Detail() {
       {changed && <Note warning>重要異動　{a.changes.join('、')}</Note>}
       {seenError && <T color={c.warm}>無法標記為已讀</T>}
     </Panel>
+    <Advice key={a.id + ':' + a.revision + ':' + a.starts_at} announcement={a} openSource={openSource} />
     <Panel>
       <T bold size={17}>AI 摘要{a.is_mock && '（模擬）'}</T>
       {(a.ai.confidence === 'low' || !!a.ai.issues.length) &&
@@ -85,10 +91,7 @@ export default function Detail() {
       </>}
       {a.is_mock && <T size={14} color={c.muted}>模擬網址僅供展示，沒有實際申請頁面。</T>}
       <T selectable size={13} color={c.muted}>{source.url}</T>
-      <Button primary label="查看原始公告  ↗" onPress={() => {
-        if (!/^https?:\/\//i.test(source.url)) return Alert.alert('公告網址格式錯誤');
-        Linking.openURL(source.url).catch(() => Alert.alert('無法開啟網址', '請複製上方網址至瀏覽器。'));
-      }} />
+      <Button primary label="查看原始公告  ↗" onPress={openSource} />
     </Panel>
   </Page>;
 }
