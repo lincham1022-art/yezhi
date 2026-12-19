@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T05:42:23+08:00",
+  "generated_at": "2026-12-19T11:57:45+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-19"
@@ -459,6 +459,30 @@
     }
   ],
   "posts": [
+    {
+      "id": "dyu-bulletin-901011",
+      "unit_id": "dyu-dept-5011",
+      "title": "《 師生獲獎  》 2026全國SDGs創新創意競賽優選",
+      "published_at": "2026-12-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901011&pool_ID=5011&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901010",
+      "unit_id": "dyu-dept-5011",
+      "title": "《 師生獲獎  》 「2026 電動綠能創新競賽」第二名及佳作",
+      "published_at": "2026-12-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901010&pool_ID=5011&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900835",
+      "unit_id": "dyu-office-2700",
+      "title": "《舊生學雜費減免》115學年度第2學期教育部各類學生學雜費減免辦理須知",
+      "published_at": "2026-12-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900835&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
     {
       "id": "dyu-bulletin-901009",
       "unit_id": "dyu-office-2700",
