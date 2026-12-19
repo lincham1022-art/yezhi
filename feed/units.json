@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T11:57:45+08:00",
+  "generated_at": "2026-12-19T19:35:26+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-19"
@@ -460,6 +460,14 @@
   ],
   "posts": [
     {
+      "id": "dyu-bulletin-901013",
+      "unit_id": "dyu-board-4",
+      "title": "[徵才公告]大葉大學國際語言中心誠徵兼任英語教師",
+      "published_at": "2026-12-19",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901013&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-901011",
       "unit_id": "dyu-dept-5011",
       "title": "《 師生獲獎  》 2026全國SDGs創新創意競賽優選",
@@ -609,22 +617,6 @@
       "title": "〈公告〉115學年度第1學期學生申請修讀輔系、雙主修核准名單",
       "published_at": "2026-12-15",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900942&pool_ID=1&isHidden=1&goBack=1",
-      "announcement_id": null
-    },
-    {
-      "id": "dyu-bulletin-900939",
-      "unit_id": "dyu-dept-5212",
-      "title": "[徵才公告]大葉大學語言教學資源中心誠徵專案助理一名",
-      "published_at": "2026-12-15",
-      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900939&pool_ID=5212&isHidden=1&goBack=1",
-      "announcement_id": null
-    },
-    {
-      "id": "dyu-bulletin-900939",
-      "unit_id": "dyu-board-4",
-      "title": "[徵才公告]大葉大學語言教學資源中心誠徵專案助理一名",
-      "published_at": "2026-12-15",
-      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900939&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
