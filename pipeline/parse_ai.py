@@ -25,6 +25,7 @@ import json
 import re
 import os
 import time
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -300,6 +301,8 @@ def source_text(rec: dict, ai: dict | None = None) -> str:
 def check_evidence(e: dict, text: str) -> list[str]:
     """移除原文找不到依據的經濟條件／特殊身分（就地修改 e），回傳問題描述。"""
     problems = []
+    # PDF 擷取的文字常含相容漢字（看起來是「子女」，碼位不同）與斷行，比對前先正規化（text 是 JSON 字串，斷行為 \\n）
+    text = unicodedata.normalize("NFKC", text).replace("\\n", "")
     for field, patterns in EVIDENCE.items():
         values = e.get(field)
         if not values:
