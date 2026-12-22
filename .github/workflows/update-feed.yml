@@ -49,10 +49,19 @@ jobs:
       # 只抓公開頁面，scrape_dyu.py 內建請求間隔（3 秒）
       - name: 擷取公告
         run: |
-          python scrape_dyu.py --pool 1 --since "$FEED_SINCE" --limit 80
+          # 失敗時把最後的錯誤行寫成 annotation（不登入也看得到原因）；仍然讓這一步失敗
+          scrape() {
+            python scrape_dyu.py "$@" 2>&1 | tee "$RUNNER_TEMP/scrape.log"
+            code=${PIPESTATUS[0]}
+            if [ "$code" -ne 0 ]; then
+              echo "::error title=擷取失敗::scrape_dyu.py $* → $(tail -n 1 "$RUNNER_TEMP/scrape.log" | cut -c1-600)"
+              exit "$code"
+            fi
+          }
+          scrape --pool 1 --since "$FEED_SINCE" --limit 80
           # 系所與公告分類的 pool_ID 由 list_pools.py 提供（pipeline/inputs/department_pools.json）
           for pool in $(python list_pools.py); do
-            python scrape_dyu.py --pool "$pool" --since "$FEED_SINCE" --limit 40
+            scrape --pool "$pool" --since "$FEED_SINCE" --limit 40
           done
 
       - name: AI 解析（只解析機會類公告）

@@ -47,9 +47,9 @@ RAW_DIR = ROOT / "data" / "raw"
 CACHE_DIR = ROOT / "cache" / "attachments"
 
 INCLUDE = {
-    "scholarship": ["獎學金", "助學金", "獎助", "補助", "獎勵金", "勵學"],
+    "scholarship": ["獎學金", "助學金", "獎助", "補助", "獎勵金", "勵學", "學雜費減免"],
     "competition": ["競賽", "比賽", "大賽", "徵件", "徵選", "創作獎勵"],
-    "internship": ["實習"],
+    "internship": ["實習", "工讀計畫"],
     "research": ["專題研究", "研究計畫"],
     "activity": ["年會", "營隊", "人才培訓", "開放申請"],
 }
