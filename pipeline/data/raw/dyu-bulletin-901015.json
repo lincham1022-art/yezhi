@@ -1,0 +1,54 @@
+{
+  "id": "dyu-bulletin-901015",
+  "source": {
+    "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901015&pool_ID=5040&isHidden=1&goBack=1",
+    "site": "大葉大學校園公告（pool 5040）",
+    "publisher": "電機工程學系",
+    "published_at": "2026-12-21",
+    "fetched_at": "2026-12-22T20:16:12+08:00"
+  },
+  "list_title": "2026.12.16劉俊佑帶領學生參加『2026 大葉大學社群競賽』榮獲三名",
+  "guessed_category": "competition",
+  "title": "2026.12.16劉俊佑帶領學生參加『2026 大葉大學社群競賽』榮獲三名",
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-21",
+  "body": "查看原圖\n查看原圖\n大葉大學電機工程學系學生巫翊嘉、林宣邑、魏子祺、呂泊翰及王乃霖，在劉俊佑老師的指導下，以「牆內偵探：隱藏金屬智慧顯影儀」參加「2026 大葉大學社群競賽」，憑藉創新的技術應用、扎實的實作能力及優異的系統整合表現，從眾多參賽隊伍中脫穎而出，榮獲銅牌殊榮。",
+  "contact": "聯絡人：柯秀玫\neMail：\nee5040@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 2161, 2163",
+  "attachments": [
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=901015&pool_ID=5040&isHidden=1&img=file/A0061/165555.jpg",
+      "name": "查看原圖",
+      "parsed": false,
+      "local_path": "cache/attachments/901015_0.html",
+      "mime": "text/html"
+    },
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=901015&pool_ID=5040&isHidden=1&img=file/A0061/165556.jpg",
+      "name": "查看原圖",
+      "parsed": false,
+      "local_path": "cache/attachments/901015_1.html",
+      "mime": "text/html"
+    },
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/file/A0061/165555.jpg",
+      "name": "內文圖片",
+      "parsed": false,
+      "local_path": "cache/attachments/901015_2.jpeg",
+      "mime": "image/jpeg"
+    },
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/file/A0061/165556.jpg",
+      "name": "內文圖片",
+      "parsed": false,
+      "local_path": "cache/attachments/901015_3.jpeg",
+      "mime": "image/jpeg"
+    }
+  ],
+  "raw_text": "2026.12.16劉俊佑帶領學生參加『2026 大葉大學社群競賽』榮獲三名\n\n查看原圖\n查看原圖\n大葉大學電機工程學系學生巫翊嘉、林宣邑、魏子祺、呂泊翰及王乃霖，在劉俊佑老師的指導下，以「牆內偵探：隱藏金屬智慧顯影儀」參加「2026 大葉大學社群競賽」，憑藉創新的技術應用、扎實的實作能力及優異的系統整合表現，從眾多參賽隊伍中脫穎而出，榮獲銅牌殊榮。",
+  "content_hash": "f7fbb7b39f93fdbd",
+  "scrape_issues": []
+}

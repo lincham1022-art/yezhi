@@ -1,0 +1,54 @@
+{
+  "id": "dyu-bulletin-901014",
+  "source": {
+    "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901014&pool_ID=5040&isHidden=1&goBack=1",
+    "site": "大葉大學校園公告（pool 5040）",
+    "publisher": "電機工程學系",
+    "published_at": "2026-12-21",
+    "fetched_at": "2026-12-22T20:16:29+08:00"
+  },
+  "list_title": "2026.12.11劉俊佑帶領學生參加『 2026 TEGA電動綠能專題競賽』榮獲一名",
+  "guessed_category": "competition",
+  "title": "2026.12.11劉俊佑帶領學生參加『 2026 TEGA電動綠能專題競賽』榮獲一名",
+  "valid_from": "2026-12-21",
+  "valid_to": "2026-12-21",
+  "body": "查看原圖\n查看原圖\n大葉大學電機工程學系學生巫翊嘉、林宣邑、徐偉哲、魏子祺及吳羿邦，在劉俊佑老師指導下，以「Eye of Horus－智慧矩陣金屬定位顯影系統」參加「2026 TEGA 電動綠能專題競賽」，憑藉創新設計與優異的系統整合能力，在眾多參賽隊伍中脫穎而出，榮獲第一名殊榮。",
+  "contact": "聯絡人：柯秀玫\neMail：\nmay@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 2161, 2163",
+  "attachments": [
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=901014&pool_ID=5040&isHidden=1&img=file/A0061/165553.jpg",
+      "name": "查看原圖",
+      "parsed": false,
+      "local_path": "cache/attachments/901014_0.html",
+      "mime": "text/html"
+    },
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/show_img.php?msg_ID=901014&pool_ID=5040&isHidden=1&img=file/A0061/165554.jpg",
+      "name": "查看原圖",
+      "parsed": false,
+      "local_path": "cache/attachments/901014_1.html",
+      "mime": "text/html"
+    },
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/file/A0061/165553.jpg",
+      "name": "內文圖片",
+      "parsed": false,
+      "local_path": "cache/attachments/901014_2.jpeg",
+      "mime": "image/jpeg"
+    },
+    {
+      "type": "image",
+      "url": "https://bulletin.dyu.edu.tw/file/A0061/165554.jpg",
+      "name": "內文圖片",
+      "parsed": false,
+      "local_path": "cache/attachments/901014_3.jpeg",
+      "mime": "image/jpeg"
+    }
+  ],
+  "raw_text": "2026.12.11劉俊佑帶領學生參加『 2026 TEGA電動綠能專題競賽』榮獲一名\n\n查看原圖\n查看原圖\n大葉大學電機工程學系學生巫翊嘉、林宣邑、徐偉哲、魏子祺及吳羿邦，在劉俊佑老師指導下，以「Eye of Horus－智慧矩陣金屬定位顯影系統」參加「2026 TEGA 電動綠能專題競賽」，憑藉創新設計與優異的系統整合能力，在眾多參賽隊伍中脫穎而出，榮獲第一名殊榮。",
+  "content_hash": "286c3bceddc71bb9",
+  "scrape_issues": []
+}

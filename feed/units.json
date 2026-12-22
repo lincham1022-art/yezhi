@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T05:14:09+08:00",
+  "generated_at": "2026-12-22T20:21:22+08:00",
   "range": {
     "since": "2026-08-01",
-    "until": "2026-12-21"
+    "until": "2026-12-22"
   },
   "note": "只收錄標題、日期、連結；一般公告不做 AI 解析。announcement_id 不為 null 者為已解析的機會公告。",
   "units": [
@@ -460,6 +460,70 @@
   ],
   "posts": [
     {
+      "id": "dyu-bulletin-901081",
+      "unit_id": "dyu-dept-5040",
+      "title": "2026.12.11大葉大學電機系邀請崇實高工空調科師生參訪/從機器人實作　體驗科技魅力",
+      "published_at": "2026-12-22",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901081&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901080",
+      "unit_id": "dyu-dept-5220",
+      "title": "2027年日本山口大學春季短期留學甄試公告",
+      "published_at": "2026-12-22",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901080&pool_ID=5220&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901080",
+      "unit_id": "dyu-dept-5232",
+      "title": "2027年日本山口大學春季短期留學甄試公告",
+      "published_at": "2026-12-22",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901080&pool_ID=5232&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901017",
+      "unit_id": "dyu-office-2950",
+      "title": "〈轉知〉東海大學辦理「第十六屆台灣-義大利國際職場專業實習計畫」第二梯次招生公告",
+      "published_at": "2026-12-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901017&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-901017"
+    },
+    {
+      "id": "dyu-bulletin-901016",
+      "unit_id": "dyu-office-2700",
+      "title": "《轉知》國立臺灣科技大學辦理「2027AI實作研習營-解鎖你的AI數位助理」學生實務研習課程",
+      "published_at": "2026-12-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901016&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901015",
+      "unit_id": "dyu-dept-5040",
+      "title": "2026.12.16劉俊佑帶領學生參加『2026 大葉大學社群競賽』榮獲三名",
+      "published_at": "2026-12-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901015&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901014",
+      "unit_id": "dyu-dept-5040",
+      "title": "2026.12.11劉俊佑帶領學生參加『 2026 TEGA電動綠能專題競賽』榮獲一名",
+      "published_at": "2026-12-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901014&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900639",
+      "unit_id": "dyu-office-2700",
+      "title": "115學年第1學期寒假住宿公告",
+      "published_at": "2026-12-21",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900639&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-901013",
       "unit_id": "dyu-board-4",
       "title": "[徵才公告]大葉大學國際語言中心誠徵兼任英語教師",
@@ -489,7 +553,7 @@
       "title": "《舊生學雜費減免》115學年度第2學期教育部各類學生學雜費減免辦理須知",
       "published_at": "2026-12-19",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900835&pool_ID=1&isHidden=1&goBack=1",
-      "announcement_id": null
+      "announcement_id": "dyu-bulletin-900835"
     },
     {
       "id": "dyu-bulletin-901009",
@@ -505,14 +569,6 @@
       "title": "展訊：浮世逍遙遊：時空行者蔡志忠的藝與道特展",
       "published_at": "2026-12-17",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900971&pool_ID=5070&isHidden=1&goBack=1",
-      "announcement_id": null
-    },
-    {
-      "id": "dyu-bulletin-900639",
-      "unit_id": "dyu-office-2700",
-      "title": "115學年第1學期寒假住宿公告",
-      "published_at": "2026-12-17",
-      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900639&pool_ID=1&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
