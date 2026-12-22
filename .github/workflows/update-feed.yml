@@ -31,7 +31,7 @@ env:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     defaults:
       run:
         working-directory: pipeline
@@ -46,23 +46,10 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      # 只抓公開頁面，scrape_dyu.py 內建請求間隔（3 秒）
+      # 只抓公開頁面：單一程序依序抓所有 pool，請求間隔至少 3 秒；逾時與 5xx 會重試。
+      # 失敗超過三分之一或連續 5 個 pool 失敗時此步驟失敗，不發布（線上保留舊資料）
       - name: 擷取公告
-        run: |
-          # 失敗時把最後的錯誤行寫成 annotation（不登入也看得到原因）；仍然讓這一步失敗
-          scrape() {
-            python scrape_dyu.py "$@" 2>&1 | tee "$RUNNER_TEMP/scrape.log"
-            code=${PIPESTATUS[0]}
-            if [ "$code" -ne 0 ]; then
-              echo "::error title=擷取失敗::scrape_dyu.py $* → $(tail -n 1 "$RUNNER_TEMP/scrape.log" | cut -c1-600)"
-              exit "$code"
-            fi
-          }
-          scrape --pool 1 --since "$FEED_SINCE" --limit 80
-          # 系所與公告分類的 pool_ID 由 list_pools.py 提供（pipeline/inputs/department_pools.json）
-          for pool in $(python list_pools.py); do
-            scrape --pool "$pool" --since "$FEED_SINCE" --limit 40
-          done
+        run: python scrape_all.py --since "$FEED_SINCE"
 
       - name: AI 解析（只解析機會類公告）
         env:
@@ -78,7 +65,7 @@ jobs:
       - name: 產生 feed
         run: |
           python build_feed.py --since "$FEED_SINCE"
-          python build_units.py --since "$FEED_SINCE" --feed-only
+          python build_units.py --since "$FEED_SINCE" --feed-only --lists cache/lists.json
 
       # build_* 也會寫 App 內建資料；內建資料只在發版時更新，這裡還原
       - name: 提交資料變更

@@ -55,19 +55,35 @@ INCLUDE = {
 }
 EXCLUDE = ["週會", "幹部研習", "口試", "面試通知", "課程進度", "開課", "問卷", "畢業證書", "名單", "獲獎", "得獎", "成績公布", "成績公告", "核發", "查調結果", "手冊", "修正", "人氣投票", "勘誤", "寄宿家庭", "教師"]
 
-_last_request = 0.0
+RETRY_WAITS = (10, 30, 60)  # 秒；逾時或 5xx 最多重試 3 次
+MAX_DETAIL_FAILURES = 3  # 同一 pool 連續幾則內頁抓不到就先停，下次排程再補
+
+SESSION = requests.Session()
+_last_request: float | None = None
 
 
 def polite_get(url: str, **kw) -> requests.Response:
-    """所有請求都經過這裡：保證間隔、逾時、UTF-8。"""
+    """所有請求都經過這裡：保證間隔（含失敗的請求）、逾時、重試。"""
     global _last_request
-    wait = REQUEST_INTERVAL - (time.monotonic() - _last_request)
-    if wait > 0:
-        time.sleep(wait)
-    r = requests.get(url, headers=HEADERS, timeout=30, **kw)
-    _last_request = time.monotonic()
-    r.raise_for_status()
-    return r
+    for attempt in range(len(RETRY_WAITS) + 1):
+        if _last_request is not None:
+            wait = REQUEST_INTERVAL - (time.monotonic() - _last_request)
+            if wait > 0:
+                time.sleep(wait)
+        try:
+            r = SESSION.get(url, headers=HEADERS, timeout=30, **kw)
+            r.raise_for_status()
+            return r
+        except (requests.Timeout, requests.HTTPError) as e:  # Timeout 含連線逾時與讀取逾時
+            status = getattr(e.response, "status_code", None)
+            if isinstance(e, requests.HTTPError) and not (status and status >= 500):
+                raise
+            if attempt == len(RETRY_WAITS):
+                raise
+            print(f"  … {type(e).__name__}，{RETRY_WAITS[attempt]} 秒後重試（{attempt + 1}/{len(RETRY_WAITS)}）：{url}", flush=True)
+            time.sleep(RETRY_WAITS[attempt])
+        finally:
+            _last_request = time.monotonic()
 
 
 def now_iso() -> str:
@@ -266,11 +282,16 @@ def main() -> None:
         repair(date.fromisoformat(args.since), date.fromisoformat(args.until))
         return
 
-    RAW_DIR.mkdir(parents=True, exist_ok=True)
-    items = fetch_list(date.fromisoformat(args.since), date.fromisoformat(args.until), args.pool)
-    print(f"列表共 {len(items)} 則（{args.since} ~ {args.until}）")
+    scrape_pool(args.pool, args.since, args.until, args.limit, args.refresh)
 
-    lo, hi = args.since.replace("-", "/"), args.until.replace("-", "/")
+
+def scrape_pool(pool: int, since: str, until: str, limit: int, refresh: bool = False) -> list[dict]:
+    """抓一個 pool 的列表與其中的機會公告，回傳列表（給 build_units.py 沿用）。列表抓不到時丟出例外。"""
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+    items = fetch_list(date.fromisoformat(since), date.fromisoformat(until), pool)
+    print(f"列表共 {len(items)} 則（{since} ~ {until}）")
+
+    lo, hi = since.replace("-", "/"), until.replace("-", "/")
     in_range = [it for it in items if lo <= it["update"][:10] <= hi]
     print(f"其中發布日期在範圍內 {len(in_range)} 則（其餘為置頂的舊公告，不處理）")
     picked = []
@@ -278,31 +299,36 @@ def main() -> None:
         cat = guess_category(it["title"])
         if cat:
             picked.append((it, cat))
-    print(f"標題符合機會類別：{len(picked)} 則，本次最多處理 {args.limit} 則")
+    print(f"標題符合機會類別：{len(picked)} 則，本次最多處理 {limit} 則")
 
-    done = 0
+    done = failures = 0
     for it, cat in picked:
-        if done >= args.limit:
+        if failures >= MAX_DETAIL_FAILURES:
+            print(f"::warning title=內頁擷取失敗::pool {pool} 連續 {failures} 則內頁抓不到，其餘下次再試")
+            break
+        if done >= limit:
             break
         out = RAW_DIR / f"{SOURCE_CODE}-{it['ID']}.json"
-        if out.exists() and not args.refresh:
+        if out.exists() and not refresh:
             print(f"  略過（已擷取）：{it['ID']}")
             continue
-        page_url = f"{BASE}index.php?msg_ID={it['ID']}&pool_ID={args.pool}&isHidden=1&goBack=1"
+        page_url = f"{BASE}index.php?msg_ID={it['ID']}&pool_ID={pool}&isHidden=1&goBack=1"
         try:
             r = polite_get(page_url)
             r.encoding = "utf-8"
             d = parse_detail(r.text, page_url)
         except Exception as e:  # noqa: BLE001
             print(f"  ✗ {it['ID']} 擷取失敗：{e}")
+            failures += 1
             continue
+        failures = 0
         att_texts, issues = download_attachments(it["ID"], d["attachments"])
         raw_text = "\n\n".join([d["title"], d["body"], *att_texts]).strip()
         record = {
             "id": f"{SOURCE_CODE}-{it['ID']}",
             "source": {
                 "url": page_url,
-                "site": SITE_NAMES.get(args.pool, f"大葉大學校園公告（pool {args.pool}）"),
+                "site": SITE_NAMES.get(pool, f"大葉大學校園公告（pool {pool}）"),
                 "publisher": d["publisher"] or it.get("org"),
                 "published_at": it["update"].replace("/", "-") or None,
                 "fetched_at": now_iso(),
@@ -327,6 +353,7 @@ def main() -> None:
         flag = "（內容有變動）" if record.get("previous_hash") not in (None, record["content_hash"]) else ""
         print(f"  ✓ {record['id']} [{cat}] {record['title'][:40]} 附件 {len(d['attachments'])} {flag}")
     print(f"完成：新擷取 {done} 則 → {RAW_DIR}")
+    return items
 
 
 if __name__ == "__main__":
