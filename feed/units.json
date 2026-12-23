@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T06:48:11+08:00",
+  "generated_at": "2026-12-23T12:51:21+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-23"
@@ -459,6 +459,14 @@
     }
   ],
   "posts": [
+    {
+      "id": "dyu-bulletin-901089",
+      "unit_id": "dyu-office-2400",
+      "title": "〈簡章公告〉116學年度研究所考試入學招生簡章(碩士班、碩士在職專班及博士班)",
+      "published_at": "2026-12-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901089&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
     {
       "id": "dyu-bulletin-901081",
       "unit_id": "dyu-dept-5040",
