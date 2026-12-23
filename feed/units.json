@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T12:51:21+08:00",
+  "generated_at": "2026-12-23T21:10:05+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-23"
@@ -459,6 +459,22 @@
     }
   ],
   "posts": [
+    {
+      "id": "dyu-bulletin-901096",
+      "unit_id": "dyu-board-4",
+      "title": "(轉知)財團法人中華民國佛教慈濟慈善事業基金會「2027國際華語文伴學計畫」青年志工招募資訊",
+      "published_at": "2026-12-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901096&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901095",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才活動》12/28萬家福彰化店招募中！寒假打工／長期皆可！",
+      "published_at": "2026-12-23",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901095&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
     {
       "id": "dyu-bulletin-901089",
       "unit_id": "dyu-office-2400",
