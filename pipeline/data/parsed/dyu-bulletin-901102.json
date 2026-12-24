@@ -1,0 +1,153 @@
+{
+  "is_opportunity": true,
+  "announcement": {
+    "id": "dyu-bulletin-901102",
+    "is_mock": false,
+    "title": "《實習機會》社團法人臺灣兒童健康暨身心發展協會2027年寒假短期實習生招募",
+    "category": "internship",
+    "summary": "臺灣兒童健康暨身心發展協會舉辦2027年寒假短期實習生招募，限年滿18歲之大專校院或研究所學生申請。提供實習津貼新臺幣3,000元與實習證明，報名截止日期為2026年12月27日。",
+    "highlights": [
+      "參與國內外兒童發展計畫",
+      "掌握募款與成效評估策略",
+      "提供實習津貼3000元與證明",
+      "寒假任選連續14天實習"
+    ],
+    "tags": [
+      "實習",
+      "NPO",
+      "SDGs",
+      "兒童權利",
+      "助學金"
+    ],
+    "deadline_at": "2026-12-27T23:59:00+08:00",
+    "deadline_text": "2026年12月27日",
+    "starts_at": "2027-01-01T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": 3000,
+      "text": "提供實習津貼新臺幣3,000元與實習證明"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "年滿18歲",
+        "認同CSI-TAIWAN理念及核心價值",
+        "善於安排與管理時間、勇於接受挑戰",
+        "具備基礎英語溝通能力與筆電為佳"
+      ],
+      "source_text": "年滿18歲之大專校院或研究所在學學生"
+    },
+    "requirements": {
+      "interview": true,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "紙本或電子檔自傳(附照片)"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "earn_money"
+    ],
+    "attachments": [
+      {
+        "type": "pdf",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9GMDYzMi8xNjU3NjkucGRm",
+        "name": "2027寒假短期實習生招募",
+        "parsed": true
+      }
+    ],
+    "source": {
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901102&pool_ID=4&isHidden=1&goBack=1",
+      "site": "大葉大學校園公告（pool 4）",
+      "publisher": "學生事務處",
+      "published_at": "2026-12-24",
+      "fetched_at": "2026-12-24T21:18:33+08:00"
+    },
+    "contact": "聯絡人：陳美伶\neMail：\nlynnchen@mail.dyu.edu.tw\n連絡電話：(04) 8511888 轉 1241",
+    "ai": {
+      "model": "gemini-3.5-flash-lite",
+      "parsed_at": "2026-12-24T21:18:40+08:00",
+      "confidence": "high",
+      "issues": [
+        "原文未寫截止時刻"
+      ]
+    },
+    "raw_text": "《實習機會》社團法人臺灣兒童健康暨身心發展協會2027年寒假短期實習生招募\n\n社團法人臺灣兒童健康暨身心發展協會（CSI-TAIWAN）長期致力於推動兒童健康及兒童權利相關工作，並以聯合國永續發展目標（SDGs）為核心，連結國內外行動。\r\n一、為培養青年學子對非營利組織（NPO）實務運作及兒童發展議題之理解，深化對兒童權利與永續發展之認識，拓展國際視野與公共參與經驗。\r\n二、招募資訊：\r\n招募對象：年滿18歲之大專校院或研究所在學學生。\r\n實習期間：2027年1月至2月期間任選連續14天。\r\n實習地點：臺中市南區復興路二段30-7號。\r\n實習津貼：提供實習津貼新臺幣3,000元。\r\n報名截止日期：2026年12月27日。\n\n【附件：2027寒假短期實習生招募】\nCHILDREN’S SMILE AND INSPIRATION\n社團法人臺灣兒童健康暨身心發展協會\n2027寒假短期實習生招募\n每個孩子都有權利擁有美好的未來！\n如果你熱忱、想跨越國界，用行動力挺兒童權利與SDGs\n歡迎挑戰自我、開拓國際視野！\n\n實習亮點\n 全球在地行動—參與國內外兒童發展計畫，將SDGs理念化為社會\n影響力。\n NPO策略視野—掌握募款、成效評估與關係維護策略。\n 專業技能升級—掌握年報、官網、數據管理與視覺設計等實務技能，\n學習維繫NPO長期夥伴關係。\n 拓展生涯視野—深度關注兒童發展等社會議題，\n培養宏觀視野與創新思維。\n了解及參與小型非營利組織運作\n\n行政與數據 工作內容  協助行政庶務、國內外計畫支援。\n 社群內容企劃與發佈（臉書/IG/官網）。\n 參與國內兒童權利/SDGs等活動。\n能力需求\n Microsoft office：基礎文書資料統整\n Canva：基礎影像編輯\n可以學到什麼\n 計劃成效評估\n 增進社會影響力\n 學習netiCRM支持者管理系統\n 評估募款成效及NPO社會影響力\n 非營利組織關係者維持方式\n內容與設計\n理念推廣\n募款倡議\n\n名額及\n實習生條件\n 2027寒假短期實習生1位\n 年滿18歲，大學或研究所學生\n 認同CSI-TAIWAN理念及核心價值\n 善於安排與管理時間、勇於接受挑戰\n 具備基礎英語溝通能力與筆電為佳\n 本會提供實習津貼3,000元與實習證明\n\n申請時間與實習資訊\n書面審核\n報名截止\n12月27日\n招募面談\n12月底\n(線上/實\n體媒合)\n名單公告\n1月5日前\n實習說明\n簽署工作\n協議書\n實習開始\n寒假任選\n連續2週\n寒假實習時段│2026-01~2026-02 連續14日\n實習場域│台中市南區復興路二段30-7號\n實習時間│週一至週五09:00-17:30\n報名注意事項 請與學校/家庭/工作單位先行協調實習之\n可行性\n寄送紙本或電子檔自傳(附照片)至協會地\n址或電子信箱\n書面審核通過者，將媒合面試時間\n\n實習評核\n實習結束時\n永續倡議\n推廣活動\n國內外\n計畫協助\n兒童計畫\n刊物編撰\n實習結束\n繳交一份\n實習心得\n工作態度\n創造思考\n合作溝通\n並不那樣遙遠，一起讓世界更美好\n寒假短期實習生專案連絡人\n廖元瑜 行政秘書\n電話:04-22654684\nE-mail: office@csitaiwan.org\n臺灣兒童健康暨身心發展協會期待你的加入",
+    "content_hash": "4bce6b5b4fede67b",
+    "revision": 1,
+    "changes": []
+  },
+  "ai_raw_output": {
+    "is_opportunity": true,
+    "category": "internship",
+    "summary": "臺灣兒童健康暨身心發展協會舉辦2027年寒假短期實習生招募，限年滿18歲之大專校院或研究所學生申請。提供實習津貼新臺幣3,000元與實習證明，報名截止日期為2026年12月27日。",
+    "highlights": [
+      "參與國內外兒童發展計畫",
+      "掌握募款與成效評估策略",
+      "提供實習津貼3000元與證明",
+      "寒假任選連續14天實習"
+    ],
+    "tags": [
+      "實習",
+      "NPO",
+      "SDGs",
+      "兒童權利",
+      "助學金"
+    ],
+    "deadline_at": "2026-12-27T23:59:00+08:00",
+    "deadline_text": "2026年12月27日",
+    "starts_at": "2027-01-01T00:00:00+08:00",
+    "benefit": {
+      "amount_twd": 3000,
+      "text": "提供實習津貼新臺幣3,000元與實習證明"
+    },
+    "eligibility": {
+      "departments": null,
+      "colleges": null,
+      "grades": null,
+      "degrees": [
+        "bachelor",
+        "master",
+        "phd"
+      ],
+      "min_avg_score": null,
+      "economic_status": null,
+      "identities": null,
+      "economic_or_identity": false,
+      "other_conditions": [
+        "年滿18歲",
+        "認同CSI-TAIWAN理念及核心價值",
+        "善於安排與管理時間、勇於接受挑戰",
+        "具備基礎英語溝通能力與筆電為佳"
+      ],
+      "source_text": "年滿18歲之大專校院或研究所在學學生"
+    },
+    "requirements": {
+      "interview": true,
+      "online": true,
+      "team_size": null,
+      "documents": [
+        "紙本或電子檔自傳(附照片)"
+      ]
+    },
+    "goal_tags": [
+      "employment",
+      "earn_money"
+    ],
+    "confidence": "high",
+    "issues": [
+      "原文未寫截止時刻"
+    ]
+  }
+}

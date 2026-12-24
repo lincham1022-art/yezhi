@@ -101,3 +101,4 @@
 {"at": "2026-12-22T20:20:45+08:00", "id": "dyu-bulletin-901014", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": false, "confidence": "high", "problems": []}
 {"at": "2026-12-22T20:20:54+08:00", "id": "dyu-bulletin-901015", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": false, "confidence": "high", "problems": []}
 {"at": "2026-12-22T20:21:21+08:00", "id": "dyu-bulletin-901017", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": ["gemini-3.5-flash-lite 第 1 次：ServerError 503"], "is_opportunity": true, "confidence": "high", "problems": ["原文找不到依據，已移除 identities：international"]}
+{"at": "2026-12-24T21:18:40+08:00", "id": "dyu-bulletin-901102", "status": "ok", "model": "gemini-3.5-flash-lite", "retries": [], "is_opportunity": true, "confidence": "high", "problems": []}

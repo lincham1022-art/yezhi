@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T12:56:44+08:00",
+  "generated_at": "2026-12-24T21:18:41+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-24"
@@ -459,6 +459,14 @@
     }
   ],
   "posts": [
+    {
+      "id": "dyu-bulletin-901102",
+      "unit_id": "dyu-board-4",
+      "title": "《實習機會》社團法人臺灣兒童健康暨身心發展協會2027年寒假短期實習生招募",
+      "published_at": "2026-12-24",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901102&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-901102"
+    },
     {
       "id": "dyu-bulletin-901099",
       "unit_id": "dyu-dept-5022",
