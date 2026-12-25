@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T21:07:39+08:00",
+  "generated_at": "2026-12-26T06:34:36+08:00",
   "is_mock": false,
   "note": "真實公告：擷取自大葉大學公開公告頁面與使用者提供的公告檔案，由 AI（Gemini）解析成結構化資料。AI 解析可能有誤，請以原始公告為準。",
   "announcements": [
