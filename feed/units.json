@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T17:13:28+08:00",
+  "generated_at": "2026-12-28T23:38:52+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-28"
@@ -459,6 +459,22 @@
     }
   ],
   "posts": [
+    {
+      "id": "dyu-bulletin-901166",
+      "unit_id": "dyu-office-2400",
+      "title": "《註冊通知》115-2延畢生註冊通知",
+      "published_at": "2026-12-28",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901166&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901165",
+      "unit_id": "dyu-office-2400",
+      "title": "《註冊通知》115-2學生註冊通知",
+      "published_at": "2026-12-28",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901165&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
     {
       "id": "dyu-bulletin-901127",
       "unit_id": "dyu-dept-5040",
