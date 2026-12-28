@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T05:56:58+08:00",
+  "generated_at": "2026-12-28T12:51:03+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-28"
@@ -459,6 +459,30 @@
     }
   ],
   "posts": [
+    {
+      "id": "dyu-bulletin-901127",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機系系友回娘家　校慶相聚情誼長/約20位系友返校交流　凝聚向心力共創系所發展新契機",
+      "published_at": "2026-12-28",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901127&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901123",
+      "unit_id": "dyu-dept-5040",
+      "title": "大葉大學電機系、半導體學程舉辦聖誕晚會/國際生與本國生同樂　跨文化交流歡度聖誕佳節",
+      "published_at": "2026-12-28",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901123&pool_ID=5040&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901123",
+      "unit_id": "dyu-dept-5042",
+      "title": "大葉大學電機系、半導體學程舉辦聖誕晚會/國際生與本國生同樂　跨文化交流歡度聖誕佳節",
+      "published_at": "2026-12-28",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901123&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
     {
       "id": "dyu-bulletin-901102",
       "unit_id": "dyu-board-4",
