@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T12:51:03+08:00",
+  "generated_at": "2026-12-28T17:13:28+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-28"
@@ -481,6 +481,14 @@
       "title": "大葉大學電機系、半導體學程舉辦聖誕晚會/國際生與本國生同樂　跨文化交流歡度聖誕佳節",
       "published_at": "2026-12-28",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901123&pool_ID=5042&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-30816",
+      "unit_id": "dyu-dept-5100",
+      "title": "〈工作坊〉智慧節能網路跨層系統整合教學聯盟將於2027年1月20日舉辦「智慧節能網路與低軌衛星通訊技術工作坊」，課程免費歡迎有興趣師生請踴躍報名參加！",
+      "published_at": "2026-12-28",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=30816&pool_ID=5100&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
@@ -1057,22 +1065,6 @@
       "title": "衛生福利部調整「青（少）年照顧者支持服務計畫」 服務內容一案，請本校協助宣導周知。",
       "published_at": "2026-12-01",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900665&pool_ID=1&isHidden=1&goBack=1",
-      "announcement_id": null
-    },
-    {
-      "id": "dyu-bulletin-900664",
-      "unit_id": "dyu-dept-5022",
-      "title": "《徵才訊息》威力美語徵才｜櫃檯行政老師",
-      "published_at": "2026-12-01",
-      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900664&pool_ID=5022&isHidden=1&goBack=1",
-      "announcement_id": null
-    },
-    {
-      "id": "dyu-bulletin-900664",
-      "unit_id": "dyu-board-4",
-      "title": "《徵才訊息》威力美語徵才｜櫃檯行政老師",
-      "published_at": "2026-12-01",
-      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900664&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
