@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T09:33:10+08:00",
+  "generated_at": "2026-12-29T22:38:23+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-29"
@@ -460,12 +460,60 @@
   ],
   "posts": [
     {
+      "id": "dyu-bulletin-901183",
+      "unit_id": "dyu-office-2400",
+      "title": "《Registration Notice》Student Registration Notice for Semester 115-2",
+      "published_at": "2026-12-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901183&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901176",
+      "unit_id": "dyu-office-2400",
+      "title": "《Registration Notice》Registration Notice for Extended-Study Students, Semester 115-2",
+      "published_at": "2026-12-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901176&pool_ID=1&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-901167",
       "unit_id": "dyu-board-4",
       "title": "《徵才公告》景碩科技股份有限公司－多元職缺招募中",
       "published_at": "2026-12-29",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901167&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901010",
+      "unit_id": "dyu-dept-5011",
+      "title": "《 師生獲獎  》 「2026 電動綠能創新競賽」第二名及佳作",
+      "published_at": "2026-12-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901010&pool_ID=5011&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900939",
+      "unit_id": "dyu-board-4",
+      "title": "[徵才公告]大葉大學語言教學資源中心誠徵專案助理一名",
+      "published_at": "2026-12-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900939&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-32437",
+      "unit_id": "dyu-dept-5100",
+      "title": "〈 學術倫理講座〉國立成功大學學術誠信推動辦公室於2027年1月21日舉辦「AI時代的摘要與改寫：避免抄襲並正確引用」線上講座，活動報名至1/18(二)中午12時止，歡迎教職員生踴躍報名參加！",
+      "published_at": "2026-12-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=32437&pool_ID=5100&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-30395",
+      "unit_id": "dyu-dept-5100",
+      "title": "〈競賽〉經濟部舉辦「2027 智慧創新大賞」活動報名至2027/3/12止，競賽獎金優沃，歡迎踴躍組隊報名參加！",
+      "published_at": "2026-12-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=30395&pool_ID=5100&isHidden=1&goBack=1",
+      "announcement_id": "dyu-bulletin-30395"
     },
     {
       "id": "dyu-bulletin-901166",
@@ -641,14 +689,6 @@
       "title": "《 師生獲獎  》 2026全國SDGs創新創意競賽優選",
       "published_at": "2026-12-19",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901011&pool_ID=5011&isHidden=1&goBack=1",
-      "announcement_id": null
-    },
-    {
-      "id": "dyu-bulletin-901010",
-      "unit_id": "dyu-dept-5011",
-      "title": "《 師生獲獎  》 「2026 電動綠能創新競賽」第二名及佳作",
-      "published_at": "2026-12-19",
-      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901010&pool_ID=5011&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
