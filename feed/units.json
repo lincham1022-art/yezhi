@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T23:38:52+08:00",
+  "generated_at": "2026-12-29T09:33:10+08:00",
   "range": {
     "since": "2026-08-01",
-    "until": "2026-12-28"
+    "until": "2026-12-29"
   },
   "note": "只收錄標題、日期、連結；一般公告不做 AI 解析。announcement_id 不為 null 者為已解析的機會公告。",
   "units": [
@@ -459,6 +459,14 @@
     }
   ],
   "posts": [
+    {
+      "id": "dyu-bulletin-901167",
+      "unit_id": "dyu-board-4",
+      "title": "《徵才公告》景碩科技股份有限公司－多元職缺招募中",
+      "published_at": "2026-12-29",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901167&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
     {
       "id": "dyu-bulletin-901166",
       "unit_id": "dyu-office-2400",
