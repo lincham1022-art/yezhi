@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T13:03:01+08:00",
+  "generated_at": "2026-12-31T21:57:51+08:00",
   "range": {
     "since": "2026-08-01",
     "until": "2026-12-31"
@@ -460,6 +460,30 @@
   ],
   "posts": [
     {
+      "id": "dyu-bulletin-901241",
+      "unit_id": "dyu-dept-5022",
+      "title": "《訊息轉知》高雄市政府勞工局業務督導員甄選",
+      "published_at": "2026-12-31",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901241&pool_ID=5022&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-901241",
+      "unit_id": "dyu-board-4",
+      "title": "《訊息轉知》高雄市政府勞工局業務督導員甄選",
+      "published_at": "2026-12-31",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901241&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
+      "id": "dyu-bulletin-900939",
+      "unit_id": "dyu-board-4",
+      "title": "[徵才公告]大葉大學語言教學資源中心誠徵專案助理一名",
+      "published_at": "2026-12-31",
+      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900939&pool_ID=4&isHidden=1&goBack=1",
+      "announcement_id": null
+    },
+    {
       "id": "dyu-bulletin-901215",
       "unit_id": "dyu-dept-5022",
       "title": "《訊息轉知》臺北市就業服務處辦理116年第1次專案技工暨年度約僱人員甄選",
@@ -513,14 +537,6 @@
       "title": "《 師生獲獎  》 「2026 電動綠能創新競賽」第二名及佳作",
       "published_at": "2026-12-29",
       "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=901010&pool_ID=5011&isHidden=1&goBack=1",
-      "announcement_id": null
-    },
-    {
-      "id": "dyu-bulletin-900939",
-      "unit_id": "dyu-board-4",
-      "title": "[徵才公告]大葉大學語言教學資源中心誠徵專案助理一名",
-      "published_at": "2026-12-29",
-      "url": "https://bulletin.dyu.edu.tw/index.php?msg_ID=900939&pool_ID=4&isHidden=1&goBack=1",
       "announcement_id": null
     },
     {
